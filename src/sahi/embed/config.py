@@ -20,6 +20,7 @@ MODEL_ID = "param2-embedding"                       # API model name, also the c
 HF_REPO_ID = "bharatgenai/Param2-Embedding-1.4B"    # open weights (Apache-2.0, gated on HF)
 # Commit of the HF repo whose remote code (trust_remote_code) was read and audited (docs/RUNTIME.md).
 # The local server refuses any other snapshot unless --allow-unreviewed is passed.
+# Loaders pass revision=REVIEWED_REVISION to from_pretrained.
 REVIEWED_REVISION: str | None = "87559b19396cd2de69b45854e4b148fb06fa047c"
 # sha256 of every file whose contents decide which code runs (reviewed 17 Dec 2026). The server verifies them
 # before calling from_pretrained(trust_remote_code=True), so a tampered cache or new upstream code is refused.

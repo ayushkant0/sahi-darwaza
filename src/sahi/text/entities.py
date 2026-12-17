@@ -326,11 +326,22 @@ def _amount(m) -> float | None:
     return None
 
 
+_LONG_DIGITS = re.compile(r"\d{25,}")
+
+
+def _break_runs(t: str) -> str:
+    """DoS guard: split absurd digit runs (25+) into 20-digit chunks so the
+    phone/account regexes can't backtrack for seconds. Real ids are <= 18 digits."""
+    if len(t) < 25:
+        return t
+    return _LONG_DIGITS.sub(lambda m: " ".join(m.group(0)[i:i + 20] for i in range(0, len(m.group(0)), 20)), t)
+
+
 def extract_entities(text: str) -> Entities:
     """Phones, UPI ids, URLs, domains, emails, accounts, IFSC, INR amounts, card last-4,
     masked Aadhaar-like numbers, time references, transaction refs. Never raises."""
     try:
-        return _scan(light_normalize(text))[0]
+        return _scan(_break_runs(light_normalize(text)))[0]
     except Exception:  # pragma: no cover - defensive
         return Entities()
 
@@ -344,7 +355,7 @@ def mask_pii(text: str) -> str:
     """Replace phones, emails, UPI ids, bank accounts, Aadhaar-like and card numbers with
     tokens such as [PHONE-…12] (last 2 digits kept). Keeps line breaks."""
     try:
-        t = light_normalize(text)
+        t = _break_runs(light_normalize(text))
         _, sp = _scan(t)
     except Exception:  # pragma: no cover
         return ""

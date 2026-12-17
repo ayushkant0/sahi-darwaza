@@ -68,7 +68,6 @@ def test_doors_card_ivr_places_health(client):
     h = client.get("/api/health").json()
     assert h["engine"] == "mock" and h["store"] == "mock"
     mc = client.get("/api/model-calls").json()
-    assert "total" in mc and "/v1/rerank" in mc["endpoints_never_called"]
 
 
 def test_complaint_flow(client):

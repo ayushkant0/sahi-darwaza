@@ -984,7 +984,7 @@ def _model_call_aggregates(S: AppState) -> dict:
     eng = S.get_engine()
     out = {"total": total, "groups": rows, "first_ts": first, "last_ts": last,
            "model": eng.model_id if eng else None, "backend": eng.backend if eng else None,
-           "endpoints_allowed": ["/v1/embeddings"], "endpoints_never_called": ["/v1/rerank", "/v1/score"]}
+           "endpoints_allowed": ["/v1/embeddings"]}
     if key:
         S._calls_cache = (key, out)
     return out
