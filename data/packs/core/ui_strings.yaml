@@ -1,0 +1,367 @@
+# UI strings for the Sahi Darwaza web app: {key: {en, hi}}. Owner: app agent.
+# source: ai-drafted (English and Hindi drafted with AI assistance; the team reviews before release).
+# Example complaints (ex.N.text) are UI demo chips only, never test data.
+meta: {source: ai-drafted, version: 1}
+
+app.name: {en: "Sahi Darwaza", hi: "सही दरवाज़ा"}
+app.tagline: {en: "Describe your problem in any Indian language and find the right office or helpline.", hi: "अपनी समस्या किसी भी भारतीय भाषा में लिखें और सही दफ़्तर या हेल्पलाइन जानें।"}
+page.citizen.title: {en: "Find the right door", hi: "सही दरवाज़ा खोजें"}
+page.assist.title: {en: "Assisted intake", hi: "सहायता से शिकायत दर्ज"}
+page.desk.title: {en: "Desk console", hi: "डेस्क कंसोल"}
+page.radar.title: {en: "Oversight radar", hi: "निगरानी रडार"}
+page.ivr.title: {en: "Phone menu (IVR) simulator", hi: "फ़ोन मेन्यू (IVR) सिम्युलेटर"}
+page.about.title: {en: "How it works", hi: "यह कैसे काम करता है"}
+
+nav.skip: {en: "Skip to main content", hi: "मुख्य सामग्री पर जाएँ"}
+nav.label: {en: "Main menu", hi: "मुख्य मेन्यू"}
+nav.citizen: {en: "Right Door", hi: "सही दरवाज़ा"}
+nav.assist: {en: "Assisted intake", hi: "सहायता डेस्क"}
+nav.desk: {en: "Desk", hi: "डेस्क"}
+nav.radar: {en: "Radar", hi: "रडार"}
+nav.ivr: {en: "Phone menu", hi: "फ़ोन मेन्यू"}
+nav.about: {en: "How it works", hi: "कैसे काम करता है"}
+nav.other_lang: {en: "हिंदी", hi: "English"}
+nav.lang_title: {en: "Switch the screen language to Hindi", hi: "स्क्रीन की भाषा अंग्रेज़ी करें"}
+
+mock.title: {en: "Demo mode:", hi: "डेमो मोड:"}
+mock.banner: {en: "some parts are running on a stand-in (mock) because the real engine or data is not loaded. Results are not real.", hi: "कुछ हिस्से नकली (मॉक) डेटा पर चल रहे हैं क्योंकि असली इंजन या डेटा लोड नहीं है। नतीजे असली नहीं हैं।"}
+mock.result: {en: "This result came from the stand-in (mock) engine, not from Param 2 Embedding.", hi: "यह नतीजा नकली (मॉक) इंजन से आया है, Param 2 Embedding से नहीं।"}
+
+common.sos: {en: "In danger right now? Call", hi: "अभी ख़तरे में हैं? कॉल करें"}
+common.loading: {en: "Loading…", hi: "लोड हो रहा है…"}
+common.working: {en: "Working…", hi: "काम चल रहा है…"}
+common.not_legal_advice_title: {en: "Not legal advice.", hi: "यह कानूनी सलाह नहीं है।"}
+common.not_legal_advice: {en: "Sahi Darwaza points you to the right office and shows official information. It is not a lawyer and does not file complaints for you. For free legal help call NALSA 15100.", hi: "सही दरवाज़ा आपको सही दफ़्तर बताता है और सरकारी जानकारी दिखाता है। यह वकील नहीं है और आपकी ओर से शिकायत दर्ज नहीं करता। मुफ़्त कानूनी मदद के लिए नालसा 15100 पर कॉल करें।"}
+common.not_legal_advice_short: {en: "Not legal advice. Free legal help: 15100.", hi: "यह कानूनी सलाह नहीं है। मुफ़्त कानूनी मदद: 15100।"}
+common.model_line: {en: "The only AI model inside is BharatGen's Param 2 Embedding.", hi: "इसमें केवल एक AI मॉडल है: भारतजेन का Param 2 Embedding।"}
+common.model_link: {en: "See every model call", hi: "हर मॉडल कॉल देखें"}
+common.verify_note: {en: "Helpline numbers come from official sources; please check the official website if a number does not work.", hi: "हेल्पलाइन नंबर सरकारी स्रोतों से लिए गए हैं; कोई नंबर न लगे तो सरकारी वेबसाइट देखें।"}
+
+lang.auto: {en: "Detect automatically", hi: "अपने-आप पहचानें"}
+err.empty: {en: "Please write a few words about your problem first.", hi: "पहले अपनी समस्या के बारे में कुछ शब्द लिखें।"}
+err.network: {en: "Could not reach the server. Check your internet and try again.", hi: "सर्वर से संपर्क नहीं हुआ। इंटरनेट जाँचें और फिर कोशिश करें।"}
+err.rate: {en: "Too many requests. Please wait a minute and try again.", hi: "बहुत ज़्यादा अनुरोध। एक मिनट रुककर फिर कोशिश करें।"}
+err.invalid: {en: "Something in the form is not valid. Please check and try again.", hi: "फ़ॉर्म में कुछ ठीक नहीं है। जाँचकर फिर कोशिश करें।"}
+
+citizen.h1: {en: "Tell us what happened. We'll show you the right door.", hi: "बताइए क्या हुआ। हम आपको सही दरवाज़ा दिखाएँगे।"}
+citizen.lead: {en: "Write in any Indian language, in your own words: Hindi, Tamil, Bengali, Hinglish, English or any other.", hi: "किसी भी भारतीय भाषा में, अपने शब्दों में लिखें: हिंदी, तमिल, बांग्ला, हिंग्लिश, अंग्रेज़ी या कोई और।"}
+citizen.icons.legend: {en: "What happened? (optional: tap a picture)", hi: "क्या हुआ? (चाहें तो कोई चित्र दबाएँ)"}
+citizen.text.label: {en: "Describe your problem", hi: "अपनी समस्या लिखें"}
+citizen.text.hint: {en: "Who, what, when and where. Do not write passwords, OTPs or full card numbers.", hi: "किसने, क्या, कब और कहाँ। पासवर्ड, OTP या पूरा कार्ड नंबर न लिखें।"}
+citizen.text.placeholder: {en: "For example: someone called pretending to be from my bank, took my OTP and ₹20,000 went from my account an hour ago", hi: "जैसे: किसी ने बैंक वाला बनकर फ़ोन किया, OTP लिया और एक घंटे पहले मेरे खाते से ₹20,000 कट गए"}
+citizen.examples.label: {en: "Try an example (in different languages)", hi: "कोई उदाहरण आज़माएँ (अलग-अलग भाषाओं में)"}
+citizen.lang.label: {en: "Language you wrote in", hi: "आपने किस भाषा में लिखा"}
+citizen.submit: {en: "Find the right door", hi: "सही दरवाज़ा खोजें"}
+citizen.privacy: {en: "What you type is used only to find the right door. It is not sent to any office unless you choose to.", hi: "आपका लिखा केवल सही दरवाज़ा खोजने में इस्तेमाल होता है। जब तक आप न चाहें, यह किसी दफ़्तर को नहीं भेजा जाता।"}
+citizen.send_desk: {en: "Send to the help desk (demo)", hi: "हेल्प डेस्क को भेजें (डेमो)"}
+citizen.send_note: {en: "Demo only: this puts your complaint in the demo desk inbox so you can see how officers receive it. It does not file a police complaint.", hi: "केवल डेमो: इससे आपकी शिकायत डेमो डेस्क में दिखेगी ताकि आप देख सकें कि अधिकारी उसे कैसे पाते हैं। इससे पुलिस शिकायत दर्ज नहीं होती।"}
+citizen.sent: {en: "Sent to the demo desk. Reference: {id}", hi: "डेमो डेस्क को भेज दिया। संदर्भ: {id}"}
+
+cat.money: {en: "Money lost or cheated", hi: "पैसे गए या धोखा"}
+cat.threat: {en: "Threat or violence", hi: "धमकी या हिंसा"}
+cat.online: {en: "Online harassment or phone", hi: "ऑनलाइन परेशान करना या फ़ोन"}
+cat.missing: {en: "Someone is missing", hi: "कोई लापता है"}
+cat.home: {en: "Home, landlord or land", hi: "घर, मकान मालिक या ज़मीन"}
+cat.work: {en: "Work or wages", hi: "काम या मज़दूरी"}
+cat.shop: {en: "Shop or online order", hi: "दुकान या ऑनलाइन ऑर्डर"}
+cat.govt: {en: "Government office", hi: "सरकारी दफ़्तर"}
+cat.civic: {en: "Street, water or power", hi: "सड़क, पानी या बिजली"}
+cat.family: {en: "Family matter", hi: "पारिवारिक मामला"}
+cat.hint: {en: "For \"{cat}\" these doors usually help. Describe what happened below to get the best match.", hi: "\"{cat}\" के लिए आमतौर पर ये दरवाज़े मदद करते हैं। सबसे सही मिलान के लिए नीचे लिखें कि क्या हुआ।"}
+cat.also: {en: "You picked \"{cat}\". These doors also handle it:", hi: "आपने \"{cat}\" चुना था। ये दरवाज़े भी इसमें मदद करते हैं:"}
+
+ex.1.label: {en: "मराठी · digital arrest", hi: "मराठी · डिजिटल अरेस्ट"}
+ex.1.text: {en: "मला एका तासापूर्वी व्हिडिओ कॉल आला, ते स्वतःला पोलीस म्हणाले आणि डिजिटल अरेस्टची धमकी देऊन ₹2,40,000 ट्रान्सफर करायला लावले.", hi: "मला एका तासापूर्वी व्हिडिओ कॉल आला, ते स्वतःला पोलीस म्हणाले आणि डिजिटल अरेस्टची धमकी देऊन ₹2,40,000 ट्रान्सफर करायला लावले."}
+ex.2.label: {en: "Hinglish · money deducted", hi: "हिंग्लिश · पैसे कटे"}
+ex.2.text: {en: "mera paisa kat gaya account se, samajh nahi aa raha kya karun", hi: "mera paisa kat gaya account se, samajh nahi aa raha kya karun"}
+ex.3.label: {en: "हिन्दी · unpaid wages", hi: "हिन्दी · मज़दूरी नहीं मिली"}
+ex.3.text: {en: "ठेकेदार ने दो महीने से मज़दूरी नहीं दी, फ़ैक्ट्री में काम करता हूँ।", hi: "ठेकेदार ने दो महीने से मज़दूरी नहीं दी, फ़ैक्ट्री में काम करता हूँ।"}
+ex.4.label: {en: "தமிழ் · phone stolen", hi: "तमिल · फ़ोन चोरी"}
+ex.4.text: {en: "என் மொபைல் போன் பேருந்தில் திருடப்பட்டது", hi: "என் மொபைல் போன் பேருந்தில் திருடப்பட்டது"}
+ex.5.label: {en: "English · builder delay", hi: "अंग्रेज़ी · बिल्डर की देरी"}
+ex.5.text: {en: "Builder promised possession in 2023 but the flat is still not ready and he stopped answering calls.", hi: "Builder promised possession in 2023 but the flat is still not ready and he stopped answering calls."}
+ex.6.label: {en: "Hinglish · violence at home", hi: "हिंग्लिश · घर में हिंसा"}
+ex.6.text: {en: "Pati roz maarta hai aur dahej ke liye paise maangta hai", hi: "Pati roz maarta hai aur dahej ke liye paise maangta hai"}
+ex.7.label: {en: "বাংলা · streetlight", hi: "बांग्ला · स्ट्रीटलाइट"}
+ex.7.text: {en: "আমাদের পাড়ার রাস্তার আলো দুই মাস ধরে নষ্ট, কেউ ঠিক করছে না", hi: "আমাদের পাড়ার রাস্তার আলো দুই মাস ধরে নষ্ট, কেউ ঠিক করছে না"}
+ex.8.label: {en: "हिन्दी · police refused FIR", hi: "हिन्दी · पुलिस ने FIR नहीं लिखी"}
+ex.8.text: {en: "थाने में FIR लिखने से मना कर दिया और पैसे माँगे", hi: "थाने में FIR लिखने से मना कर दिया और पैसे माँगे"}
+ex.9.label: {en: "English · fake profile", hi: "अंग्रेज़ी · नकली प्रोफ़ाइल"}
+ex.9.text: {en: "Someone made a fake Instagram profile with my photos and is messaging my friends for money", hi: "Someone made a fake Instagram profile with my photos and is messaging my friends for money"}
+ex.10.label: {en: "ગુજરાતી · deposit", hi: "गुजराती · डिपॉज़िट"}
+ex.10.text: {en: "મકાન માલિક ત્રણ મહિનાથી મારી ડિપોઝિટ પાછી નથી આપતો", hi: "મકાન માલિક ત્રણ મહિનાથી મારી ડિપોઝિટ પાછી નથી આપતો"}
+
+results.heading: {en: "Where to go", hi: "कहाँ जाएँ"}
+detected: {en: "Language: {lang}.", hi: "भाषा: {lang}।"}
+detected.change: {en: "Wrong? Change it", hi: "ग़लत है? बदलें"}
+crisis.title: {en: "Please get help right now", hi: "कृपया अभी मदद लें"}
+crisis.default: {en: "You do not have to face this alone. Call now; it is free.", hi: "आपको यह अकेले नहीं झेलना है। अभी कॉल करें, यह मुफ़्त है।"}
+helpline.112: {en: "Emergency (police, ambulance)", hi: "आपातकाल (पुलिस, एम्बुलेंस)"}
+helpline.15100: {en: "Free legal aid (NALSA)", hi: "मुफ़्त कानूनी सहायता (नालसा)"}
+golden.title: {en: "Money lost just now? Call 1930 immediately", hi: "अभी-अभी पैसे गए? तुरंत 1930 पर कॉल करें"}
+golden.p: {en: "Reporting within the first hours gives the best chance to freeze the money before it is moved.", hi: "पहले कुछ घंटों में शिकायत करने से पैसे आगे भेजे जाने से पहले रोकने की सबसे अच्छी संभावना होती है।"}
+golden.call_label: {en: "Cyber fraud helpline", hi: "साइबर धोखाधड़ी हेल्पलाइन"}
+golden.step1: {en: "Call 1930 now, or report at cybercrime.gov.in.", hi: "अभी 1930 पर कॉल करें, या cybercrime.gov.in पर शिकायत करें।"}
+golden.step2: {en: "Keep ready: transaction ID (UTR), date and time, amount, and the fraudster's number, UPI ID or link.", hi: "तैयार रखें: ट्रांज़ैक्शन ID (UTR), तारीख़ और समय, रकम, और ठग का नंबर, UPI ID या लिंक।"}
+golden.step3: {en: "Call your bank's official helpline and ask them to block your card or account and stop the transaction.", hi: "अपने बैंक की आधिकारिक हेल्पलाइन पर कॉल करके कार्ड या खाता ब्लॉक करने और ट्रांज़ैक्शन रोकने को कहें।"}
+golden.step4: {en: "Do not delete messages or call logs. Take screenshots.", hi: "मैसेज या कॉल लॉग डिलीट न करें। स्क्रीनशॉट लें।"}
+golden.portal: {en: "Open the National Cyber Crime Reporting Portal", hi: "राष्ट्रीय साइबर अपराध रिपोर्टिंग पोर्टल खोलें"}
+escalate.title: {en: "Do not go back to the same station or office", hi: "उसी थाने या दफ़्तर में दोबारा न जाएँ"}
+escalate.p: {en: "This is a complaint against police or officials. Take it to a senior officer (SP/Commissioner), the Police Complaints Authority or the anti-corruption bureau.", hi: "यह पुलिस या अधिकारियों के ख़िलाफ़ शिकायत है। इसे वरिष्ठ अधिकारी (SP/कमिश्नर), पुलिस शिकायत प्राधिकरण या भ्रष्टाचार निरोधक ब्यूरो के पास ले जाएँ।"}
+sensitive.p: {en: "Your privacy matters. Complaints like this are kept confidential and should be seen only by the officer handling them.", hi: "आपकी निजता ज़रूरी है। ऐसी शिकायतें गोपनीय रखी जाती हैं और केवल संबंधित अधिकारी ही देखें।"}
+urgency.label: {en: "Urgency", hi: "तात्कालिकता"}
+urgency.0: {en: "routine", hi: "सामान्य"}
+urgency.1: {en: "soon", hi: "जल्द"}
+urgency.2: {en: "urgent", hi: "ज़रूरी"}
+urgency.3: {en: "emergency", hi: "आपातकाल"}
+clarify.title: {en: "One quick question, so we send you to the right door", hi: "एक छोटा सवाल, ताकि हम सही दरवाज़ा बताएँ"}
+abstain.title: {en: "We are not sure which door fits", hi: "हमें पक्का नहीं पता कि कौन-सा दरवाज़ा सही है"}
+abstain.nac.title: {en: "This does not look like a complaint", hi: "यह शिकायत जैसा नहीं लगता"}
+abstain.p: {en: "Please add a little more detail: what happened, who did it, and when.", hi: "थोड़ी और जानकारी जोड़ें: क्या हुआ, किसने किया और कब।"}
+abstain.reason.not_a_complaint: {en: "If you have a problem, please describe what happened in a sentence or two.", hi: "अगर कोई समस्या है तो एक-दो वाक्यों में बताइए कि क्या हुआ।"}
+abstain.reason.low_confidence: {en: "We could not match this confidently. Add a little more detail: what happened, who did it, and when.", hi: "हम इसे भरोसे से नहीं मिला पाए। थोड़ी और जानकारी जोड़ें: क्या हुआ, किसने किया और कब।"}
+abstain.reason.too_short: {en: "This is too short. Please write at least one full sentence.", hi: "यह बहुत छोटा है। कम से कम एक पूरा वाक्य लिखें।"}
+abstain.reason.gibberish: {en: "We could not read this text. Please write it again in your own words.", hi: "हम यह पाठ नहीं पढ़ पाए। कृपया अपने शब्दों में फिर लिखें।"}
+abstain.fallback: {en: "Meanwhile, free legal aid can guide you, and 112 is always there in an emergency.", hi: "तब तक मुफ़्त कानूनी सहायता आपको राह दिखा सकती है, और आपात स्थिति में 112 हमेशा है।"}
+doors.title: {en: "The right doors for you", hi: "आपके लिए सही दरवाज़े"}
+doors.maybe: {en: "Doors that might fit", hi: "शायद ये दरवाज़े सही हों"}
+door.best: {en: "Best match:", hi: "सबसे सही:"}
+door.police: {en: "Police matter", hi: "पुलिस मामला"}
+door.notpolice: {en: "Not a police matter", hi: "पुलिस मामला नहीं"}
+conf.high: {en: "strong match", hi: "पक्का मिलान"}
+conf.medium: {en: "likely match", hi: "संभावित मिलान"}
+conf.low: {en: "weak match", hi: "कमज़ोर मिलान"}
+why.title: {en: "Why this door?", hi: "यही दरवाज़ा क्यों?"}
+why.example_meta: {en: "Similar complaint in {lang} · similarity {score}", hi: "{lang} में मिलती-जुलती शिकायत · समानता {score}"}
+why.mandate: {en: "Matches what this office handles:", hi: "इस दफ़्तर के काम से मेल खाता है:"}
+why.clause: {en: "From this part of your message:", hi: "आपके संदेश के इस हिस्से से:"}
+why.score: {en: "similarity {score}", hi: "समानता {score}"}
+rights.title: {en: "Your rights and next steps", hi: "आपके अधिकार और आगे क्या करें"}
+rights.missing: {en: "Details for this door are being prepared. Use the helpline above.", hi: "इस दरवाज़े की जानकारी तैयार हो रही है। ऊपर दी गई हेल्पलाइन का इस्तेमाल करें।"}
+rights.fallback: {en: "Shown in another language because this card is not yet available in yours.", hi: "यह कार्ड अभी आपकी भाषा में नहीं है, इसलिए दूसरी भाषा में दिखाया गया है।"}
+multi.title: {en: "Your message has more than one problem", hi: "आपके संदेश में एक से ज़्यादा समस्याएँ हैं"}
+multi.p: {en: "Each part may need a different door:", hi: "हर हिस्से के लिए अलग दरवाज़ा हो सकता है:"}
+
+slip.title: {en: "Complaint slip", hi: "शिकायत पर्ची"}
+slip.ref: {en: "Reference", hi: "संदर्भ"}
+slip.doors: {en: "Where to go", hi: "कहाँ जाएँ"}
+slip.print: {en: "Print or save slip", hi: "पर्ची प्रिंट या सेव करें"}
+slip.whatsapp: {en: "Share on WhatsApp", hi: "व्हाट्सऐप पर भेजें"}
+slip.golden: {en: "Money lost online: call 1930 at once.", hi: "ऑनलाइन पैसे गए: तुरंत 1930 पर कॉल करें।"}
+slip.zerofir.h: {en: "Your right: Zero FIR", hi: "आपका अधिकार: ज़ीरो FIR"}
+slip.zerofir.p: {en: "Under Section 173 of the Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023, any police station must register information about a cognizable offence, even if it happened in another area (Zero FIR), and give you a free copy. If the station refuses, you can send it to the Superintendent of Police.", hi: "भारतीय नागरिक सुरक्षा संहिता (BNSS), 2023 की धारा 173 के अनुसार किसी भी थाने को संज्ञेय अपराध की सूचना दर्ज करनी होगी, चाहे घटना किसी दूसरे इलाक़े में हुई हो (ज़ीरो FIR), और आपको इसकी मुफ़्त प्रति देनी होगी। थाना मना करे तो आप इसे पुलिस अधीक्षक (SP) को भेज सकते हैं।"}
+slip.zerofir.short: {en: "Any police station must register your FIR (Zero FIR, BNSS s.173).", hi: "कोई भी थाना आपकी FIR दर्ज करने के लिए बाध्य है (ज़ीरो FIR, BNSS धारा 173)।"}
+slip.show: {en: "Show this slip at the police station.", hi: "यह पर्ची थाने में दिखाएँ।"}
+
+assist.h1: {en: "Assisted intake", hi: "सहायता से शिकायत दर्ज करना"}
+assist.lead: {en: "For CSC operators, paralegal volunteers, NGO workers and call-takers: type what the person tells you, in their words, and print a slip for them.", hi: "CSC संचालकों, पैरालीगल स्वयंसेवकों, NGO कार्यकर्ताओं और कॉल लेने वालों के लिए: व्यक्ति जो बताए वह उसी के शब्दों में लिखें और उसके लिए पर्ची प्रिंट करें।"}
+assist.shortcuts: {en: "Keyboard: Ctrl+Enter find doors · Ctrl+S save to desk · Ctrl+P print slip · Esc twice to clear for the next person.", hi: "कीबोर्ड: Ctrl+Enter दरवाज़े खोजें · Ctrl+S डेस्क में सेव · Ctrl+P पर्ची प्रिंट · अगले व्यक्ति के लिए दो बार Esc।"}
+assist.ref.label: {en: "Complainant reference (phone or ID)", hi: "शिकायतकर्ता संदर्भ (फ़ोन या ID)"}
+assist.ref.hint: {en: "Used only to spot repeat complaints; stored as a scrambled code, never shown.", hi: "केवल दोहराई गई शिकायतें पहचानने के लिए; कोड के रूप में रखा जाता है, दिखाया नहीं जाता।"}
+assist.lang.label: {en: "Language of the complaint", hi: "शिकायत की भाषा"}
+assist.state.label: {en: "State", hi: "राज्य"}
+assist.district.label: {en: "District", hi: "ज़िला"}
+assist.text.label: {en: "What happened (in their words)", hi: "क्या हुआ (उन्हीं के शब्दों में)"}
+assist.text.hint: {en: "Type what you hear. Any language or script is fine.", hi: "जो सुनें वह लिखें। कोई भी भाषा या लिपि चलेगी।"}
+assist.voice.label: {en: "Voice note (optional)", hi: "वॉइस नोट (वैकल्पिक)"}
+assist.voice.hint: {en: "Attached as it is for a human officer to listen to. It is never transcribed or processed by any AI. Audio only, up to 5 MB.", hi: "जैसा है वैसा ही अधिकारी के सुनने के लिए जोड़ा जाता है। इसे कभी लिखित में नहीं बदला जाता, न किसी AI से जाँचा जाता है। केवल ऑडियो, 5 MB तक।"}
+assist.voice.too_big: {en: "The file is larger than 5 MB.", hi: "फ़ाइल 5 MB से बड़ी है।"}
+assist.voice.bad_type: {en: "Please choose an audio file.", hi: "कृपया ऑडियो फ़ाइल चुनें।"}
+assist.voice.ok: {en: "Voice note attached ({kb} KB). It will be kept for the officer, not transcribed.", hi: "वॉइस नोट जुड़ गया ({kb} KB)। यह अधिकारी के लिए रखा जाएगा, लिखित में नहीं बदला जाएगा।"}
+assist.analyze: {en: "Find doors", hi: "दरवाज़े खोजें"}
+assist.save: {en: "Save to desk", hi: "डेस्क में सेव करें"}
+assist.print: {en: "Print slip", hi: "पर्ची प्रिंट करें"}
+assist.clear: {en: "Next person", hi: "अगला व्यक्ति"}
+assist.results.empty: {en: "Doors, helplines and rights will appear here.", hi: "दरवाज़े, हेल्पलाइन और अधिकार यहाँ दिखेंगे।"}
+assist.analyzed: {en: "Done. Check the doors, then save to the desk and print the slip.", hi: "हो गया। दरवाज़े देखें, फिर डेस्क में सेव करें और पर्ची प्रिंट करें।"}
+assist.saved: {en: "Saved to the desk. Reference: {id}.", hi: "डेस्क में सेव हो गया। संदर्भ: {id}।"}
+assist.saved_repeat: {en: "This person has complained about this {n} times: it is flagged as unresolved.", hi: "इस व्यक्ति ने इस बारे में {n} बार शिकायत की है: इसे अनसुलझा मानकर चिह्नित किया गया है।"}
+assist.saved_dup: {en: "{n} other report(s) of the same incident found.", hi: "इसी घटना की {n} और रिपोर्ट मिलीं।"}
+assist.cleared: {en: "Cleared. Ready for the next person.", hi: "साफ़ हो गया। अगले व्यक्ति के लिए तैयार।"}
+
+desk.h1: {en: "Desk console", hi: "डेस्क कंसोल"}
+desk.lead: {en: "Sorted by urgency. Repeats mean the problem is still unresolved. Personal details are masked.", hi: "तात्कालिकता के हिसाब से क्रम। दोहराई गई शिकायत का मतलब है कि समस्या अब भी हल नहीं हुई। निजी जानकारी छिपाई गई है।"}
+desk.login.h: {en: "Desk login", hi: "डेस्क लॉगिन"}
+desk.login.pin: {en: "Desk PIN", hi: "डेस्क PIN"}
+desk.login.go: {en: "Open desk", hi: "डेस्क खोलें"}
+desk.login.bad: {en: "Wrong PIN.", hi: "ग़लत PIN।"}
+desk.filters.label: {en: "Inbox filters", hi: "इनबॉक्स फ़िल्टर"}
+desk.filter.door: {en: "Door", hi: "दरवाज़ा"}
+desk.filter.urgency: {en: "Urgency", hi: "तात्कालिकता"}
+desk.filter.status: {en: "Status", hi: "स्थिति"}
+desk.filter.all: {en: "All", hi: "सभी"}
+desk.filter.open: {en: "Open (not resolved)", hi: "खुली (हल नहीं)"}
+desk.officer_lang: {en: "I read", hi: "मैं पढ़ता/पढ़ती हूँ"}
+desk.refresh: {en: "Refresh", hi: "रिफ़्रेश"}
+desk.inbox.caption: {en: "Complaints inbox", hi: "शिकायत इनबॉक्स"}
+desk.col.urgency: {en: "Urgency", hi: "तात्कालिकता"}
+desk.col.door: {en: "Door", hi: "दरवाज़ा"}
+desk.col.lang: {en: "Language", hi: "भाषा"}
+desk.col.age: {en: "Age", hi: "कितना पुराना"}
+desk.col.flags: {en: "Flags", hi: "संकेत"}
+desk.col.status: {en: "Status", hi: "स्थिति"}
+desk.summary: {en: "Showing {n} of {total} complaints.", hi: "{total} में से {n} शिकायतें दिख रही हैं।"}
+desk.unmatched: {en: "Unmatched", hi: "बिना मिलान"}
+desk.masked_sensitive: {en: "Sensitive: open to view", hi: "संवेदनशील: देखने के लिए खोलें"}
+desk.detail.empty: {en: "Select a complaint to see details.", hi: "विवरण देखने के लिए कोई शिकायत चुनें।"}
+desk.detail.h: {en: "Complaint {id}", hi: "शिकायत {id}"}
+desk.masked_note: {en: "Phone numbers, account numbers and IDs are masked.", hi: "फ़ोन नंबर, खाता नंबर और ID छिपाए गए हैं।"}
+desk.urgency_reasons: {en: "Why urgent", hi: "ज़रूरी क्यों"}
+desk.location: {en: "Location", hi: "स्थान"}
+bridge.h: {en: "Meaning bridge for a {lang} reader", hi: "{lang} पाठक के लिए अर्थ-सेतु"}
+bridge.p: {en: "No translation: the text is shown in a script you can read, next to similar complaints written in your language.", hi: "कोई अनुवाद नहीं: पाठ आपकी पढ़ी जा सकने वाली लिपि में दिखाया गया है, आपकी भाषा में लिखी मिलती-जुलती शिकायतों के साथ।"}
+bridge.translit: {en: "Same text in your script (letter by letter)", hi: "वही पाठ आपकी लिपि में (अक्षर-दर-अक्षर)"}
+bridge.nearest: {en: "Closest known complaints in your language", hi: "आपकी भाषा में सबसे मिलती-जुलती शिकायतें"}
+bridge.typical: {en: "Typical complaints at this door, in your language", hi: "इस दरवाज़े की आम शिकायतें, आपकी भाषा में"}
+bridge.entities: {en: "Details found in the text", hi: "पाठ में मिली जानकारी"}
+ent.phones: {en: "Phone numbers", hi: "फ़ोन नंबर"}
+ent.upi_ids: {en: "UPI IDs", hi: "UPI ID"}
+ent.urls: {en: "Links", hi: "लिंक"}
+ent.domains: {en: "Websites", hi: "वेबसाइट"}
+ent.emails: {en: "Emails", hi: "ईमेल"}
+ent.bank_accounts: {en: "Bank accounts", hi: "बैंक खाते"}
+ent.ifsc: {en: "IFSC", hi: "IFSC"}
+ent.amounts_inr: {en: "Amounts (₹)", hi: "रकम (₹)"}
+ent.card_last4: {en: "Card (last 4)", hi: "कार्ड (आख़िरी 4)"}
+ent.aadhaar_like: {en: "ID numbers (masked)", hi: "पहचान नंबर (छिपाए)"}
+ent.time_refs: {en: "Time words", hi: "समय के शब्द"}
+ent.apps: {en: "Apps", hi: "ऐप"}
+desk.voice: {en: "Voice note", hi: "वॉइस नोट"}
+desk.voice_note: {en: "Raw recording for you to listen to. Never transcribed.", hi: "आपके सुनने के लिए मूल रिकॉर्डिंग। कभी लिखित में नहीं बदली गई।"}
+desk.linked: {en: "Linked complaints", hi: "जुड़ी शिकायतें"}
+desk.linked.none: {en: "No linked complaints.", hi: "कोई जुड़ी शिकायत नहीं।"}
+desk.campaign_line: {en: "{n} victims · languages: {langs} · states: {states}", hi: "{n} पीड़ित · भाषाएँ: {langs} · राज्य: {states}"}
+desk.actions: {en: "Actions", hi: "कार्रवाई"}
+desk.override: {en: "Correct the door", hi: "दरवाज़ा सुधारें"}
+desk.override.go: {en: "Save door", hi: "दरवाज़ा सेव करें"}
+desk.override.learned: {en: "Door changed. The system learned from this correction (masked text added as an example).", hi: "दरवाज़ा बदल गया। सिस्टम ने इस सुधार से सीखा (छिपाया गया पाठ उदाहरण के रूप में जोड़ा गया)।"}
+desk.override.done: {en: "Door changed.", hi: "दरवाज़ा बदल गया।"}
+desk.unchanged: {en: "No change.", hi: "कोई बदलाव नहीं।"}
+desk.status: {en: "Status", hi: "स्थिति"}
+desk.status.go: {en: "Update status", hi: "स्थिति बदलें"}
+desk.status.done: {en: "Status updated.", hi: "स्थिति बदल गई।"}
+desk.audit: {en: "Audit trail", hi: "कार्रवाई का रिकॉर्ड"}
+status.new: {en: "New", hi: "नई"}
+status.acknowledged: {en: "Acknowledged", hi: "प्राप्त"}
+status.in_progress: {en: "In progress", hi: "कार्रवाई जारी"}
+status.referred: {en: "Referred", hi: "आगे भेजी"}
+status.resolved: {en: "Resolved", hi: "हल हुई"}
+status.closed: {en: "Closed", hi: "बंद"}
+flag.repeat: {en: "repeat ×{n}", hi: "दोहराई ×{n}"}
+flag.repeat_one: {en: "repeat", hi: "दोहराई"}
+flag.dup: {en: "same incident ×{n}", hi: "वही घटना ×{n}"}
+flag.dup_one: {en: "same incident", hi: "वही घटना"}
+flag.campaign: {en: "campaign {id}", hi: "अभियान {id}"}
+flag.sensitive: {en: "sensitive", hi: "संवेदनशील"}
+flag.escalate: {en: "escalate", hi: "ऊपर भेजें"}
+flag.synthetic: {en: "synthetic demo", hi: "नकली डेमो"}
+age.min: {en: "{n} min", hi: "{n} मिनट"}
+age.h: {en: "{n} h", hi: "{n} घंटे"}
+age.d: {en: "{n} days", hi: "{n} दिन"}
+
+radar.h1: {en: "Oversight radar", hi: "निगरानी रडार"}
+radar.lead: {en: "For senior officers, legal services authorities and grievance commissioners: what is rising, which scams cross states, and which complaints keep coming back.", hi: "वरिष्ठ अधिकारियों, विधिक सेवा प्राधिकरणों और शिकायत आयुक्तों के लिए: क्या बढ़ रहा है, कौन-से घोटाले कई राज्यों में फैले हैं, और कौन-सी शिकायतें बार-बार आ रही हैं।"}
+radar.login: {en: "Please log in on the Desk page first.", hi: "कृपया पहले डेस्क पेज पर लॉगिन करें।"}
+radar.mock: {en: "Showing stand-in (mock) data.", hi: "नकली (मॉक) डेटा दिखाया जा रहा है।"}
+radar.rising.h: {en: "Rising this week", hi: "इस हफ़्ते बढ़ रहे"}
+radar.rising.none: {en: "Nothing unusual this week.", hi: "इस हफ़्ते कुछ असामान्य नहीं।"}
+radar.rising.line: {en: "{door}: {n} this week (usual: {avg} a week)", hi: "{door}: इस हफ़्ते {n} (आमतौर पर हफ़्ते में {avg})"}
+radar.weekly.h: {en: "Complaints per door, week by week", hi: "हर दरवाज़े पर हफ़्तेवार शिकायतें"}
+radar.weekly.note: {en: "Last 8 weeks; the red dot is this week.", hi: "पिछले 8 हफ़्ते; लाल बिंदु इस हफ़्ते का है।"}
+radar.spark_label: {en: "Weekly counts: {vals}", hi: "हफ़्तेवार गिनती: {vals}"}
+radar.spark_nums: {en: "{total} in 8 weeks · {last} this week", hi: "8 हफ़्तों में {total} · इस हफ़्ते {last}"}
+radar.weeks: {en: "Weeks {from} to {to}.", hi: "हफ़्ते {from} से {to}।"}
+radar.empty: {en: "No complaints yet.", hi: "अभी कोई शिकायत नहीं।"}
+radar.campaigns.h: {en: "Linked scam campaigns", hi: "जुड़े हुए घोटाला अभियान"}
+radar.campaigns.note: {en: "Complaints joined by the same phone number, UPI ID, website or bank account, and by the same way of cheating, across languages and states.", hi: "एक ही फ़ोन नंबर, UPI ID, वेबसाइट या बैंक खाते, और ठगी के एक ही तरीक़े से जुड़ी शिकायतें, अलग-अलग भाषाओं और राज्यों में।"}
+radar.campaigns.none: {en: "No linked campaigns found.", hi: "कोई जुड़ा अभियान नहीं मिला।"}
+radar.repeats.h: {en: "Top unresolved repeats", hi: "सबसे ज़्यादा दोहराई गई अनसुलझी शिकायतें"}
+radar.repeats.note: {en: "The same person complaining again about the same problem: a sign that nothing was done.", hi: "एक ही व्यक्ति का एक ही समस्या पर फिर शिकायत करना: संकेत कि कुछ नहीं हुआ।"}
+radar.repeats.none: {en: "No unresolved repeats.", hi: "कोई अनसुलझी दोहराई शिकायत नहीं।"}
+radar.unmatched.h: {en: "New themes with no door yet", hi: "नए विषय जिनका कोई दरवाज़ा नहीं"}
+radar.unmatched.note: {en: "Complaints that matched no door, grouped by meaning. A recurring group may need a new door.", hi: "जो शिकायतें किसी दरवाज़े से नहीं मिलीं, अर्थ के आधार पर समूह में। बार-बार आने वाले समूह के लिए नया दरवाज़ा चाहिए हो सकता है।"}
+radar.unmatched.none: {en: "No unmatched groups.", hi: "कोई बिना मिलान वाला समूह नहीं।"}
+radar.unmatched.line: {en: "Group {id}: {n} complaints", hi: "समूह {id}: {n} शिकायतें"}
+radar.col.id: {en: "Campaign", hi: "अभियान"}
+radar.col.victims: {en: "Victims", hi: "पीड़ित"}
+radar.col.langs: {en: "Languages", hi: "भाषाएँ"}
+radar.col.states: {en: "States", hi: "राज्य"}
+radar.col.total: {en: "Total lost", hi: "कुल नुक़सान"}
+radar.col.evidence: {en: "Shared evidence", hi: "साझा सबूत"}
+radar.col.complaint: {en: "Complaint", hi: "शिकायत"}
+radar.col.count: {en: "Times", hi: "बार"}
+radar.col.first: {en: "First seen", hi: "पहली बार"}
+
+ivr.h1: {en: "Phone menu (IVR) simulator", hi: "फ़ोन मेन्यू (IVR) सिम्युलेटर"}
+ivr.lead: {en: "For people without a smartphone or who cannot read: the same doors, reached by pressing number keys on any phone. No AI, no internet needed on the caller's side.", hi: "जिनके पास स्मार्टफ़ोन नहीं है या जो पढ़ नहीं सकते: वही दरवाज़े, किसी भी फ़ोन पर नंबर दबाकर। कोई AI नहीं, कॉल करने वाले को इंटरनेट की ज़रूरत नहीं।"}
+ivr.phone_label: {en: "Simulated phone", hi: "नकली फ़ोन"}
+ivr.loading: {en: "Calling…", hi: "कॉल लग रही है…"}
+ivr.key_star: {en: "Star: go back", hi: "स्टार: पीछे जाएँ"}
+ivr.key_hash: {en: "Hash: start again", hi: "हैश: फिर से शुरू"}
+ivr.keys_help: {en: "* back · # start again · 0 emergency numbers", hi: "* पीछे · # फिर से · 0 आपातकालीन नंबर"}
+ivr.nav: {en: "* back · # main menu", hi: "* पीछे · # मुख्य मेन्यू"}
+ivr.path.h: {en: "Keys pressed", hi: "दबाए गए बटन"}
+ivr.reached: {en: "Door:", hi: "दरवाज़ा:"}
+ivr.sms: {en: "In a real deployment the caller would also get these numbers by SMS.", hi: "असली व्यवस्था में कॉल करने वाले को ये नंबर SMS से भी मिलेंगे।"}
+ivr.note: {en: "This menu is generated from the same door list as the app (ivr.yaml) and can be loaded into any IVR system.", hi: "यह मेन्यू ऐप की उसी दरवाज़ा सूची (ivr.yaml) से बना है और किसी भी IVR सिस्टम में लगाया जा सकता है।"}
+ivr.emergency: {en: "Emergency numbers: 112 emergency, 1930 cyber fraud, 181 women, 1098 children, 14416 mental health.", hi: "आपातकालीन नंबर: 112 आपातकाल, 1930 साइबर धोखाधड़ी, 181 महिला, 1098 बच्चे, 14416 मानसिक स्वास्थ्य।"}
+ivr.emergency_label: {en: "Emergency numbers", hi: "आपातकालीन नंबर"}
+
+about.h1: {en: "How Sahi Darwaza works", hi: "सही दरवाज़ा कैसे काम करता है"}
+about.lead: {en: "One meaning engine, four screens: citizens, assisted intake, police and grievance desks, and oversight. The only AI model is Param 2 Embedding; everything else is plain rules and arithmetic.", hi: "एक अर्थ-इंजन, चार स्क्रीन: नागरिक, सहायता डेस्क, पुलिस और शिकायत डेस्क, और निगरानी। केवल एक AI मॉडल है, Param 2 Embedding; बाक़ी सब सीधे नियम और गणित है।"}
+about.how.h: {en: "From a complaint to the right door", hi: "शिकायत से सही दरवाज़े तक"}
+about.desk.h: {en: "On the desk side", hi: "डेस्क की ओर"}
+about.tag.rules: {en: "rules, no AI", hi: "नियम, AI नहीं"}
+about.tag.model: {en: "the only model call", hi: "एकमात्र मॉडल कॉल"}
+about.tag.math: {en: "arithmetic on vectors", hi: "वेक्टर पर गणित"}
+about.tag.curated: {en: "curated, cited content", hi: "जाँची, स्रोत सहित सामग्री"}
+about.flow.1.h: {en: "You write in any language", hi: "आप किसी भी भाषा में लिखते हैं"}
+about.flow.1.p: {en: "Typed by you, or by a CSC operator or call-taker. Voice is never converted to text.", hi: "आप ख़ुद लिखें, या CSC संचालक या कॉल लेने वाला लिखे। आवाज़ को कभी टेक्स्ट में नहीं बदला जाता।"}
+about.flow.2.h: {en: "Rules clean and read the text", hi: "नियम पाठ को साफ़ करके पढ़ते हैं"}
+about.flow.2.p: {en: "Unicode script ranges and word lists guess the language; phone numbers, UPI IDs and amounts are found with patterns; personal details are masked; the text is split into parts.", hi: "यूनिकोड लिपि-सीमाओं और शब्द-सूचियों से भाषा का अनुमान; पैटर्न से फ़ोन नंबर, UPI ID और रकम; निजी जानकारी छिपाई जाती है; पाठ हिस्सों में बाँटा जाता है।"}
+about.flow.3.h: {en: "Param 2 Embedding turns meaning into numbers", hi: "Param 2 Embedding अर्थ को संख्याओं में बदलता है"}
+about.flow.3.p: {en: "One request to POST /v1/embeddings with the complaint and its parts. Same meaning, same place, in any language.", hi: "शिकायत और उसके हिस्सों के साथ POST /v1/embeddings पर एक अनुरोध। एक ही अर्थ, एक ही जगह, किसी भी भाषा में।"}
+about.flow.4.h: {en: "Matching against doors", hi: "दरवाज़ों से मिलान"}
+about.flow.4.p: {en: "Compared with each door's official role and example complaints in many languages (precomputed). Crisis and urgency checks always run first. If two doors are close, you get a question instead of a guess.", hi: "हर दरवाज़े की आधिकारिक भूमिका और कई भाषाओं की उदाहरण शिकायतों से तुलना (पहले से गणना की हुई)। संकट और तात्कालिकता की जाँच हमेशा पहले। दो दरवाज़े क़रीब हों तो अनुमान की जगह सवाल पूछा जाता है।"}
+about.flow.5.h: {en: "Doors, reasons and rights", hi: "दरवाज़े, कारण और अधिकार"}
+about.flow.5.p: {en: "Helplines, portals and next steps are written and checked by people, with official sources. Nothing is generated.", hi: "हेल्पलाइन, पोर्टल और आगे के कदम लोगों ने लिखे और जाँचे हैं, सरकारी स्रोतों के साथ। कुछ भी अपने-आप नहीं लिखा जाता।"}
+about.flow.6.h: {en: "Repeats and duplicates", hi: "दोहराव और डुप्लिकेट"}
+about.flow.6.p: {en: "Same person + similar meaning + same door = a repeat, which means unresolved, so it is escalated, never dropped. Different people + same incident = one incident.", hi: "एक ही व्यक्ति + मिलता अर्थ + एक ही दरवाज़ा = दोहराव, यानी समस्या हल नहीं हुई, इसलिए ऊपर भेजी जाती है, कभी छोड़ी नहीं जाती। अलग लोग + एक ही घटना = एक घटना।"}
+about.flow.7.h: {en: "Scam campaigns across languages", hi: "भाषाओं के पार घोटाला अभियान"}
+about.flow.7.p: {en: "Shared phone numbers, UPI IDs and websites plus the same way of cheating join complaints from many states into one case.", hi: "साझा फ़ोन नंबर, UPI ID और वेबसाइट, और ठगी का एक ही तरीक़ा, कई राज्यों की शिकायतों को एक केस में जोड़ते हैं।"}
+about.flow.8.h: {en: "Meaning bridge, not translation", hi: "अर्थ-सेतु, अनुवाद नहीं"}
+about.flow.8.p: {en: "An officer sees the text in a script they can read (rule-based transliteration) and similar complaints in their own language.", hi: "अधिकारी पाठ को अपनी पढ़ी जा सकने वाली लिपि में (नियम-आधारित लिप्यंतरण) और अपनी भाषा की मिलती-जुलती शिकायतें देखता है।"}
+about.calls.h: {en: "Every model call this product makes", hi: "यह प्रोडक्ट जो भी मॉडल कॉल करता है"}
+about.calls.p: {en: "Param 2 Embedding via POST /v1/embeddings: one call per complaint analysis (the complaint and its parts in one batch). Knowledge-base vectors are precomputed. No other model is used.", hi: "Param 2 Embedding, POST /v1/embeddings के ज़रिए: हर शिकायत के विश्लेषण पर एक कॉल (शिकायत और उसके हिस्से एक साथ)। ज्ञान-आधार के वेक्टर पहले से बने हैं। कोई और मॉडल इस्तेमाल नहीं होता।"}
+about.calls.col.when: {en: "When", hi: "कब"}
+about.calls.col.call: {en: "Call", hi: "कॉल"}
+about.calls.col.inputs: {en: "Inputs", hi: "इनपुट"}
+about.calls.col.calls: {en: "Calls", hi: "कॉल"}
+about.calls.r1.when: {en: "A citizen, operator or desk analyses a complaint", hi: "नागरिक, संचालक या डेस्क किसी शिकायत का विश्लेषण करे"}
+about.calls.r1.inputs: {en: "1 complaint + its parts, in one batch (cached: the same text never costs twice)", hi: "1 शिकायत + उसके हिस्से, एक साथ (कैश: एक ही पाठ दोबारा ख़र्च नहीं करता)"}
+about.calls.r2.when: {en: "An officer corrects a door (learning loop)", hi: "अधिकारी दरवाज़ा सुधारे (सीखने की प्रक्रिया)"}
+about.calls.r2.inputs: {en: "1 masked complaint text, added as a new example", hi: "1 छिपाया गया शिकायत पाठ, नए उदाहरण के रूप में"}
+about.calls.r3.when: {en: "Building the knowledge base (offline, once)", hi: "ज्ञान-आधार बनाना (ऑफ़लाइन, एक बार)"}
+about.calls.r3.inputs: {en: "Door roles and example complaints, in batches", hi: "दरवाज़ों की भूमिका और उदाहरण शिकायतें, बैच में"}
+about.calls.r4.when: {en: "Saving to the desk, linking, radar, IVR, cards", hi: "डेस्क में सेव, जोड़ना, रडार, IVR, कार्ड"}
+about.calls.r4.call: {en: "No model call (reuses stored vectors, rules and arithmetic)", hi: "कोई मॉडल कॉल नहीं (रखे हुए वेक्टर, नियम और गणित)"}
+about.calls.never: {en: "Never used: /v1/rerank, /v1/score, any LLM, speech recognition, translation or language-detection models.", hi: "कभी इस्तेमाल नहीं: /v1/rerank, /v1/score, कोई LLM, आवाज़ पहचान, अनुवाद या भाषा-पहचान मॉडल।"}
+about.calls.live.h: {en: "Live count from the call log", hi: "कॉल लॉग से लाइव गिनती"}
+about.calls.live.total: {en: "{calls} calls with {inputs} texts so far ({errors} errors). Model: {model}; backend: {backend}.", hi: "अब तक {inputs} पाठों के साथ {calls} कॉल ({errors} त्रुटियाँ)। मॉडल: {model}; बैकएंड: {backend}।"}
+about.langs.h: {en: "Languages", hi: "भाषाएँ"}
+about.langs.p: {en: "You can write in English, Hinglish or any of the 22 scheduled languages. The screens are in English and Hindi; helpline numbers and icons work for everyone.", hi: "आप अंग्रेज़ी, हिंग्लिश या 22 अनुसूचित भाषाओं में से किसी में भी लिख सकते हैं। स्क्रीन अंग्रेज़ी और हिंदी में हैं; हेल्पलाइन नंबर और चित्र सबके लिए हैं।"}
+about.limits.h: {en: "Limitations (honestly)", hi: "सीमाएँ (ईमानदारी से)"}
+about.limits.1: {en: "It suggests where to go; it does not file complaints or replace a lawyer or the police.", hi: "यह बताता है कहाँ जाएँ; यह शिकायत दर्ज नहीं करता, न वकील या पुलिस की जगह लेता है।"}
+about.limits.2: {en: "Tested most in Hindi, English and Hinglish; other languages rely on cross-language matching and are less tested.", hi: "सबसे ज़्यादा परीक्षण हिंदी, अंग्रेज़ी और हिंग्लिश में; बाक़ी भाषाएँ अंतर-भाषा मिलान पर निर्भर हैं और कम परखी गई हैं।"}
+about.limits.3: {en: "Language detection uses script and word rules, so close languages in the same script (for example Hindi and Marathi) can be confused; you can always correct it.", hi: "भाषा पहचान लिपि और शब्द नियमों से होती है, इसलिए एक ही लिपि की मिलती भाषाएँ (जैसे हिंदी और मराठी) गड़बड़ा सकती हैं; आप इसे हमेशा सुधार सकते हैं।"}
+about.limits.4: {en: "Rights cards are in English and Hindi only for now.", hi: "अधिकार कार्ड अभी केवल अंग्रेज़ी और हिंदी में हैं।"}
+about.limits.5: {en: "Helplines and rules differ by state; we show national ones first.", hi: "हेल्पलाइन और नियम राज्य के हिसाब से अलग होते हैं; हम पहले राष्ट्रीय दिखाते हैं।"}
+about.limits.6: {en: "The desk and radar demo use synthetic, clearly labelled complaints, not real people.", hi: "डेस्क और रडार डेमो में नकली, साफ़ चिह्नित शिकायतें हैं, असली लोग नहीं।"}
+about.privacy.h: {en: "Privacy", hi: "निजता"}
+about.privacy.1: {en: "Phone numbers, account numbers, card and ID numbers are masked in every shared view.", hi: "हर साझा दृश्य में फ़ोन, खाता, कार्ड और पहचान नंबर छिपाए जाते हैं।"}
+about.privacy.2: {en: "Complainant references are stored only as scrambled codes, to spot repeats.", hi: "शिकायतकर्ता संदर्भ केवल कोड के रूप में रखे जाते हैं, दोहराव पहचानने के लिए।"}
+about.privacy.3: {en: "Sensitive complaints (sexual violence, children, domestic violence) are hidden in the inbox list.", hi: "संवेदनशील शिकायतें (यौन हिंसा, बच्चे, घरेलू हिंसा) इनबॉक्स सूची में छिपी रहती हैं।"}
+about.privacy.4: {en: "The open model weights can run inside a state data centre, so citizen data need not leave it.", hi: "ओपन मॉडल वेट्स राज्य डेटा सेंटर में चल सकते हैं, इसलिए नागरिकों का डेटा बाहर जाने की ज़रूरत नहीं।"}
+about.credits.h: {en: "Credits", hi: "आभार"}
+about.credits.p: {en: "Built with open-source software and official public information.", hi: "ओपन-सोर्स सॉफ़्टवेयर और सरकारी सार्वजनिक जानकारी से बनाया गया।"}
+about.credits.content: {en: "Helplines, portals and rights from official government sources (cybercrime.gov.in, NALSA, RBI, Department of Consumer Affairs, Tele-MANAS and others); each card lists its sources.", hi: "हेल्पलाइन, पोर्टल और अधिकार सरकारी स्रोतों से (cybercrime.gov.in, नालसा, RBI, उपभोक्ता मामले विभाग, टेली-मानस आदि); हर कार्ड में उसके स्रोत दिए हैं।"}

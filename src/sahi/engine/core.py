@@ -124,6 +124,7 @@ class Engine:
         for name, by_lang in pack.urgency.signals.items():
             sig_groups[name] = [(lg, w) for lg, ws in by_lang.items() for w in ws]
         ml = sig_groups.setdefault("money_lost", [])
+        ml.extend(sig_groups.pop("money_just_lost", []))  # pack alias
         ml.extend((lg, w) for lg, ws in DEFAULT_MONEY_LOST.items() for w in ws)
         self._signals = KeywordMatcher(sig_groups)
         self._raw = _raw if _raw is not None else self._embed_pack()
