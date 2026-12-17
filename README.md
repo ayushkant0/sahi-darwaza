@@ -2,11 +2,13 @@
 
 **Write your problem in any Indian language. Sahi Darwaza tells you which door to knock on: police station, cyber cell, consumer forum, labour office or free legal aid. It also connects complaints that belong together.**
 
-[![Live demo](https://img.shields.io/badge/Live%20demo-open-0b7a5f?style=flat-square)](#try-it) [![Model](https://img.shields.io/badge/AI%20model-Param%202%20Embedding%20only-252b8f?style=flat-square)](#every-model-call) [![No LLM](https://img.shields.io/badge/LLM%2Ftranslation%2Fspeech-none-5a5d82?style=flat-square)](#every-model-call) [![Languages](https://img.shields.io/badge/tested%20in-TODO%20languages-f5a600?style=flat-square)](#languages-tested) [![Licence](https://img.shields.io/badge/licence-Apache--2.0-blue?style=flat-square)](#credits-and-licences)
+[![Model](https://img.shields.io/badge/AI%20model-Param%202%20Embedding%20only-252b8f?style=flat-square)](#every-model-call) [![No LLM](https://img.shields.io/badge/LLM%2Ftranslation%2Fspeech-none-5a5d82?style=flat-square)](#every-model-call) [![Languages](https://img.shields.io/badge/routing-hi%20·%20en%20·%20Hinglish%20%7C%2022%20langs%20cross--lingual-f5a600?style=flat-square)](#languages-tested) [![Licence](https://img.shields.io/badge/licence-Apache--2.0-blue?style=flat-square)](#credits-and-licences)
 
 BharatGen Embeddathon 2026 · Techfest, IIT Bombay. **Param 2 Embedding is the only AI model in the product.** It finds and shows the right door. It never writes text.
 
-![TODO: screenshot. A Marathi complaint about a "digital arrest" call. Red 1930 golden-hour banner on top, "Cyber financial fraud" as the door, the 4-item checklist, and the slip.](extra/screenshots/citizen_marathi.png)
+![Citizen page on a phone: a complaint routed to its door, with the helplines, the checklist and the slip.](extra/screenshots/citizen_hi_mobile_result.png)
+
+![Department desk: inbox sorted by door and urgency, with repeat and campaign badges (synthetic data).](extra/screenshots/desk_en_desktop.png)
 
 ## The problem, with one example
 
@@ -20,14 +22,14 @@ India's grievance and justice system often fails at the first step: **intake**.
 
 > **Example.** A retired teacher in Nagpur types in Marathi:
 > *"एक तासापूर्वी व्हिडिओ कॉलवर एक माणूस CBI अधिकारी असल्याचे सांगत होता. त्याने मला धमकावून १ लाख २० हजार रुपये ट्रान्सफर करायला लावले."*
-> <!-- TODO: replace with the exact text and output from the running product -->
+> (Real output of the running product on this exact text: language detected `mr`, door `cyber_financial_fraud`, golden hour on.)
 >
 > Sahi Darwaza shows:
 > 1. 🔴 **Golden hour: call 1930 now** and report on cybercrime.gov.in, with a checklist (transaction ID/UTR, time, account, screenshots).
 > 2. Door: **Cyber financial fraud** (not the local police station queue). Free help: **15100** (NALSA legal aid).
 > 3. A **slip** in Marathi script/Hindi/English to show at any police station, with the Zero FIR right printed on it.
 >
-> On the desk side, this complaint is **linked** to [TODO n] earlier complaints in Hindi, Tamil and Bengali that share the same UPI ID. That makes one scam campaign, not [TODO n] separate cases.
+> On the desk side, complaints that share a phone number, UPI ID or website are **linked** across languages, so the desk sees one scam campaign instead of many separate cases (see the synthetic desk inbox and the linking numbers in [Results](#results)).
 
 ## What it does
 
@@ -45,11 +47,7 @@ India's grievance and justice system often fails at the first step: **intake**.
 
 ## Try it
 
-| | Link | Works after the event API closes (17 Dec, 18:00)? |
-|---|---|---|
-| **Live demo** (open Param 2 weights, self-hosted) | TODO URL | **Yes.** Type anything. It runs the same open-weight model ([parity](#every-model-call)). |
-| **Replay demo** (always on, static) | TODO GitHub Pages URL | Yes: [TODO n] prepared complaints in [TODO n] languages, real outputs |
-| **90-second video** | [extra/demo.mp4](extra/demo.mp4) TODO | — |
+Run it on any laptop with the open Param 2 weights ([How to run](#how-to-run), CPU only, ~8 GB RAM). It keeps working after the event API closes, because the local weights give the same vectors as the API ([parity](#every-model-call)). Pages: `/` citizen, `/assist` assisted intake, `/desk` department desk, `/radar` oversight, `/ivr` phone menu, `/about`.
 
 Try these (copy-paste):
 
@@ -58,7 +56,8 @@ Try these (copy-paste):
 | Hinglish | `mera beta school se ghar nahi aaya, 8 baj gaye, kahin nahi mil raha` | Missing person (crisis banner first) |
 | Hindi | `ठेकेदार ने दो महीने से मज़दूरी नहीं दी` | Labour office, **not police** |
 | English | `ATM didn't give cash but ₹10,000 was debited, bank not refunding for 12 days` | Bank → RBI ombudsman (**not** cyber fraud) |
-| TODO Tamil/Bengali from the crowd set | | |
+| Tamil | `என் கைப்பேசி இன்று காலை பேருந்தில் திருடப்பட்டது` | Lost/stolen phone (CEIR block) |
+| Bengali | `বাড়িওয়ালা আমার জমা দেওয়া টাকা ফেরত দিচ্ছে না` | Rent/tenancy (deposit) |
 
 > Demo data note: the desk inbox is **synthetic** (clearly labelled). Please don't type real names or numbers.
 
@@ -82,7 +81,7 @@ flowchart LR
 
 - **The only model is Param 2 Embedding.** Everything else is plain code: Unicode script ranges, regex, word lists, cosine similarity, kNN voting, margins, graph connected components, and rule-based transliteration.
 - **Knowledge pack** (`data/packs/core/`): 31 doors, each with an official mandate, 12–16 example complaints (hi/en/Hinglish) and 2–4 "not this door" counter-examples. It also holds crisis prototypes, clarifying questions, and cards per door with official source links. Adding a department means adding data, not code.
-- **Why it works across languages:** Param 2 puts a Tamil complaint and a Hindi example of the same problem close together, so ~500 Hindi/English examples route complaints in [TODO n tested] languages.
+- **Why it works across languages:** Param 2 puts a Tamil complaint and a Hindi example of the same problem close together, so ~500 Hindi/English examples route complaints in other languages too: cross-lingual matching is ≥ 92% top-1 in 19 of 22 scheduled languages (IN22).
 
 ## Every model call
 
@@ -90,19 +89,19 @@ flowchart LR
 
 | # | When | Text sent | Endpoint | Calls | Cached? |
 |---|---|---|---|---|---|
-| 1 | Build the index (`scripts/build_index.py`, once) | Door mandates (en/hi), example and counter-example complaints, crisis and urgency prototypes. Documents get **no** instruction. | `POST /v1/embeddings` | TODO n texts in TODO n requests (batches of 32) | Yes, on disk. The app never re-embeds the pack at start-up. |
-| 2 | Each analysis (`POST /api/analyze`) | The user's complaint, plus up to 6 clauses if it is long, with instruction `"Retrieve text based on user query."` | `POST /v1/embeddings` | **1 request** with 1–TODO texts; **0** if seen before | Yes |
+| 1 | Build the index (`scripts/build_index.py`, once) | Door mandates (en/hi), example and counter-example complaints, crisis and urgency prototypes. Documents get **no** instruction. | `POST /v1/embeddings` | 842 texts in 28 requests (batches of 32) | Yes, on disk. The app never re-embeds the pack at start-up. |
+| 2 | Each analysis (`POST /api/analyze`) | The user's complaint, plus up to 6 clauses if it is long, with instruction `"Retrieve text based on user query."` | `POST /v1/embeddings` | **1 request** with 1–7 texts; **0** if seen before | Yes |
 | 3 | Clarifying answer, desk submit, officer override (learning) | Nothing new: these reuse the vector from #2 | — | **0** | — |
-| 4 | Synthetic desk inbox (`data/demo/`, once) | 385 synthetic complaints | `POST /v1/embeddings` | TODO | Yes |
-| 5 | Evaluation (`python -m evaluation.run`) | Dev and test complaints | `POST /v1/embeddings` | TODO | Yes |
-| 6 | Parity check (`scripts/parity_check.py`) | TODO 32 fixed sentences, sent to both the event API and the open weights | event API + local | TODO 1 API request | — |
+| 4 | Synthetic desk inbox (`data/demo/`, once) | 385 synthetic complaints (348 distinct texts; repeats share a vector) | `POST /v1/embeddings` | 348 texts in 11 requests | Yes |
+| 5 | Evaluation (`python -m evaluation.run`) | Dev and test complaints, IN22 sentences, robustness variants | `POST /v1/embeddings` | 1 request per complaint (batched for IN22) | Yes |
+| 6 | Parity check (`scripts/parity_check.py`) | 16 fixed sentences (en, hi, Hinglish, Tamil, Bengali, Santali), sent to both the event API and the open weights | event API + local | **1 API request** (265 tokens) | — |
 
 **Where the model runs.**
 - Two backends serve the **same open-weight model**, and the code path is identical:
   - the BharatGen event API (`https://api-3cf4b59f.bharatgen.com/v1`, used until 17 Dec 18:00);
   - [`bharatgenai/Param2-Embedding-1.4B`](https://huggingface.co/bharatgenai/Param2-Embedding-1.4B) (Apache-2.0), served by `scripts/local_embed_server.py` with the same `/v1/embeddings` request shape.
-- Parity on TODO n sentences: mean cosine **TODO** (min TODO) between API and local vectors.
-- API requests used in total: **TODO / 100**.
+- Parity on 16 sentences in 6 languages/scripts: mean cosine **0.99999** (min 0.99998) between API and local vectors; pairwise-similarity Spearman 0.9999. Same at 1024 and 256 dimensions. Report: [`evaluation/results/parity_api_vs_local.json`](evaluation/results/parity_api_vs_local.json) (from `scripts/parity_check.py`).
+- Event API used in total: **1 request, 265 tokens, cost 0.0265 of the 100 credit**. Everything else ran on the identical open weights, locally.
 
 **Not model calls** (plain code, listed so nothing is hidden):
 - Unicode script-range language guess, plus function-word rules.
@@ -111,7 +110,7 @@ flowchart LR
 - Clause splitting on punctuation and conjunctions.
 - Cosine similarity, kNN vote and margins.
 - Crisis/urgency word lists.
-- The connected-components campaign graph.
+- The connected-components campaign graph, and average-linkage clustering of Param 2 vectors (scikit-learn `AgglomerativeClustering`, a plain distance algorithm, not a model) to suggest new themes on the radar.
 - Rule-based transliteration (`indic-transliteration`).
 - BM25 is used **only as an evaluation baseline**; it does not run in the product.
 
@@ -135,43 +134,53 @@ It also runs as a test (`tests/test_rules_audit.py`).
 
 Every product input language is accepted: the 22 scheduled languages, English and Hinglish. The UI and the cards are in **Hindi and English**. Helpline numbers and icons are language-free.
 
-| Language | Script | Test complaints (n) | Written by | Top-1 door | Top-3 door |
-|---|---|---|---|---|---|
-| Hindi | Devanagari | TODO | team | TODO | TODO |
-| English | Latin | TODO | team | TODO | TODO |
-| Hinglish | Latin | TODO | team | TODO | TODO |
-| TODO (crowd languages with n ≥ 10) | | | native speakers (Google Form) | | |
-| Other languages with n < 10 | | TODO (merged) | | TODO | TODO |
+Two kinds of evidence, kept apart:
 
-For the submission form: **"Languages tested on" = TODO** (only languages with ≥ 10 human-written test complaints).
+**1. Routing (31 doors), Hindi / English / Hinglish.**
+
+| Language | Script | Dev set (AI-drafted, used for tuning) n · top-1 · top-3 | Human-written test (teammate) n · top-1 |
+|---|---|---|---|
+| Hindi | Devanagari | 67 · 92.5% · 97.0% | collection in progress |
+| English | Latin | 77 · 92.2% · 93.5% | collection in progress |
+| Hinglish | Latin | 65 · 83.1% · 84.6% | 6 · 50.0% (3 misses shown below) |
+
+**2. All 22 scheduled languages (IN22-Conv, AI4Bharat, 100 sentences each):** Param 2 matches a sentence to its own English translation at top-1 **≥ 92% in 19 of 22 languages** (Kashmiri 83%, Santali 88%, Manipuri 56%), and our rule-based language guess is right **95.2%** of the time on average. Because routing compares meaning, not words, a Tamil or Bengali complaint lands near the Hindi/English examples of the same problem (see the Tamil and Bengali rows in [Try it](#try-it)). Full table: [`evaluation/REPORT.md`](evaluation/REPORT.md).
+
+For the submission form, **"Languages tested on" = Hindi, English, Hinglish** (routing), **plus all 22 scheduled languages for cross-lingual matching** (IN22).
 
 ## Results
 
 Full report: [`evaluation/REPORT.md`](evaluation/REPORT.md). Every number is reproducible with `python -m evaluation.run`.
 
-- **Test data is human-written only:** by the two of us (hi/en/Hinglish) and by native speakers through a public form, in TODO n languages.
-- The knowledge-pack examples are separate.
-- We checked for leakage: no test complaint is within cosine 0.95 of any pack example (TODO).
+- **Human-written test data:** the teammate's list, collected over WhatsApp, is locked (`data/eval/test_team.jsonl`) and labelled with the door the writer chose. Friends' replies in other languages are still arriving; the converter (`python -m evaluation.convert_whatsapp`) and the evaluation re-run in one command.
+- **Dev set:** 209 AI-drafted complaints used to tune thresholds. It is **not** a test score and is shown only so you can see the baselines and the effect of each rule.
+- Leakage check: every dev complaint is compared to the 527 pack examples (shared 5-grams, trigram Jaccard); 24 share at least one 5-gram, max Jaccard 0.55. Listed in the report.
 
-| Metric (test set, n = TODO) | Keyword search (BM25) | **Sahi Darwaza** |
+| Metric | BM25 keyword search | **Sahi Darwaza** |
 |---|---|---|
-| Right door, top-1 (31 doors) | TODO | **TODO** (95% CI TODO) |
-| Right door in top 3 | TODO | **TODO** |
-| Right group (police / cyber / civil / civic / welfare / legal / crisis) | TODO | **TODO** |
-| **Severe misroute** (e.g. assault sent to the consumer forum) ↓ | TODO | **TODO** |
-| **Crisis recall** (crisis complaints that got the emergency banner) | — | **TODO** (n = TODO) |
-| Scam campaign linking, pairwise F1 (shared phone/UPI across languages) | — | **TODO** |
-| Abstains / asks a question instead of guessing | — | TODO % |
-| Latency per analysis, p50 / p95 (CPU, open weights) | — | TODO / TODO ms |
+| Right door, top-1 (31 doors), **dev**, n = 209 | 64.6% (best view) · 81.8% (one doc per door) | **89.5%** (95% CI 85–93%) |
+| Right door in top 3, dev | 84.2% · 92.8% | **91.9%** (raw door scores: 98.1%) |
+| **Severe misroute** (e.g. assault sent to a civil office), dev ↓ | 2.4% · 2.9% | **1.0%** |
+| **Crisis recall**, dev (crisis complaints that got the emergency banner) | — | **13 / 13**, false alarms 7.1% |
+| Right door, top-1, **human test** (teammate, Hinglish), n = 6 | 33.3% | **50.0%** (n is far too small to conclude anything) |
+| Scam campaign linking on the synthetic inbox (6 gold campaigns, 349 complaints) | — | precision **1.00**, recall 0.81, F1 **0.90** |
+| Abstains or asks a question instead of guessing, dev | — | 7.7% abstain, 2.4% clarify |
+| Latency per analysis, CPU, open weights, uncached (mean / p95) | — | **638 / 968 ms** (cached: 4 / 10 ms) |
 
-**Measured but not used:** TODO (e.g. 256 vs 2048 dimensions, BM25 fusion, mandate-only routing).
-**Where it fails:** [failure gallery](evaluation/REPORT.md#failures) (TODO).
+**The 3 human-test misses**, unedited. We keep the writer's label even where our answer is defensible:
+- "Traffic police ne overspeeding ka galat chalan kata" → we said *road/traffic*; label *local police*.
+- "1000 do nahi to bag me smuggling ka saman rakh kar andar kar dunga" (a policeman threatening) → we said *complaint against police*; label *local police*.
+- "Galti se 20000 bhej diye, QR scan karke 19800 return kar do" (a scam message) → we asked *fraud or bank error?* with *bank* first; label *cyber fraud*.
+
+**Measured but not used** (dev, forced top-1 from raw door scores): 1024 dims 91.9% vs 2048 dims 89.0%, within noise, so we kept full size; no query instruction 89.5%; mandates only 74.2%, so the example complaints matter; dropping counter-examples 90.0%.
+**Robustness** (dev, rule-generated noise): typos −1.5 pts, SMS spellings/emoji +1.4, code-mixing 0, missing matras −10.4, **romanising Hindi −28.8** (biggest weakness), truncation −5.9.
+**Where it fails:** the failure gallery in [`evaluation/REPORT.md`](evaluation/REPORT.md) lists every miss.
 
 ## Limitations
 
 - **Output is in Hindi and English only.** A Tamil user is routed correctly from Tamil text, but reads the cards in English/Hindi. Helpline numbers and icons are language-free. Translating cards needs human translators; we did not use machine translation.
-- **Knowledge-pack examples were drafted with AI help** and reviewed by us (TODO n reviewed). The test data is human-written. The two are kept apart and checked for overlap.
-- **Small test set** in most languages (see n above). **Manipuri** is weak in the model itself (model card), and **romanised non-Hindi text** (Tanglish, Banglish) is weak: TODO measured.
+- **Knowledge-pack examples were drafted with AI help** (527, all marked `ai-drafted`) and spot-checked by us. The test data is human-written. The two are kept apart and checked for overlap.
+- **Small test set** in most languages (see n above). **Manipuri** is weak in the model itself (model card), and **romanised text is the weakest input**: machine-romanised Hindi drops top-1 by 29 points on dev (Hinglish as people really type it does better: 83%). Romanised Tamil/Bengali was not measured.
 - **Very short complaints** ("fraud", "paisa gaya") get a clarifying question, not a door.
 - **Not legal advice.** It points to the right office and the citizen's rights; officers decide.
 - **Helpline numbers and URLs** were checked against official pages on 17 Dec 2026 (85 of 89 confirmed; the 4 unconfirmed are marked `verified: false`). Unverified items are hidden.
@@ -181,7 +190,7 @@ Full report: [`evaluation/REPORT.md`](evaluation/REPORT.md). Every number is rep
 ## Future plans
 
 - **Plug into existing portals** as an API (`/api/analyze`): CPGRAMS, state police citizen portals, NCRP/1930, 112 dispatch, Tele-Law CSCs. Intake gets better without anyone switching apps.
-- **On-premise and sovereign:** the open weights run inside a state data centre, so no citizen data leaves (DPDP Act). Scale (TODO measured throughput) covers national volume: ~6,600 cyber complaints a day is under 0.1 per second.
+- **On-premise and sovereign:** the open weights run inside a state data centre, so no citizen data leaves (DPDP Act). Measured on a 20-core CPU: ~0.5 s per complaint and ~4 complaints/s in batches, which covers national volume: ~6,600 cyber complaints a day is under 0.1 per second.
 - **Channels:** WhatsApp/SMS. An IVR "press 1 for money fraud" tree built from the same door taxonomy (`ivr.yaml`, try it at `/ivr`), so it works on any phone without AI.
 - **Packs per state and department,** with local helplines and offices, and cards translated by human translators into all 22 languages.
 - **Officer feedback loop:** each override becomes a new example, so routing improves without training.
@@ -208,7 +217,7 @@ python -m evaluation.run --backend local
 pytest -q                                      # unit tests (no model needed)
 ```
 
-TODO: verify every command on a clean clone. Using the event API instead (only until 17 Dec 18:00): set `SAHI_EMBED_BACKEND=api`, `PARAM_API_KEY=…`, `SAHI_ALLOW_API=1`.
+Using the event API instead (only until 17 Dec 18:00): set `SAHI_EMBED_BACKEND=api`, `PARAM_API_KEY=…`, `SAHI_ALLOW_API=1`.
 
 ## Repo layout
 
@@ -233,16 +242,16 @@ extra/             screenshots, demo video
 
 - **Model:** [Param 2 Embedding](https://huggingface.co/bharatgenai/Param2-Embedding-1.4B) by BharatGen (Apache-2.0).
 - **Data:**
-  - Door mandates, helplines and cards cite official sources: cybercrime.gov.in, NALSA, National Consumer Helpline, RBI CMS, Sanchar Saathi, state police and others. The full list is in [`docs/CREDITS.md`](docs/CREDITS.md) (TODO).
+  - Door mandates, helplines and cards cite official sources: cybercrime.gov.in, NALSA, National Consumer Helpline, RBI CMS, Sanchar Saathi, state police and others. The full list is in [`docs/CREDITS.md`](docs/CREDITS.md).
   - IN22-Conv (AI4Bharat, CC-BY-4.0), used for the 22-language cross-lingual check and the language-ID rule accuracy.
-- **Libraries:** FastAPI, Uvicorn, Pydantic, NumPy, PyYAML, httpx, regex, indic-transliteration, rank-bm25 and scikit-learn (evaluation baselines), Transformers and PyTorch (local model server only), pytest. Versions and licences are in `requirements.txt` and [`docs/CREDITS.md`](docs/CREDITS.md).
+- **Libraries:** FastAPI, Uvicorn, Pydantic, NumPy, PyYAML, httpx, regex, indic-transliteration, rank-bm25 (evaluation baseline only), scikit-learn (clustering of Param 2 vectors on the radar; no learned model), Transformers and PyTorch (local model server only), pytest. Versions and licences are in `requirements.txt` and [`docs/CREDITS.md`](docs/CREDITS.md).
 - **Code licence:** Apache-2.0 ([`LICENSE`](LICENSE)). The Param 2 Embedding model weights are not in this repo; they are Apache-2.0 from BharatGen on Hugging Face. Helpline names and numbers are public information from the government sources listed in `data/packs/core/doors.yaml`.
 
 ## How we used AI tools (honest disclosure)
 
 - **Code** was written with an AI coding assistant (Claude Code), which the rules allow. None of it runs inside the product.
-- **Knowledge-pack content** (door descriptions, example complaints, cards) was drafted with AI help and then reviewed by the team. Each item is marked `source: ai-drafted | team | official` in the pack files. TODO counts.
-- **Test data is never AI-written.** It comes from the team and from native speakers (Google Form, [questions](docs/google_form.md)).
+- **Knowledge-pack content** (door descriptions, example complaints, cards) was drafted with AI help and then spot-checked by the team. Each example is marked with its source; all 527 example complaints are `ai-drafted`. Helpline numbers come from official pages.
+- **Test data is never AI-written.** It comes from the team and from native speakers, collected as plain WhatsApp/SMS replies ([the messages we sent](docs/HELP_US_TEST.md), [the 18 situations and answer key](docs/google_form.md)).
 - **Inside the running product: Param 2 Embedding only.**
 
 ## Team

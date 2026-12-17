@@ -1,0 +1,164 @@
+[
+  {
+    "id": "team_ee4559560a",
+    "lang": "hi-Latn",
+    "gold": "local_police",
+    "top": [
+      "local_police"
+    ],
+    "scores": [
+      0.6149
+    ],
+    "abstain": false,
+    "abstain_reason": null,
+    "clarify": null,
+    "crisis": [],
+    "lang_pred": "hi-Latn",
+    "latency_ms": 474.2,
+    "model_calls": 1,
+    "confidence": 0.6149,
+    "raw_top": [
+      "local_police",
+      "complaint_against_police",
+      "women_safety"
+    ],
+    "s1": 0.6148726344108582,
+    "s2": 0.3453696072101593
+  },
+  {
+    "id": "team_ed6981c82d",
+    "lang": "hi-Latn",
+    "gold": "local_police",
+    "top": [
+      "road_accident_traffic"
+    ],
+    "scores": [
+      0.5271
+    ],
+    "abstain": false,
+    "abstain_reason": null,
+    "clarify": null,
+    "crisis": [],
+    "lang_pred": "hi-Latn",
+    "latency_ms": 1082.1,
+    "model_calls": 1,
+    "confidence": 0.5271,
+    "raw_top": [
+      "road_accident_traffic",
+      "complaint_against_police",
+      "child_protection"
+    ],
+    "s1": 0.5271413326263428,
+    "s2": 0.39717793464660645
+  },
+  {
+    "id": "team_15e34f4347",
+    "lang": "hi-Latn",
+    "gold": "local_police",
+    "top": [
+      "complaint_against_police"
+    ],
+    "scores": [
+      0.4261
+    ],
+    "abstain": false,
+    "abstain_reason": null,
+    "clarify": null,
+    "crisis": [],
+    "lang_pred": "hi-Latn",
+    "latency_ms": 525.3,
+    "model_calls": 1,
+    "confidence": 0.4261,
+    "raw_top": [
+      "complaint_against_police",
+      "drugs_narcotics",
+      "consumer"
+    ],
+    "s1": 0.4261086583137512,
+    "s2": 0.34845292568206787
+  },
+  {
+    "id": "team_8f6f7c74f6",
+    "lang": "hi-Latn",
+    "gold": "cyber_financial_fraud",
+    "top": [
+      "cyber_financial_fraud"
+    ],
+    "scores": [
+      0.4975
+    ],
+    "abstain": false,
+    "abstain_reason": null,
+    "clarify": null,
+    "crisis": [],
+    "lang_pred": "hi-Latn",
+    "latency_ms": 510.7,
+    "model_calls": 1,
+    "confidence": 0.4975,
+    "raw_top": [
+      "cyber_financial_fraud",
+      "complaint_against_police",
+      "corruption_officials"
+    ],
+    "s1": 0.4974515736103058,
+    "s2": 0.3253900706768036
+  },
+  {
+    "id": "team_3c02d8132f",
+    "lang": "hi-Latn",
+    "gold": "cyber_financial_fraud",
+    "top": [
+      "banking_ombudsman",
+      "cyber_financial_fraud"
+    ],
+    "scores": [
+      0.4919,
+      0.4698
+    ],
+    "abstain": false,
+    "abstain_reason": null,
+    "clarify": [
+      "cyber_financial_fraud",
+      "banking_ombudsman"
+    ],
+    "crisis": [],
+    "lang_pred": "hi-Latn",
+    "latency_ms": 627.3,
+    "model_calls": 1,
+    "confidence": 0.4919,
+    "raw_top": [
+      "banking_ombudsman",
+      "cyber_financial_fraud",
+      "consumer"
+    ],
+    "s1": 0.4918718934059143,
+    "s2": 0.46978577971458435,
+    "after_clarify": "cyber_financial_fraud"
+  },
+  {
+    "id": "team_d9264f6893",
+    "lang": "hi-Latn",
+    "gold": "cyber_financial_fraud",
+    "top": [
+      "cyber_financial_fraud"
+    ],
+    "scores": [
+      0.5168
+    ],
+    "abstain": false,
+    "abstain_reason": null,
+    "clarify": null,
+    "crisis": [],
+    "lang_pred": "hi-Latn",
+    "latency_ms": 610.3,
+    "model_calls": 1,
+    "confidence": 0.5168,
+    "raw_top": [
+      "cyber_financial_fraud",
+      "telecom_spam",
+      "cyber_harassment_extortion"
+    ],
+    "s1": 0.5167742371559143,
+    "s2": 0.400691419839859
+  }
+]

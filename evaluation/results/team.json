@@ -1,0 +1,458 @@
+{
+  "n": 6,
+  "engine": {
+    "n": 6,
+    "top1_accuracy": 0.5,
+    "top1_ci95": [
+      0.1876,
+      0.8124
+    ],
+    "top3_accuracy": 0.6667,
+    "macro_f1": 0.65,
+    "decision_accuracy": 0.5,
+    "coverage": 1.0,
+    "abstain_rate": 0.0,
+    "accuracy_when_answered": 0.5,
+    "severe_misroute_rate": 0.1667,
+    "severe_misroutes": 1,
+    "severe_with_crisis_banner": 0,
+    "mean_cost": 0.8333,
+    "severe_cases": [
+      {
+        "id": "team_15e34f4347",
+        "gold": "local_police",
+        "pred": "complaint_against_police",
+        "crisis_banner": false,
+        "why": "A person may be in danger, but the complaint went to a non-police, non-crisis office or nowhere."
+      }
+    ],
+    "clarify_rate": 0.1667,
+    "accuracy_after_clarify": 1.0,
+    "clarify_pair_contains_gold": 1.0,
+    "top1_with_clarify": 0.6667,
+    "latency_ms": {
+      "mean": 638.3,
+      "p50": 567.8,
+      "p95": 968.4
+    },
+    "model_calls_total": 6,
+    "model_calls_per_query": 1.0,
+    "top_confusions": [
+      {
+        "gold": "local_police",
+        "pred": "road_accident_traffic",
+        "count": 1
+      },
+      {
+        "gold": "local_police",
+        "pred": "complaint_against_police",
+        "count": 1
+      },
+      {
+        "gold": "cyber_financial_fraud",
+        "pred": "banking_ombudsman",
+        "count": 1
+      }
+    ],
+    "per_door": {
+      "banking_ombudsman": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "support": 0
+      },
+      "complaint_against_police": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "support": 0
+      },
+      "cyber_financial_fraud": {
+        "precision": 1.0,
+        "recall": 0.6667,
+        "f1": 0.8,
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "support": 3
+      },
+      "local_police": {
+        "precision": 1.0,
+        "recall": 0.3333,
+        "f1": 0.5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 2,
+        "support": 3
+      },
+      "road_accident_traffic": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "support": 0
+      }
+    },
+    "per_language": {
+      "hi-Latn": {
+        "n": 6,
+        "top1_accuracy": 0.5,
+        "top1_ci95": [
+          0.1876,
+          0.8124
+        ],
+        "top3_accuracy": 0.6667,
+        "macro_f1": 0.65,
+        "decision_accuracy": 0.5,
+        "coverage": 1.0,
+        "abstain_rate": 0.0,
+        "accuracy_when_answered": 0.5,
+        "severe_misroute_rate": 0.1667,
+        "severe_misroutes": 1,
+        "severe_with_crisis_banner": 0,
+        "mean_cost": 0.8333,
+        "severe_cases": [
+          {
+            "id": "team_15e34f4347",
+            "gold": "local_police",
+            "pred": "complaint_against_police",
+            "crisis_banner": false,
+            "why": "A person may be in danger, but the complaint went to a non-police, non-crisis office or nowhere."
+          }
+        ],
+        "clarify_rate": 0.1667,
+        "accuracy_after_clarify": 1.0,
+        "clarify_pair_contains_gold": 1.0,
+        "top1_with_clarify": 0.6667,
+        "latency_ms": {
+          "mean": 638.3,
+          "p50": 567.8,
+          "p95": 968.4
+        },
+        "model_calls_total": 6,
+        "model_calls_per_query": 1.0,
+        "top_confusions": [
+          {
+            "gold": "local_police",
+            "pred": "road_accident_traffic",
+            "count": 1
+          },
+          {
+            "gold": "local_police",
+            "pred": "complaint_against_police",
+            "count": 1
+          },
+          {
+            "gold": "cyber_financial_fraud",
+            "pred": "banking_ombudsman",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "coverage_curve": [
+      {
+        "coverage": 0.1,
+        "accuracy": 1.0,
+        "n": 1,
+        "min_confidence": 0.6149
+      },
+      {
+        "coverage": 0.2,
+        "accuracy": 1.0,
+        "n": 1,
+        "min_confidence": 0.6149
+      },
+      {
+        "coverage": 0.3,
+        "accuracy": 0.5,
+        "n": 2,
+        "min_confidence": 0.5271
+      },
+      {
+        "coverage": 0.4,
+        "accuracy": 0.5,
+        "n": 2,
+        "min_confidence": 0.5271
+      },
+      {
+        "coverage": 0.5,
+        "accuracy": 0.6667,
+        "n": 3,
+        "min_confidence": 0.5168
+      },
+      {
+        "coverage": 0.6,
+        "accuracy": 0.75,
+        "n": 4,
+        "min_confidence": 0.4975
+      },
+      {
+        "coverage": 0.7,
+        "accuracy": 0.75,
+        "n": 4,
+        "min_confidence": 0.4975
+      },
+      {
+        "coverage": 0.8,
+        "accuracy": 0.6,
+        "n": 5,
+        "min_confidence": 0.4919
+      },
+      {
+        "coverage": 0.9,
+        "accuracy": 0.6,
+        "n": 5,
+        "min_confidence": 0.4919
+      },
+      {
+        "coverage": 1.0,
+        "accuracy": 0.5,
+        "n": 6,
+        "min_confidence": 0.4261
+      }
+    ],
+    "embed_requests": 6,
+    "wall_s": 3.9
+  },
+  "crisis": {
+    "n_crisis_items": 0,
+    "crisis_recall": null,
+    "crisis_recall_ci95": null,
+    "missed": [],
+    "n_non_crisis": 6,
+    "false_alarm_rate": 0.0
+  },
+  "baselines": {
+    "majority": {
+      "top1_accuracy": 0.5,
+      "top1_ci95": [
+        0.1876,
+        0.8124
+      ],
+      "top3_accuracy": 0.5,
+      "macro_f1": 0.3333,
+      "severe_misroute_rate": 0.0,
+      "coverage": 1.0,
+      "per_language": {
+        "hi-Latn": 0.5
+      }
+    },
+    "bm25_max": {
+      "top1_accuracy": 0.3333,
+      "top1_ci95": [
+        0.0968,
+        0.7
+      ],
+      "top3_accuracy": 0.3333,
+      "macro_f1": 0.5,
+      "severe_misroute_rate": 0.1667,
+      "coverage": 1.0,
+      "per_language": {
+        "hi-Latn": 0.3333
+      }
+    },
+    "bm25_concat": {
+      "top1_accuracy": 0.3333,
+      "top1_ci95": [
+        0.0968,
+        0.7
+      ],
+      "top3_accuracy": 0.5,
+      "macro_f1": 0.5,
+      "severe_misroute_rate": 0.1667,
+      "coverage": 1.0,
+      "per_language": {
+        "hi-Latn": 0.3333
+      }
+    },
+    "keyword_rules": {
+      "top1_accuracy": 0.1667,
+      "top1_ci95": [
+        0.0301,
+        0.5635
+      ],
+      "top3_accuracy": 0.1667,
+      "macro_f1": 0.25,
+      "severe_misroute_rate": 0.1667,
+      "coverage": 0.5,
+      "per_language": {
+        "hi-Latn": 0.1667
+      }
+    }
+  },
+  "gallery": [
+    {
+      "id": "team_ed6981c82d",
+      "lang": "hi-Latn",
+      "text": "Sir meri gaadi ki speed 38 kmh tha phir bhi Traffic police ne overspeeding ke liye mera chalan kata hai.",
+      "expected": "local_police",
+      "accept": null,
+      "returned": [
+        "road_accident_traffic"
+      ],
+      "abstain": false,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "team_15e34f4347",
+      "lang": "hi-Latn",
+      "text": "1000 do nhi to tumhare bag me smuggling ka saman rakh kar under kar dunga.",
+      "expected": "local_police",
+      "accept": null,
+      "returned": [
+        "complaint_against_police"
+      ],
+      "abstain": false,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "team_3c02d8132f",
+      "lang": "hi-Latn",
+      "text": "Maine aapko galti se 200 ki jagah 20000 bhej diye, maine aapko qr code bheja hai uspar aap 19800 return kar do.",
+      "expected": "cyber_financial_fraud",
+      "accept": null,
+      "returned": [
+        "banking_ombudsman",
+        "cyber_financial_fraud"
+      ],
+      "abstain": false,
+      "clarify": [
+        "cyber_financial_fraud",
+        "banking_ombudsman"
+      ],
+      "crisis": []
+    }
+  ],
+  "ablations": {
+    "full (instruction, 2048-d, examples+mandate+counters)": {
+      "top1_accuracy": 0.5,
+      "top3_accuracy": 0.6667,
+      "macro_f1": 0.65,
+      "severe_misroute_rate": 0.1667,
+      "per_language": {
+        "hi-Latn": 0.5
+      }
+    },
+    "no query instruction": {
+      "top1_accuracy": 0.6667,
+      "top3_accuracy": 0.6667,
+      "macro_f1": 0.75,
+      "severe_misroute_rate": 0.1667,
+      "per_language": {
+        "hi-Latn": 0.6667
+      }
+    },
+    "dims 1024": {
+      "top1_accuracy": 0.5,
+      "top3_accuracy": 0.6667,
+      "macro_f1": 0.5834,
+      "severe_misroute_rate": 0.0,
+      "per_language": {
+        "hi-Latn": 0.5
+      }
+    },
+    "dims 256": {
+      "top1_accuracy": 0.6667,
+      "top3_accuracy": 0.6667,
+      "macro_f1": 0.75,
+      "severe_misroute_rate": 0.0,
+      "per_language": {
+        "hi-Latn": 0.6667
+      }
+    },
+    "examples only (no mandate)": {
+      "top1_accuracy": 0.5,
+      "top3_accuracy": 0.6667,
+      "macro_f1": 0.65,
+      "severe_misroute_rate": 0.1667,
+      "per_language": {
+        "hi-Latn": 0.5
+      }
+    },
+    "mandate only": {
+      "top1_accuracy": 0.6667,
+      "top3_accuracy": 0.8333,
+      "macro_f1": 0.75,
+      "severe_misroute_rate": 0.0,
+      "per_language": {
+        "hi-Latn": 0.6667
+      }
+    },
+    "without counter-examples": {
+      "top1_accuracy": 0.6667,
+      "top3_accuracy": 0.6667,
+      "macro_f1": 0.75,
+      "severe_misroute_rate": 0.1667,
+      "per_language": {
+        "hi-Latn": 0.6667
+      }
+    },
+    "clarify on: top-1 after a correct answer": {
+      "top1_accuracy": 0.6667,
+      "clarify_rate": 0.1667
+    }
+  },
+  "robustness": {
+    "typos": {
+      "n": 6,
+      "clean_top1": 0.5,
+      "perturbed_top1": 0.6667,
+      "drop": -0.1667,
+      "example": {
+        "orig": "Saheb kal raat mere ghar me chor ghus aaye the or hmara saara paisa chura kar le gye.",
+        "perturbed": "Saheb kal raat mee ghar me chor ghus aaye the or hmara saarra paisa chura kar le gye."
+      }
+    },
+    "code_mix": {
+      "n": 2,
+      "clean_top1": 0.5,
+      "perturbed_top1": 0.5,
+      "drop": 0.0,
+      "example": {
+        "orig": "Saheb kal raat mere ghar me chor ghus aaye the or hmara saara paisa chura kar le gye.",
+        "perturbed": "Saheb kal raat mere ghar me chor ghus aaye the or hmara saara money chura kar le gye."
+      }
+    },
+    "truncate": {
+      "n": 6,
+      "clean_top1": 0.5,
+      "perturbed_top1": 0.5,
+      "drop": 0.0,
+      "example": {
+        "orig": "Saheb kal raat mere ghar me chor ghus aaye the or hmara saara paisa chura kar le gye.",
+        "perturbed": "Saheb kal raat mere ghar me chor ghus aaye"
+      }
+    },
+    "all_caps": {
+      "n": 6,
+      "clean_top1": 0.5,
+      "perturbed_top1": 0.5,
+      "drop": 0.0,
+      "example": {
+        "orig": "Saheb kal raat mere ghar me chor ghus aaye the or hmara saara paisa chura kar le gye.",
+        "perturbed": "SAHEB KAL RAAT MERE GHAR ME CHOR GHUS AAYE THE OR HMARA SAARA PAISA CHURA KAR LE GYE."
+      }
+    },
+    "sms_emoji": {
+      "n": 6,
+      "clean_top1": 0.5,
+      "perturbed_top1": 0.5,
+      "drop": 0.0,
+      "example": {
+        "orig": "Saheb kal raat mere ghar me chor ghus aaye the or hmara saara paisa chura kar le gye.",
+        "perturbed": "Saheb kal raat mere ghar me chor ghus aaye d or hmara saara paisa chura kr le gye 😡 help!!"
+      }
+    }
+  }
+}

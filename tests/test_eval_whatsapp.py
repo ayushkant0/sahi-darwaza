@@ -67,3 +67,19 @@ def test_team_parsing(tmp_path, monkeypatch):
 def test_door_order_matches_pack():
     from evaluation.common import DOOR_IDS
     assert set(cw.TEAM_DOOR_ORDER) == set(DOOR_IDS)
+
+
+def test_team_sections(tmp_path, monkeypatch):
+    team = """> 1 Chori, maar-peet, dhamki (police station)
+1. kal raat ghar me chor ghus aaye aur paisa le gaye
+2. padosi ne dhamki di
+> 2 Online paise ka fraud (UPI/OTP/fake call)
+1. OTP bata diya aur 5000 kat gaye
+31 Not a complaint ("hi", "what's the weather", gibberish)
+1. kya haal hai
+> 45 bogus header
+1. should be ignored
+"""
+    stats, crowd, rows, review = _run(tmp_path, monkeypatch, team=team)
+    assert [r["door"] for r in rows] == ["local_police", "local_police", "cyber_financial_fraud", "not_a_complaint"]
+    assert "should be ignored" in review

@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "db": "data/runtime/complaints.sqlite (synthetic seed, gold labels)",
-  "n": 349,
+  "n": 385,
   "campaigns": {
     "gold": 6,
     "predicted": 8,
@@ -40,7 +40,7 @@
   "hub_guard": {
     "hub_keys": {
       "domain:cybercrime.gov.in": "infrastructure_domain",
-      "phone:+917000000100": "door_spread (5 doors, top 43%)"
+      "phone:+917000000100": "door_spread (5 doors, top 42%)"
     },
     "hub_complaints_wrongly_merged": 0
   },
@@ -62,8 +62,8 @@
   },
   "discovery": {
     "gold_themes": 3,
-    "clusters": 3,
-    "purity": 0.375,
+    "clusters": 5,
+    "purity": 0.364,
     "completeness": 0.267
   },
   "radar": {

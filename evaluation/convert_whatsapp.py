@@ -65,6 +65,26 @@ _SYSTEM = re.compile(r"(<media omitted>|end-to-end encrypted|this message was de
 _LANG_LINE = re.compile(r"^\W*(?:language|lang|bhasha|bhaasha|भाषा)\s*[:=\-–]\s*(.+?)\s*$", re.I)
 # "3 - text", "3. text", "3) text", "3: text", "Q3 - text", "#3 text", "3 – text"
 _ITEM = re.compile(r"^\W{0,3}(?:q\s*|no\.?\s*|#\s*)?(\d{1,2})\s*(?:[-–—.):|]+|\s(?=\D))\s*(.+?)\s*$", re.I)
+# Section header = a door line copied from the message, e.g. "> 1 Chori, maar-peet, dhamki (police station)".
+# The items under it ("1. ...", "2. ...") are that door's complaints, numbered 1-3 within the section.
+_HEADER = re.compile(r"^\s*>\s*(\d{1,2})\s+(\D.*)$")
+_DOCS = Path(__file__).resolve().parents[1] / "docs"
+
+
+def _known_headers() -> dict[str, int]:
+    """Normalised door-list lines from the messages we sent (English + Hinglish) -> door number."""
+    out: dict[str, int] = {}
+    for name in ("HELP_US_TEST.md", "HELP_US_TEST_HINGLISH.md"):
+        f = _DOCS / name
+        if f.exists():
+            for line in f.read_text(encoding="utf-8").splitlines():
+                m = _HEADER.match(line)
+                if m and 1 <= int(m.group(1)) <= 31:
+                    out[norm_key(m.group(2))] = int(m.group(1))
+    return out
+
+
+KNOWN_HEADERS = _known_headers()
 _LATIN = re.compile(r"[A-Za-z]")
 _INDIC = re.compile(r"[ऀ-෿ꯀ-꯿᱐-᱿؀-ۿ]")
 
@@ -90,11 +110,15 @@ def _detect(text: str) -> str:
     return g.lang if g.lang and g.lang != "und" else "und"
 
 
-def parse(text: str, max_n: int) -> tuple[list[dict], list[str]]:
-    """Parse pasted chat text into items {n, text, lang_decl}. Returns (items, review_lines)."""
+def parse(text: str, max_n: int, sections: bool = False) -> tuple[list[dict], list[str]]:
+    """Parse pasted chat text into items {n, text, lang_decl}. Returns (items, review_lines).
+
+    sections=True (team lists): a door header line switches to section mode, where the number at the
+    start of each following item is just its position inside that door's section."""
     items: list[dict] = []
     review: list[str] = []
     lang_decl: str | None = None
+    section: int | None = None
     open_item: dict | None = None          # item that a wrapped continuation line may extend
     for lno, raw in enumerate(text.splitlines(), 1):
         line, new_msg = _clean_line(raw)
@@ -108,7 +132,28 @@ def parse(text: str, max_n: int) -> tuple[list[dict], list[str]]:
             lang_decl = lm.group(1).strip().strip("`*_ ")
             open_item = None
             continue
+        if sections:
+            hm = _HEADER.match(line.translate(_DEVA_DIGITS))
+            km = _ITEM.match(line.translate(_DEVA_DIGITS))
+            hn = int(hm.group(1)) if hm else (KNOWN_HEADERS.get(norm_key(km.group(2))) if km else None)
+            if hm and not (1 <= hn <= max_n):
+                review.append(f"line {lno}: door header {hn} outside 1-{max_n}: {line[:120]}")
+                section, open_item = -1, None          # skip its items rather than mislabel them
+                continue
+            if hn and (hm or (km and int(km.group(1)) == hn)):
+                section, open_item = hn, None
+                continue
         im = _ITEM.match(line.translate(_DEVA_DIGITS))
+        if im and section == -1:
+            review.append(f"line {lno}: under an invalid header (ignored): {line[:120]}")
+            open_item = None
+            continue
+        if im and section:
+            body = im.group(2).strip().strip("`*_ \"'“”")
+            if body:
+                open_item = {"n": section, "text": body, "lang_decl": lang_decl, "line": lno}
+                items.append(open_item)
+            continue
         if im:
             n, body = int(im.group(1)), im.group(2).strip().strip("`*_ \"'“”")
             if 1 <= n <= max_n and body:
@@ -156,7 +201,7 @@ def convert_team(paths: list[Path], stats: Counter, review: list[str]) -> list[d
     rows: list[dict] = []
     seen: set[str] = set()
     for p in paths:
-        items, rev = parse(p.read_text(encoding="utf-8", errors="replace"), 31)
+        items, rev = parse(p.read_text(encoding="utf-8", errors="replace"), 31, sections=True)
         review += [f"{p.name}: {r}" for r in rev]
         for it in items:
             if it["text"].lower() in JUNK and TEAM_DOOR_ORDER[it["n"] - 1] != "not_a_complaint":

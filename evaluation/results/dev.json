@@ -40,7 +40,7 @@
     "latency_ms": {
       "mean": 4.2,
       "p50": 3.3,
-      "p95": 13.9
+      "p95": 9.6
     },
     "model_calls_total": 0,
     "model_calls_per_query": 0.0,
@@ -434,9 +434,9 @@
         "clarify_pair_contains_gold": 1.0,
         "top1_with_clarify": 0.9221,
         "latency_ms": {
-          "mean": 5.1,
-          "p50": 3.5,
-          "p95": 20.8
+          "mean": 4.0,
+          "p50": 3.4,
+          "p95": 8.8
         },
         "model_calls_total": 0,
         "model_calls_per_query": 0.0,
@@ -491,9 +491,9 @@
         "clarify_pair_contains_gold": 1.0,
         "top1_with_clarify": 0.9254,
         "latency_ms": {
-          "mean": 3.8,
+          "mean": 4.6,
           "p50": 3.3,
-          "p95": 6.4
+          "p95": 10.8
         },
         "model_calls_total": 0,
         "model_calls_per_query": 0.0,
@@ -556,9 +556,9 @@
         "clarify_pair_contains_gold": 1.0,
         "top1_with_clarify": 0.8308,
         "latency_ms": {
-          "mean": 3.6,
+          "mean": 4.0,
           "p50": 3.3,
-          "p95": 4.2
+          "p95": 7.1
         },
         "model_calls_total": 0,
         "model_calls_per_query": 0.0,
@@ -1087,5 +1087,160 @@
         "violence_now"
       ]
     }
-  ]
+  ],
+  "ablations": {
+    "full (instruction, 2048-d, examples+mandate+counters)": {
+      "top1_accuracy": 0.89,
+      "top3_accuracy": 0.9809,
+      "macro_f1": 0.8933,
+      "severe_misroute_rate": 0.0144,
+      "per_language": {
+        "en": 0.9091,
+        "hi": 0.9403,
+        "hi-Latn": 0.8154
+      }
+    },
+    "no query instruction": {
+      "top1_accuracy": 0.8947,
+      "top3_accuracy": 0.9761,
+      "macro_f1": 0.8952,
+      "severe_misroute_rate": 0.0096,
+      "per_language": {
+        "en": 0.9221,
+        "hi": 0.9552,
+        "hi-Latn": 0.8
+      }
+    },
+    "dims 1024": {
+      "top1_accuracy": 0.9187,
+      "top3_accuracy": 0.9809,
+      "macro_f1": 0.9203,
+      "severe_misroute_rate": 0.0048,
+      "per_language": {
+        "en": 0.9351,
+        "hi": 0.9701,
+        "hi-Latn": 0.8462
+      }
+    },
+    "dims 256": {
+      "top1_accuracy": 0.8947,
+      "top3_accuracy": 0.9713,
+      "macro_f1": 0.8961,
+      "severe_misroute_rate": 0.0096,
+      "per_language": {
+        "en": 0.8961,
+        "hi": 0.9403,
+        "hi-Latn": 0.8462
+      }
+    },
+    "examples only (no mandate)": {
+      "top1_accuracy": 0.89,
+      "top3_accuracy": 0.9856,
+      "macro_f1": 0.891,
+      "severe_misroute_rate": 0.0144,
+      "per_language": {
+        "en": 0.9221,
+        "hi": 0.9403,
+        "hi-Latn": 0.8
+      }
+    },
+    "mandate only": {
+      "top1_accuracy": 0.7416,
+      "top3_accuracy": 0.933,
+      "macro_f1": 0.7441,
+      "severe_misroute_rate": 0.0431,
+      "per_language": {
+        "en": 0.7532,
+        "hi": 0.8358,
+        "hi-Latn": 0.6308
+      }
+    },
+    "without counter-examples": {
+      "top1_accuracy": 0.8995,
+      "top3_accuracy": 0.9809,
+      "macro_f1": 0.9026,
+      "severe_misroute_rate": 0.0048,
+      "per_language": {
+        "en": 0.9351,
+        "hi": 0.9104,
+        "hi-Latn": 0.8462
+      }
+    },
+    "clarify on: top-1 after a correct answer": {
+      "top1_accuracy": 0.8947,
+      "clarify_rate": 0.0239
+    }
+  },
+  "robustness": {
+    "typos": {
+      "n": 202,
+      "clean_top1": 0.8911,
+      "perturbed_top1": 0.8762,
+      "drop": 0.0149,
+      "example": {
+        "orig": "Two men on a bike snatched my wife's gold chain near the temple this evening and sped away.",
+        "perturbed": "Two men on a bike snatched my wife's gold chain near the temple this evening aand sped awy."
+      }
+    },
+    "drop_matras": {
+      "n": 67,
+      "clean_top1": 0.9403,
+      "perturbed_top1": 0.8358,
+      "drop": 0.1045,
+      "example": {
+        "orig": "पड़ोसी ने कल रात शराब पीकर हमारे घर के बाहर गाली-गलौज की और मेरे पिताजी को धक्का देकर गिरा दिया।",
+        "perturbed": "पड़स न कल रात शराब पीकर हमर घर के बहर गाल-गलौज की और मेर पिताज को धक्क देकर गिर दिय।"
+      }
+    },
+    "romanise": {
+      "n": 59,
+      "clean_top1": 0.9492,
+      "perturbed_top1": 0.661,
+      "drop": 0.2882,
+      "example": {
+        "orig": "पड़ोसी ने कल रात शराब पीकर हमारे घर के बाहर गाली-गलौज की और मेरे पिताजी को धक्का देकर गिरा दिया।",
+        "perturbed": "pa.dosi ne kal rat sharab pikar hamare ghar ke bahar gali-galauj ki aur mere pitaji ko dhakka dekar gira diya."
+      }
+    },
+    "code_mix": {
+      "n": 108,
+      "clean_top1": 0.8981,
+      "perturbed_top1": 0.8981,
+      "drop": 0.0,
+      "example": {
+        "orig": "Two men on a bike snatched my wife's gold chain near the temple this evening and sped away.",
+        "perturbed": "Two men on a bike snatched mera wife's gold chain near the temple this evening and sped away."
+      }
+    },
+    "truncate": {
+      "n": 205,
+      "clean_top1": 0.8878,
+      "perturbed_top1": 0.8293,
+      "drop": 0.0585,
+      "example": {
+        "orig": "Two men on a bike snatched my wife's gold chain near the temple this evening and sped away.",
+        "perturbed": "Two men on a bike snatched my wife's gold"
+      }
+    },
+    "all_caps": {
+      "n": 142,
+      "clean_top1": 0.8662,
+      "perturbed_top1": 0.8028,
+      "drop": 0.0634,
+      "example": {
+        "orig": "Two men on a bike snatched my wife's gold chain near the temple this evening and sped away.",
+        "perturbed": "TWO MEN ON A BIKE SNATCHED MY WIFE'S GOLD CHAIN NEAR THE TEMPLE THIS EVENING AND SPED AWAY."
+      }
+    },
+    "sms_emoji": {
+      "n": 209,
+      "clean_top1": 0.89,
+      "perturbed_top1": 0.9043,
+      "drop": -0.0143,
+      "example": {
+        "orig": "Two men on a bike snatched my wife's gold chain near the temple this evening and sped away.",
+        "perturbed": "Two men on a bike snatched my wife's gold chain near d temple this evening n sped away 😭"
+      }
+    }
+  }
 }
