@@ -1,0 +1,269 @@
+# IVR/DTMF menu tree (max 3 levels, <=9 options per level, 0 = emergency numbers everywhere). source: ai-drafted
+version: 1
+source: ai-drafted
+prompt:
+  en: Welcome to Sahi Darwaza. For money, online fraud, phone or bank, press 1. For crime, violence or police help, press 2. For women, children, family or elders, press 3. For work, shopping, house or land, press 4. For civic problems, electricity or government services, press 5. For complaints against police or officials, press 6. For feeling hopeless or wanting to talk to someone, press 7. For free legal help or something else, press 8. For emergency numbers, press 0.
+  hi: सही दरवाज़ा में आपका स्वागत है। पैसे, ऑनलाइन धोखाधड़ी, फ़ोन या बैंक के लिए 1 दबाएँ। अपराध, हिंसा या पुलिस की मदद के लिए 2 दबाएँ। महिलाएँ, बच्चे, परिवार या बुज़ुर्ग के लिए 3 दबाएँ। काम, खरीदारी, मकान या ज़मीन के लिए 4 दबाएँ। नगर की समस्या, बिजली या सरकारी सेवा के लिए 5 दबाएँ। पुलिस या अधिकारियों के ख़िलाफ़ शिकायत के लिए 6 दबाएँ। बहुत निराशा या किसी से बात करनी है के लिए 7 दबाएँ। मुफ़्त कानूनी मदद या कुछ और के लिए 8 दबाएँ। आपातकालीन नंबरों के लिए 0 दबाएँ।
+options:
+- key: '0'
+  label:
+    en: Emergency numbers
+    hi: आपातकालीन नंबर
+  next: &id001
+    prompt:
+      en: 'Emergency numbers. Police, fire or ambulance: 112. Women: 181. Children: 1098. Cyber fraud: 1930. Mental health: 14416.'
+      hi: 'आपातकालीन नंबर। पुलिस, फ़ायर या एंबुलेंस: 112। महिलाएँ: 181। बच्चे: 1098। साइबर धोखाधड़ी: 1930। मानसिक स्वास्थ्य: 14416।'
+    options: []
+- key: '1'
+  label:
+    en: money, online fraud, phone or bank
+    hi: पैसे, ऑनलाइन धोखाधड़ी, फ़ोन या बैंक
+  next:
+    prompt:
+      en: For money lost in online fraud, press 1. For online harassment or blackmail, press 2. For a lost or stolen phone, press 3. For spam or fraud calls with no money lost, press 4. For a problem with your bank, press 5. For chit fund or deposit scheme scams, press 6. For insurance claims, press 7. For emergency numbers, press 0.
+      hi: ऑनलाइन धोखाधड़ी में गए पैसे के लिए 1 दबाएँ। ऑनलाइन उत्पीड़न या ब्लैकमेल के लिए 2 दबाएँ। खोया या चोरी हुआ फ़ोन के लिए 3 दबाएँ। स्पैम या फ़र्ज़ी कॉल, पैसे नहीं गए के लिए 4 दबाएँ। बैंक से जुड़ी परेशानी के लिए 5 दबाएँ। चिट फंड या जमा योजना घोटाला के लिए 6 दबाएँ। बीमा क्लेम के लिए 7 दबाएँ। आपातकालीन नंबरों के लिए 0 दबाएँ।
+    options:
+    - key: '0'
+      label:
+        en: Emergency numbers
+        hi: आपातकालीन नंबर
+      next: *id001
+    - key: '1'
+      label:
+        en: money lost in online fraud
+        hi: ऑनलाइन धोखाधड़ी में गए पैसे
+      door: cyber_financial_fraud
+    - key: '2'
+      label:
+        en: online harassment or blackmail
+        hi: ऑनलाइन उत्पीड़न या ब्लैकमेल
+      door: cyber_harassment_extortion
+    - key: '3'
+      label:
+        en: a lost or stolen phone
+        hi: खोया या चोरी हुआ फ़ोन
+      door: lost_stolen_phone
+    - key: '4'
+      label:
+        en: spam or fraud calls with no money lost
+        hi: स्पैम या फ़र्ज़ी कॉल, पैसे नहीं गए
+      door: telecom_spam
+    - key: '5'
+      label:
+        en: a problem with your bank
+        hi: बैंक से जुड़ी परेशानी
+      door: banking_ombudsman
+    - key: '6'
+      label:
+        en: chit fund or deposit scheme scams
+        hi: चिट फंड या जमा योजना घोटाला
+      door: economic_offences
+    - key: '7'
+      label:
+        en: insurance claims
+        hi: बीमा क्लेम
+      door: insurance
+- key: '2'
+  label:
+    en: crime, violence or police help
+    hi: अपराध, हिंसा या पुलिस की मदद
+  next:
+    prompt:
+      en: For theft, assault or threats, press 1. For a road accident, press 2. For a missing person, press 3. For drugs, press 4. For caste atrocity, press 5. For trafficking or bonded labour, press 6. For emergency numbers, press 0.
+      hi: चोरी, मारपीट या धमकी के लिए 1 दबाएँ। सड़क दुर्घटना के लिए 2 दबाएँ। गुमशुदा व्यक्ति के लिए 3 दबाएँ। नशीले पदार्थ के लिए 4 दबाएँ। जातिगत अत्याचार के लिए 5 दबाएँ। मानव तस्करी या बंधुआ मज़दूरी के लिए 6 दबाएँ। आपातकालीन नंबरों के लिए 0 दबाएँ।
+    options:
+    - key: '0'
+      label:
+        en: Emergency numbers
+        hi: आपातकालीन नंबर
+      next: *id001
+    - key: '1'
+      label:
+        en: theft, assault or threats
+        hi: चोरी, मारपीट या धमकी
+      door: local_police
+    - key: '2'
+      label:
+        en: a road accident
+        hi: सड़क दुर्घटना
+      door: road_accident_traffic
+    - key: '3'
+      label:
+        en: a missing person
+        hi: गुमशुदा व्यक्ति
+      door: missing_person
+    - key: '4'
+      label:
+        en: drugs
+        hi: नशीले पदार्थ
+      door: drugs_narcotics
+    - key: '5'
+      label:
+        en: caste atrocity
+        hi: जातिगत अत्याचार
+      door: sc_st_atrocity
+    - key: '6'
+      label:
+        en: trafficking or bonded labour
+        hi: मानव तस्करी या बंधुआ मज़दूरी
+      door: human_trafficking_bonded_labour
+- key: '3'
+  label:
+    en: women, children, family or elders
+    hi: महिलाएँ, बच्चे, परिवार या बुज़ुर्ग
+  next:
+    prompt:
+      en: For harassment or stalking of a woman, press 1. For domestic violence or dowry, press 2. For a child in danger, child labour or child marriage, press 3. For divorce, maintenance or custody, press 4. For a neglected elderly person, press 5. For emergency numbers, press 0.
+      hi: महिला से छेड़छाड़ या पीछा के लिए 1 दबाएँ। घरेलू हिंसा या दहेज के लिए 2 दबाएँ। खतरे में बच्चा, बाल मज़दूरी या बाल विवाह के लिए 3 दबाएँ। तलाक, गुज़ारा भत्ता या कस्टडी के लिए 4 दबाएँ। बुज़ुर्ग की अनदेखी के लिए 5 दबाएँ। आपातकालीन नंबरों के लिए 0 दबाएँ।
+    options:
+    - key: '0'
+      label:
+        en: Emergency numbers
+        hi: आपातकालीन नंबर
+      next: *id001
+    - key: '1'
+      label:
+        en: harassment or stalking of a woman
+        hi: महिला से छेड़छाड़ या पीछा
+      door: women_safety
+    - key: '2'
+      label:
+        en: domestic violence or dowry
+        hi: घरेलू हिंसा या दहेज
+      door: domestic_violence
+    - key: '3'
+      label:
+        en: a child in danger, child labour or child marriage
+        hi: खतरे में बच्चा, बाल मज़दूरी या बाल विवाह
+      door: child_protection
+    - key: '4'
+      label:
+        en: divorce, maintenance or custody
+        hi: तलाक, गुज़ारा भत्ता या कस्टडी
+      door: family_matrimonial
+    - key: '5'
+      label:
+        en: a neglected elderly person
+        hi: बुज़ुर्ग की अनदेखी
+      door: senior_citizen
+- key: '4'
+  label:
+    en: work, shopping, house or land
+    hi: काम, खरीदारी, मकान या ज़मीन
+  next:
+    prompt:
+      en: For unpaid wages or PF, press 1. For a bad product or service, press 2. For a builder or flat, press 3. For rent or deposit, press 4. For land records or land disputes, press 5. For emergency numbers, press 0.
+      hi: मज़दूरी न मिलना या PF के लिए 1 दबाएँ। खराब सामान या सेवा के लिए 2 दबाएँ। बिल्डर या फ़्लैट के लिए 3 दबाएँ। किराया या डिपॉज़िट के लिए 4 दबाएँ। ज़मीन के कागज़ या झगड़ा के लिए 5 दबाएँ। आपातकालीन नंबरों के लिए 0 दबाएँ।
+    options:
+    - key: '0'
+      label:
+        en: Emergency numbers
+        hi: आपातकालीन नंबर
+      next: *id001
+    - key: '1'
+      label:
+        en: unpaid wages or PF
+        hi: मज़दूरी न मिलना या PF
+      door: labour_wages
+    - key: '2'
+      label:
+        en: a bad product or service
+        hi: खराब सामान या सेवा
+      door: consumer
+    - key: '3'
+      label:
+        en: a builder or flat
+        hi: बिल्डर या फ़्लैट
+      door: real_estate_rera
+    - key: '4'
+      label:
+        en: rent or deposit
+        hi: किराया या डिपॉज़िट
+      door: rent_tenancy
+    - key: '5'
+      label:
+        en: land records or land disputes
+        hi: ज़मीन के कागज़ या झगड़ा
+      door: land_revenue
+- key: '5'
+  label:
+    en: civic problems, electricity or government services
+    hi: नगर की समस्या, बिजली या सरकारी सेवा
+  next:
+    prompt:
+      en: For garbage, water, roads or streetlights, press 1. For electricity, press 2. For pension, schemes or certificates, press 3. For emergency numbers, press 0.
+      hi: कचरा, पानी, सड़क या स्ट्रीट लाइट के लिए 1 दबाएँ। बिजली के लिए 2 दबाएँ। पेंशन, योजना या प्रमाण पत्र के लिए 3 दबाएँ। आपातकालीन नंबरों के लिए 0 दबाएँ।
+    options:
+    - key: '0'
+      label:
+        en: Emergency numbers
+        hi: आपातकालीन नंबर
+      next: *id001
+    - key: '1'
+      label:
+        en: garbage, water, roads or streetlights
+        hi: कचरा, पानी, सड़क या स्ट्रीट लाइट
+      door: municipal_civic
+    - key: '2'
+      label:
+        en: electricity
+        hi: बिजली
+      door: electricity
+    - key: '3'
+      label:
+        en: pension, schemes or certificates
+        hi: पेंशन, योजना या प्रमाण पत्र
+      door: govt_services_grievance
+- key: '6'
+  label:
+    en: complaints against police or officials
+    hi: पुलिस या अधिकारियों के ख़िलाफ़ शिकायत
+  next:
+    prompt:
+      en: For police refusing an FIR or misbehaving, press 1. For a bribe demanded by an official, press 2. For emergency numbers, press 0.
+      hi: पुलिस का एफ़आईआर से मना करना या बदसलूकी के लिए 1 दबाएँ। अधिकारी का रिश्वत माँगना के लिए 2 दबाएँ। आपातकालीन नंबरों के लिए 0 दबाएँ।
+    options:
+    - key: '0'
+      label:
+        en: Emergency numbers
+        hi: आपातकालीन नंबर
+      next: *id001
+    - key: '1'
+      label:
+        en: police refusing an FIR or misbehaving
+        hi: पुलिस का एफ़आईआर से मना करना या बदसलूकी
+      door: complaint_against_police
+    - key: '2'
+      label:
+        en: a bribe demanded by an official
+        hi: अधिकारी का रिश्वत माँगना
+      door: corruption_officials
+- key: '7'
+  label:
+    en: feeling hopeless or wanting to talk to someone
+    hi: बहुत निराशा या किसी से बात करनी है
+  door: mental_health_crisis
+- key: '8'
+  label:
+    en: free legal help or something else
+    hi: मुफ़्त कानूनी मदद या कुछ और
+  next:
+    prompt:
+      en: For free legal aid, press 1. For none of these, press 2. For emergency numbers, press 0.
+      hi: मुफ़्त कानूनी सहायता के लिए 1 दबाएँ। इनमें से कुछ नहीं के लिए 2 दबाएँ। आपातकालीन नंबरों के लिए 0 दबाएँ।
+    options:
+    - key: '0'
+      label:
+        en: Emergency numbers
+        hi: आपातकालीन नंबर
+      next: *id001
+    - key: '1'
+      label:
+        en: free legal aid
+        hi: मुफ़्त कानूनी सहायता
+      door: legal_aid
+    - key: '2'
+      label:
+        en: none of these
+        hi: इनमें से कुछ नहीं
+      door: not_a_complaint

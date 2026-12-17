@@ -1,0 +1,747 @@
+# Sahi Darwaza knowledge pack: doors (CONTRACTS.md section 4 and 9).
+# source: ai-drafted. Helplines/portals checked against official pages on 2026-12-17;
+# verified: false items are explained under verification_notes at the end. Team must review before release.
+version: 1
+meta:
+  source: ai-drafted
+  checked_on: '2026-12-17'
+  disclaimer: {en: 'This is general information, not legal advice.', hi: 'यह सामान्य जानकारी है, कानूनी सलाह नहीं।'}
+doors:
+- id: local_police
+  group: police
+  police_side: true
+  name: {en: Local police station, hi: नज़दीकी पुलिस थाना}
+  mandate: {en: 'Crimes that happen to you or near you: theft of money, jewellery, a vehicle or other belongings (not a phone), a house break-in, robbery or chain snatching, fights and assault, someone beating or attacking you, threats to kill or hurt you, people forcing their way into your house or land, or damage to your property. Also any violence happening right now. You can report a crime at any police station, even if it happened somewhere else (Zero FIR).', hi: 'आपके साथ या आपके आसपास हुए अपराध: पैसे, गहने, गाड़ी या दूसरे सामान की चोरी (फ़ोन को छोड़कर), घर में सेंध, लूट या चेन छीनना, लड़ाई-झगड़ा और मारपीट, किसी का आप पर हमला करना, जान से मारने या चोट पहुँचाने की धमकी, किसी का ज़बरदस्ती घर या ज़मीन में घुसना, या आपकी चीज़ें तोड़ना-फोड़ना। अभी चल रही हिंसा भी। अपराध कहीं भी हुआ हो, आप किसी भी थाने में रिपोर्ट कर सकते हैं (ज़ीरो एफ़आईआर)।'}
+  not_for: {en: 'Money lost through an online fraud (Cyber fraud), a lost or stolen phone (Lost or stolen phone), or a complaint against the police themselves (Complaint against police).', hi: 'ऑनलाइन धोखाधड़ी में गए पैसे (साइबर धोखाधड़ी), खोया या चोरी हुआ फ़ोन (खोया या चोरी हुआ मोबाइल), या ख़ुद पुलिस के ख़िलाफ़ शिकायत (पुलिस के ख़िलाफ़ शिकायत)।'}
+  helplines:
+  - &id003
+    name: {en: 'Emergency (police, fire, ambulance)', hi: 'आपातकाल (पुलिस, फ़ायर, एंबुलेंस)'}
+    number: '112'
+    url: https://112.gov.in
+    source_url: https://www.mha.gov.in/en/commoncontent/emergency-response-support-system-erss
+    verified: true
+  portals:
+  - &id008
+    name: {en: Digital Police citizen portal (MHA), hi: डिजिटल पुलिस नागरिक पोर्टल (गृह मंत्रालय)}
+    url: https://digitalpolice.gov.in
+    source_url: https://digitalpolice.gov.in
+    verified: true
+  base_severity: 2
+  sensitive: false
+  crisis: false
+  escalate_above_station: false
+  icon: shield
+  ivr_path: [2, 1]
+  source: ai-drafted
+- id: cyber_financial_fraud
+  group: cyber
+  police_side: true
+  name: {en: Cyber fraud (money lost online), hi: साइबर धोखाधड़ी (ऑनलाइन पैसे गए)}
+  mandate: {en: 'Money taken from you through a phone call, link, app or website: UPI or QR code fraud, someone asking for your OTP or card details, fake KYC update or fake bank calls, ''digital arrest'' video calls by fake police or CBI officers, fake investment, trading or crypto schemes, part-time job or ''like and earn'' task scams, and fake loan or customer-care numbers. Call 1930 at once: the sooner you report, the better the chance that the money can be stopped.', hi: 'फ़ोन कॉल, लिंक, ऐप या वेबसाइट के ज़रिए आपके पैसे निकल गए: UPI या QR कोड से ठगी, किसी ने OTP या कार्ड की जानकारी माँगी, नकली KYC अपडेट या बैंक के नाम पर नकली कॉल, नकली पुलिस या CBI अफ़सर बनकर ''डिजिटल अरेस्ट'' वाली वीडियो कॉल, नकली निवेश, ट्रेडिंग या क्रिप्टो स्कीम, पार्ट-टाइम नौकरी या ''लाइक करो, कमाओ'' वाले टास्क, और नकली लोन या कस्टमर-केयर नंबर। तुरंत 1930 पर कॉल करें: जितनी जल्दी शिकायत करेंगे, पैसे रुकने की संभावना उतनी ज़्यादा।'}
+  not_for: {en: 'A failed transaction or wrong charge by your own bank with no fraudster involved (Bank complaint), or spam calls where no money was lost (Spam and fraud calls).', hi: 'बिना किसी ठग के, आपके अपने बैंक की गलती से कटे पैसे या फेल ट्रांज़ैक्शन (बैंक की शिकायत), या ऐसी स्पैम कॉल जिनमें पैसे नहीं गए (स्पैम और फ़र्ज़ी कॉल)।'}
+  helplines:
+  - &id001
+    name: {en: National Cyber Crime Helpline, hi: राष्ट्रीय साइबर अपराध हेल्पलाइन}
+    number: '1930'
+    url: https://cybercrime.gov.in
+    source_url: https://shebox.wcd.gov.in
+    verified: true
+  portals:
+  - &id002
+    name: {en: National Cyber Crime Reporting Portal, hi: राष्ट्रीय साइबर अपराध रिपोर्टिंग पोर्टल}
+    url: https://cybercrime.gov.in
+    source_url: https://cybercrime.gov.in
+    verified: true
+  base_severity: 2
+  sensitive: false
+  crisis: false
+  escalate_above_station: false
+  icon: money
+  ivr_path: [1, 1]
+  source: ai-drafted
+- id: cyber_harassment_extortion
+  group: cyber
+  police_side: true
+  name: {en: Online harassment and blackmail, hi: ऑनलाइन उत्पीड़न और ब्लैकमेल}
+  mandate: {en: 'Someone is harassing, threatening or blackmailing you online: a fake profile in your name, a hacked account or someone pretending to be you, your photos morphed, private photos or videos shared or a threat to share them unless you pay (sextortion), abusive messages, stalking on social media, your personal details posted online, or loan-app agents abusing you and messaging your contacts.', hi: 'कोई आपको ऑनलाइन परेशान कर रहा है, धमका रहा है या ब्लैकमेल कर रहा है: आपके नाम से नकली प्रोफ़ाइल, अकाउंट हैक होना या कोई आपका रूप धरकर बात करे, आपकी फ़ोटो से छेड़छाड़ (मॉर्फ़िंग), निजी फ़ोटो या वीडियो फैलाना या पैसे न देने पर फैलाने की धमकी (सेक्सटॉर्शन), गाली-गलौज वाले मैसेज, सोशल मीडिया पर पीछा करना, आपकी निजी जानकारी ऑनलाइन डालना, या लोन ऐप वालों का गाली देना और आपके कॉन्टैक्ट्स को मैसेज भेजना।'}
+  not_for: {en: 'If money has already been taken from you online, also go to Cyber fraud (1930). A child being abused or in danger: Child protection (1098).', hi: 'अगर ऑनलाइन आपके पैसे निकल चुके हैं, तो साइबर धोखाधड़ी (1930) पर भी जाएँ। किसी बच्चे का शोषण हो रहा हो या वह खतरे में हो: बच्चों की सुरक्षा (1098)।'}
+  helplines:
+  - *id001
+  - &id004
+    name: {en: National Commission for Women 24x7 helpline, hi: राष्ट्रीय महिला आयोग 24x7 हेल्पलाइन}
+    number: '14490'
+    url: https://www.ncw.gov.in
+    source_url: https://www.ncw.gov.in
+    verified: true
+  portals:
+  - *id002
+  - &id005
+    name: {en: NCW online complaint, hi: राष्ट्रीय महिला आयोग ऑनलाइन शिकायत}
+    url: https://ncwapps.nic.in/onlinecomplaintsv2/frmInstructions.aspx
+    source_url: https://www.ncw.gov.in
+    verified: true
+  base_severity: 2
+  sensitive: true
+  crisis: false
+  escalate_above_station: false
+  icon: online
+  ivr_path: [1, 2]
+  source: ai-drafted
+- id: women_safety
+  group: police
+  police_side: true
+  name: {en: 'Women''s safety (harassment, stalking, assault)', hi: 'महिला सुरक्षा (छेड़छाड़, पीछा करना, हमला)'}
+  mandate: {en: 'A woman or girl is sexually harassed, stalked or followed, touched wrongly, shown obscene gestures, threatened or teased on the street, on a bus or train, at school or college, or at work. Sexual assault and rape must be reported to the police. Sexual harassment at the workplace can also go to the employer''s Internal Committee or to SHe-Box.', hi: 'किसी महिला या लड़की के साथ यौन उत्पीड़न, छेड़छाड़, पीछा करना, गलत तरीके से छूना, अश्लील इशारे, या सड़क, बस-ट्रेन, स्कूल-कॉलेज या दफ़्तर में धमकाना या परेशान करना। यौन हमले और बलात्कार की रिपोर्ट पुलिस में ज़रूर करें। दफ़्तर में यौन उत्पीड़न की शिकायत वहाँ की आंतरिक समिति (IC) या SHe-Box पर भी की जा सकती है।'}
+  not_for: {en: Violence by a husband or in-laws at home (Domestic violence); harassment that happens only online (Online harassment)., hi: घर में पति या ससुराल वालों की हिंसा (घरेलू हिंसा); सिर्फ़ ऑनलाइन होने वाला उत्पीड़न (ऑनलाइन उत्पीड़न)।}
+  helplines:
+  - &id006
+    name: {en: Women Helpline, hi: महिला हेल्पलाइन}
+    number: '181'
+    source_url: https://shebox.wcd.gov.in
+    verified: true
+  - *id003
+  - *id004
+  portals:
+  - name: {en: SHe-Box (sexual harassment at work), hi: SHe-Box (कार्यस्थल पर यौन उत्पीड़न)}
+    url: https://shebox.wcd.gov.in
+    source_url: https://shebox.wcd.gov.in
+    verified: true
+  - *id005
+  base_severity: 2
+  sensitive: true
+  crisis: false
+  escalate_above_station: false
+  icon: threat
+  ivr_path: [3, 1]
+  source: ai-drafted
+- id: domestic_violence
+  group: police
+  police_side: true
+  name: {en: Domestic violence and dowry, hi: घरेलू हिंसा और दहेज}
+  mandate: {en: 'Violence or abuse at home by a husband, partner, in-laws or other family members: beating, threats, being locked in or thrown out of the house, taunts and mental torture, sexual abuse, money or belongings taken away, and dowry demands or harassment for dowry. A Protection Officer can help you get protection, residence or maintenance orders under the Domestic Violence Act; the police act on violence and dowry harassment.', hi: 'घर में पति, साथी, ससुराल वालों या परिवार के किसी सदस्य द्वारा हिंसा या ज़ुल्म: मारपीट, धमकी, घर में बंद करना या घर से निकाल देना, ताने और मानसिक प्रताड़ना, यौन हिंसा, पैसे या सामान छीन लेना, और दहेज की माँग या दहेज के लिए प्रताड़ना। घरेलू हिंसा कानून के तहत संरक्षण अधिकारी (प्रोटेक्शन ऑफ़िसर) सुरक्षा, घर में रहने या गुज़ारा भत्ते का आदेश दिलाने में मदद करते हैं; मारपीट और दहेज प्रताड़ना पर पुलिस कार्रवाई करती है।'}
+  not_for: {en: 'Divorce, maintenance or custody with no violence (Family and marriage disputes); an elderly parent neglected by children (Senior citizens).', hi: 'बिना हिंसा के तलाक, गुज़ारा भत्ता या बच्चों की कस्टडी (परिवार और शादी के झगड़े); बच्चों द्वारा बुज़ुर्ग माता-पिता की अनदेखी (बुज़ुर्ग)।'}
+  helplines:
+  - *id006
+  - *id003
+  - *id004
+  - &id009
+    name: {en: NALSA free legal aid helpline, hi: नालसा मुफ़्त कानूनी सहायता हेल्पलाइन}
+    number: '15100'
+    url: https://nalsa.gov.in
+    source_url: https://nalsa.gov.in
+    verified: true
+  portals:
+  - *id005
+  base_severity: 2
+  sensitive: true
+  crisis: false
+  escalate_above_station: false
+  icon: family
+  ivr_path: [3, 2]
+  source: ai-drafted
+- id: child_protection
+  group: police
+  police_side: true
+  name: {en: 'Child protection (abuse, child labour, child marriage)', hi: 'बच्चों की सुरक्षा (शोषण, बाल मज़दूरी, बाल विवाह)'}
+  mandate: {en: 'A child (under 18) is being hurt, sexually abused or touched wrongly, beaten, neglected or abandoned, made to work in a shop, factory, dhaba or someone''s home, forced to beg, or is about to be married off. Also children in danger online. Call 1098 at any time. Sexual offences against children come under the POCSO Act and must be reported to the police.', hi: 'किसी बच्चे (18 साल से कम) को चोट पहुँचाई जा रही है, उसके साथ यौन शोषण या गलत तरीके से छूना, मारपीट, उसे छोड़ देना या उसकी देखभाल न करना, दुकान, फ़ैक्टरी, ढाबे या किसी के घर में काम करवाना, भीख मँगवाना, या उसकी शादी कराई जा रही है। ऑनलाइन खतरे में बच्चे भी। कभी भी 1098 पर कॉल करें। बच्चों के साथ यौन अपराध पॉक्सो (POCSO) कानून के तहत आते हैं और इनकी रिपोर्ट पुलिस को करनी ज़रूरी है।'}
+  not_for: {en: 'A missing child: use Missing person and call 112 at once.', hi: 'लापता बच्चा: गुमशुदा व्यक्ति देखें और तुरंत 112 पर कॉल करें।'}
+  helplines:
+  - &id007
+    name: {en: Child Helpline, hi: चाइल्ड हेल्पलाइन}
+    number: '1098'
+    source_url: https://shebox.wcd.gov.in
+    verified: true
+  - *id003
+  portals:
+  - name: {en: NCPCR POCSO e-Box, hi: NCPCR पॉक्सो ई-बॉक्स}
+    url: https://ncpcr.gov.in/pocso
+    source_url: https://ncpcr.gov.in
+    verified: true
+  - name: {en: NCPCR e-Baal Nidan (child rights complaint), hi: NCPCR ई-बाल निदान (बाल अधिकार शिकायत)}
+    url: https://ncpcr.gov.in/index_ebaalnidan.php/main/complaint
+    source_url: https://ncpcr.gov.in
+    verified: true
+  - name: {en: PENCIL portal (child labour), hi: पेंसिल पोर्टल (बाल मज़दूरी)}
+    url: https://pencil.gov.in
+    source_url: https://pencil.gov.in
+    verified: true
+  base_severity: 3
+  sensitive: true
+  crisis: false
+  escalate_above_station: false
+  icon: family
+  ivr_path: [3, 3]
+  source: ai-drafted
+- id: missing_person
+  group: police
+  police_side: true
+  name: {en: Missing person, hi: गुमशुदा व्यक्ति}
+  mandate: {en: 'Someone has gone missing or has not come home: a child, a teenager, a woman, an elderly person, a person with a mental illness, or a migrant worker who cannot be reached. Do not wait: tell the police at once and give a recent photo. For a missing child, also call 1098.', hi: 'कोई व्यक्ति लापता हो गया है या घर नहीं लौटा: बच्चा, किशोर, महिला, बुज़ुर्ग, मानसिक रूप से बीमार व्यक्ति, या बाहर काम करने गया मज़दूर जिससे संपर्क नहीं हो पा रहा। इंतज़ार न करें: तुरंत पुलिस को बताएँ और हाल की फ़ोटो दें। लापता बच्चे के लिए 1098 पर भी कॉल करें।'}
+  not_for: {en: A runaway adult who is safe and in touch with family is usually not a police case., hi: 'कोई बालिग जो सुरक्षित है और परिवार के संपर्क में है, आम तौर पर पुलिस का मामला नहीं होता।'}
+  helplines:
+  - *id003
+  - *id007
+  portals:
+  - *id008
+  base_severity: 3
+  sensitive: false
+  crisis: false
+  escalate_above_station: false
+  icon: missing
+  ivr_path: [2, 3]
+  source: ai-drafted
+- id: road_accident_traffic
+  group: police
+  police_side: true
+  name: {en: Road accident and traffic, hi: सड़क दुर्घटना और ट्रैफ़िक}
+  mandate: {en: 'A road accident with injury or death, a hit-and-run where the vehicle drove away, rash or drunk driving, dangerous overtaking or racing, a vehicle blocking the road, or problems with traffic police. Call 112 for an ambulance; on a national highway you can also call 1033. Anyone who helps an injured person (a Good Samaritan) is protected by law.', hi: 'सड़क दुर्घटना जिसमें कोई घायल हुआ या मौत हुई, टक्कर मारकर गाड़ी भाग गई (हिट-एंड-रन), तेज़ या नशे में गाड़ी चलाना, खतरनाक ओवरटेक या रेस, रास्ता रोककर खड़ी गाड़ी, या ट्रैफ़िक पुलिस से जुड़ी परेशानी। एंबुलेंस के लिए 112 पर कॉल करें; नेशनल हाईवे पर 1033 पर भी कॉल कर सकते हैं। घायल की मदद करने वाले (नेक मददगार) को कानून सुरक्षा देता है।'}
+  not_for: {en: Potholes or broken roads with no accident (Civic problems)., hi: बिना दुर्घटना के गड्ढे या टूटी सड़क (नगर की समस्याएँ)।}
+  helplines:
+  - *id003
+  - name: {en: National Highway helpline (NHAI), hi: नेशनल हाईवे हेल्पलाइन (NHAI)}
+    number: '1033'
+    source_url: https://pib.gov.in/PressReleasePage.aspx?PRID=2265867
+    verified: true
+  portals: []
+  base_severity: 2
+  sensitive: false
+  crisis: false
+  escalate_above_station: false
+  icon: civic
+  ivr_path: [2, 2]
+  source: ai-drafted
+- id: lost_stolen_phone
+  group: police
+  police_side: true
+  name: {en: Lost or stolen phone, hi: खोया या चोरी हुआ मोबाइल}
+  mandate: {en: 'Your mobile phone was lost, left behind, stolen or snatched from your hand. File a police report or e-FIR for the loss or theft, block the phone''s IMEI on Sanchar Saathi (CEIR) so nobody else can use it, and get a duplicate SIM for your number from your telecom operator. A blocked phone can be traced and unblocked when it is found.', hi: 'आपका मोबाइल फ़ोन खो गया, कहीं छूट गया, चोरी हो गया या हाथ से छीन लिया गया। गुम होने या चोरी की पुलिस रिपोर्ट या ई-एफ़आईआर दर्ज करें, संचार साथी (CEIR) पर फ़ोन का IMEI ब्लॉक करें ताकि कोई और इसे इस्तेमाल न कर सके, और अपनी मोबाइल कंपनी से उसी नंबर की नई सिम लें। मिल जाने पर ब्लॉक किया फ़ोन अनब्लॉक हो सकता है।'}
+  not_for: {en: 'If money was taken from your bank or UPI using the phone, also go to Cyber fraud and call 1930.', hi: 'अगर फ़ोन से आपके बैंक या UPI से पैसे निकाले गए हैं, तो साइबर धोखाधड़ी पर भी जाएँ और 1930 पर कॉल करें।'}
+  helplines: []
+  portals:
+  - name: {en: 'CEIR: block or unblock a lost/stolen phone', hi: 'CEIR: खोया/चोरी हुआ फ़ोन ब्लॉक या अनब्लॉक करें'}
+    url: https://ceir.sancharsaathi.gov.in
+    source_url: https://ceir.sancharsaathi.gov.in
+    verified: true
+  - &id011
+    name: {en: 'Sanchar Saathi (Chakshu, block lost phone, SIMs in your name)', hi: 'संचार साथी (चक्षु, खोया फ़ोन ब्लॉक, आपके नाम की सिम)'}
+    url: https://sancharsaathi.gov.in
+    source_url: https://sancharsaathi.gov.in
+    verified: true
+  base_severity: 1
+  sensitive: false
+  crisis: false
+  escalate_above_station: false
+  icon: online
+  ivr_path: [1, 3]
+  source: ai-drafted
+- id: economic_offences
+  group: police
+  police_side: true
+  name: {en: 'Chit fund, Ponzi and deposit scams', hi: 'चिट फंड, पोंज़ी और जमा योजना घोटाले'}
+  mandate: {en: 'A company, society, chit fund or agent collected money from many people with promises of high returns, monthly interest or plots, and then shut down or stopped paying. Money-doubling deposit schemes, chain or multi-level marketing, fake cooperative societies and large-scale cheating by a firm. Usually there are many victims; the state police''s Economic Offences Wing (EOW) investigates. Unauthorised deposit schemes can also be reported on RBI''s Sachet portal.', hi: 'किसी कंपनी, सोसाइटी, चिट फंड या एजेंट ने ज़्यादा मुनाफ़े, हर महीने ब्याज या प्लॉट का वादा करके बहुत लोगों से पैसे जमा कराए और फिर दफ़्तर बंद कर दिया या भुगतान रोक दिया। पैसा दोगुना करने वाली जमा योजनाएँ, चेन या मल्टी-लेवल मार्केटिंग, नकली सहकारी सोसाइटी और किसी फ़र्म की बड़ी धोखाधड़ी। आम तौर पर बहुत लोग ठगे जाते हैं; राज्य पुलिस की आर्थिक अपराध शाखा (EOW) जाँच करती है। गैर-कानूनी जमा योजनाओं की शिकायत आरबीआई के सचेत (Sachet) पोर्टल पर भी कर सकते हैं।'}
+  not_for: {en: 'Money lost to an online trading app or a WhatsApp or Telegram ''stock tips'' group: report to Cyber fraud (1930) first.', hi: 'ऑनलाइन ट्रेडिंग ऐप या व्हाट्सऐप/टेलीग्राम ''शेयर टिप्स'' ग्रुप में गए पैसे: पहले साइबर धोखाधड़ी (1930) पर शिकायत करें।'}
+  helplines:
+  - name: {en: SEBI investor helpline (9 am to 6 pm), hi: सेबी निवेशक हेल्पलाइन (सुबह 9 से शाम 6)}
+    number: 1800-266-7575
+    source_url: https://scores.sebi.gov.in
+    verified: true
+  portals:
+  - name: {en: RBI Sachet (report unauthorised deposit schemes), hi: आरबीआई सचेत (गैर-कानूनी जमा योजनाओं की शिकायत)}
+    url: https://sachet.rbi.org.in
+    source_url: https://sachet.rbi.org.in
+    verified: true
+  - name: {en: SEBI SCORES (complaints about brokers and listed companies), hi: सेबी स्कोर्स (ब्रोकर और लिस्टेड कंपनियों की शिकायत)}
+    url: https://scores.sebi.gov.in
+    source_url: https://scores.sebi.gov.in
+    verified: true
+  base_severity: 1
+  sensitive: false
+  crisis: false
+  escalate_above_station: false
+  icon: money
+  ivr_path: [1, 6]
+  source: ai-drafted
+- id: human_trafficking_bonded_labour
+  group: police
+  police_side: true
+  name: {en: Human trafficking and bonded labour, hi: मानव तस्करी और बंधुआ मज़दूरी}
+  mandate: {en: 'People bought, sold or taken away with false promises of a job or marriage; women or children forced into sex work; workers kept at a brick kiln, farm, factory or house and not allowed to leave, made to work off an advance or loan, paid nothing, or with their ID papers taken away. Police act on trafficking, and the District Magistrate or SDM can free bonded labourers.', hi: 'लोगों को नौकरी या शादी का झूठा वादा करके ले जाना, खरीदना या बेचना; महिलाओं या बच्चों से ज़बरदस्ती देह व्यापार करवाना; ईंट-भट्ठे, खेत, फ़ैक्टरी या घर में मज़दूरों को रोककर रखना और जाने न देना, एडवांस या कर्ज़ चुकाने के नाम पर काम करवाना, कुछ न देना, या उनके पहचान के कागज़ छीन लेना। तस्करी पर पुलिस कार्रवाई करती है, और ज़िलाधिकारी (DM) या SDM बंधुआ मज़दूरों को मुक्त करा सकते हैं।'}
+  not_for: {en: Unpaid wages when the worker is free to leave (Unpaid wages)., hi: मज़दूरी न मिलना जब मज़दूर कहीं जाने के लिए आज़ाद है (मज़दूरी न मिलना)।}
+  helplines:
+  - *id003
+  - *id007
+  - *id006
+  portals:
+  - &id010
+    name: {en: NHRC online complaint, hi: राष्ट्रीय मानवाधिकार आयोग ऑनलाइन शिकायत}
+    url: https://hrcnet.nic.in/HRCNet/public/webcomplaint.aspx
+    source_url: https://nhrc.nic.in
+    verified: true
+  base_severity: 3
+  sensitive: true
+  crisis: false
+  escalate_above_station: false
+  icon: work
+  ivr_path: [2, 6]
+  source: ai-drafted
+- id: drugs_narcotics
+  group: police
+  police_side: true
+  name: {en: Drugs and narcotics, hi: नशीले पदार्थ (ड्रग्स)}
+  mandate: {en: 'Drugs being sold or supplied near a school, college or park or in your area; someone peddling ganja, charas, heroin, smack, ''chitta'' or pills; drug parties; or a young person addicted who needs help. You can give a tip to the MANAS National Narcotics Helpline 1933, and your identity is kept confidential. For help to quit drugs, call 14446.', hi: 'स्कूल, कॉलेज, पार्क के पास या आपके इलाके में नशा बेचा या सप्लाई किया जा रहा है; कोई गांजा, चरस, हेरोइन, स्मैक, ''चिट्टा'' या नशे की गोलियाँ बेच रहा है; ड्रग्स पार्टी; या किसी नौजवान को नशे की लत है और उसे मदद चाहिए। मानस राष्ट्रीय नशा हेल्पलाइन 1933 पर सूचना दे सकते हैं, आपकी पहचान गुप्त रखी जाती है। नशा छोड़ने में मदद के लिए 14446 पर कॉल करें।'}
+  helplines:
+  - name: {en: 'MANAS National Narcotics Helpline (24x7, confidential)', hi: 'मानस राष्ट्रीय नशा हेल्पलाइन (24x7, गोपनीय)'}
+    number: '1933'
+    url: https://ncbmanas.gov.in
+    source_url: https://ncbmanas.gov.in
+    verified: true
+  - name: {en: De-addiction helpline (Ministry of Social Justice), hi: नशा मुक्ति हेल्पलाइन (सामाजिक न्याय मंत्रालय)}
+    number: '14446'
+    source_url: https://ncbmanas.gov.in
+    verified: true
+  - *id003
+  portals:
+  - name: {en: 'MANAS: submit a drug tip', hi: 'मानस: नशे की सूचना दें'}
+    url: https://ncbmanas.gov.in
+    source_url: https://ncbmanas.gov.in
+    verified: true
+  base_severity: 2
+  sensitive: false
+  crisis: false
+  escalate_above_station: false
+  icon: civic
+  ivr_path: [2, 4]
+  source: ai-drafted
+- id: sc_st_atrocity
+  group: police
+  police_side: true
+  name: {en: Caste atrocity (SC/ST), hi: जातिगत अत्याचार (SC/ST)}
+  mandate: {en: 'A person from a Scheduled Caste or Scheduled Tribe is insulted by caste name, beaten, threatened, socially boycotted, stopped from using a well, road, temple or water source, forced into degrading work, has land grabbed, or a woman is assaulted because of caste. These are offences under the SC/ST (Prevention of Atrocities) Act, which has special courts. The National Helpline Against Atrocities 14566 works 24x7.', hi: 'अनुसूचित जाति या जनजाति के किसी व्यक्ति को जाति का नाम लेकर गाली देना, मारना-पीटना, धमकाना, सामाजिक बहिष्कार करना, कुएँ, रास्ते, मंदिर या पानी के स्रोत का इस्तेमाल करने से रोकना, अपमानजनक काम करवाना, ज़मीन हड़पना, या जाति की वजह से किसी महिला पर हमला। ये अनुसूचित जाति/जनजाति (अत्याचार निवारण) कानून के तहत अपराध हैं, जिनके लिए विशेष अदालतें हैं। अत्याचार के ख़िलाफ़ राष्ट्रीय हेल्पलाइन 14566 चौबीसों घंटे चलती है।'}
+  helplines:
+  - name: {en: National Helpline Against Atrocities on SCs/STs (24x7), hi: SC/ST अत्याचार के ख़िलाफ़ राष्ट्रीय हेल्पलाइन (24x7)}
+    number: '14566'
+    source_url: https://pib.gov.in/PressReleasePage.aspx?PRID=1780741
+    verified: true
+  - *id003
+  - *id009
+  - name: {en: National Commission for Scheduled Castes helpline, hi: राष्ट्रीय अनुसूचित जाति आयोग हेल्पलाइन}
+    number: 1800-118888
+    url: https://ncsc.nic.in
+    source_url: https://ncsc.nic.in
+    verified: true
+  - name: {en: National Commission for Scheduled Tribes helpline, hi: राष्ट्रीय अनुसूचित जनजाति आयोग हेल्पलाइन}
+    number: 1800-117777
+    url: https://ncst.nic.in
+    source_url: https://ncst.nic.in/page/ncst-head-quarters
+    verified: false
+  portals:
+  - name: {en: NCSC e-Grievance portal, hi: राष्ट्रीय अनुसूचित जाति आयोग ई-शिकायत पोर्टल}
+    url: https://ncsccmis.nic.in
+    source_url: https://ncsc.nic.in
+    verified: true
+  - name: {en: NCST online complaint, hi: राष्ट्रीय अनुसूचित जनजाति आयोग ऑनलाइन शिकायत}
+    url: https://ncstgrams.gov.in
+    source_url: https://ncst.nic.in/page/ncst-head-quarters
+    verified: false
+  base_severity: 2
+  sensitive: false
+  crisis: false
+  escalate_above_station: false
+  icon: threat
+  ivr_path: [2, 5]
+  source: ai-drafted
+- id: complaint_against_police
+  group: legal
+  police_side: false
+  name: {en: Complaint against police, hi: पुलिस के ख़िलाफ़ शिकायत}
+  mandate: {en: 'The police refused to register your FIR or sent you to another station, asked for a bribe, beat you or misbehaved, kept someone in custody illegally, did nothing on your complaint, or pressured you to withdraw it. Do not go back to the same station: write to the Superintendent of Police or Police Commissioner, the State Police Complaints Authority, the Magistrate, or the Human Rights Commission for custodial abuse.', hi: 'पुलिस ने आपकी एफ़आईआर दर्ज करने से मना किया या दूसरे थाने भेज दिया, रिश्वत माँगी, मारपीट या बदतमीज़ी की, किसी को गैर-कानूनी तरीके से हिरासत में रखा, शिकायत पर कुछ नहीं किया, या शिकायत वापस लेने का दबाव डाला। उसी थाने में दोबारा न जाएँ: पुलिस अधीक्षक (SP) या पुलिस कमिश्नर, राज्य पुलिस शिकायत प्राधिकरण, मजिस्ट्रेट, या हिरासत में ज़्यादती के लिए मानवाधिकार आयोग को लिखें।'}
+  not_for: {en: A bribe demanded by other government officials (Corruption by officials)., hi: दूसरे सरकारी अधिकारियों की रिश्वत की माँग (अधिकारियों का भ्रष्टाचार)।}
+  helplines:
+  - *id009
+  portals:
+  - *id010
+  base_severity: 2
+  sensitive: false
+  crisis: false
+  escalate_above_station: true
+  icon: govt
+  ivr_path: [6, 1]
+  source: ai-drafted
+- id: corruption_officials
+  group: legal
+  police_side: false
+  name: {en: Bribery and corruption by officials, hi: अधिकारियों की रिश्वतखोरी और भ्रष्टाचार}
+  mandate: {en: 'A government official, clerk or employee (other than the police) is asking for a bribe to do your work, such as a certificate, licence, land record, ration card, pension, contract or connection, or is misusing their post or public money. For state government staff, complain to the state Anti-Corruption Bureau or Lokayukta; for central government staff and central public sector companies, to the Central Vigilance Commission (CVC) or the Lokpal.', hi: 'कोई सरकारी अधिकारी, बाबू या कर्मचारी (पुलिस को छोड़कर) आपका काम करने के लिए रिश्वत माँग रहा है, जैसे प्रमाण पत्र, लाइसेंस, ज़मीन के कागज़, राशन कार्ड, पेंशन, ठेका या कनेक्शन, या अपने पद या सरकारी पैसे का गलत इस्तेमाल कर रहा है। राज्य सरकार के कर्मचारियों की शिकायत राज्य के भ्रष्टाचार निरोधक ब्यूरो (ACB) या लोकायुक्त को करें; केंद्र सरकार और केंद्रीय सरकारी कंपनियों के कर्मचारियों की शिकायत केंद्रीय सतर्कता आयोग (CVC) या लोकपाल को।'}
+  not_for: {en: A bribe demanded by the police (Complaint against police); a delay in a government service with no bribe (Government services)., hi: पुलिस की रिश्वत की माँग (पुलिस के ख़िलाफ़ शिकायत); बिना रिश्वत के सरकारी सेवा में देरी (सरकारी सेवाएँ)।}
+  helplines: []
+  portals:
+  - name: {en: Central Vigilance Commission complaint portal, hi: केंद्रीय सतर्कता आयोग शिकायत पोर्टल}
+    url: https://portal.cvc.gov.in
+    source_url: https://portal.cvc.gov.in
+    verified: true
+  - name: {en: Lokpal of India, hi: भारत का लोकपाल}
+    url: https://lokpal.gov.in
+    source_url: https://lokpal.gov.in
+    verified: true
+  base_severity: 1
+  sensitive: false
+  crisis: false
+  escalate_above_station: true
+  icon: govt
+  ivr_path: [6, 2]
+  source: ai-drafted
+- id: consumer
+  group: civil
+  police_side: false
+  name: {en: 'Consumer complaint (shopping, products, services)', hi: 'उपभोक्ता शिकायत (खरीदारी, सामान, सेवाएँ)'}
+  mandate: {en: 'A product or service you paid for was defective, fake, overpriced or never delivered: online shopping orders, refunds not given, wrong or fake items, expired food or medicine, poor repair or service, coaching, travel, airline, courier or e-commerce problems, charges above MRP, or fake seeds and fertiliser sold to farmers. Call the National Consumer Helpline 1915 first; if it is not settled, file a case in the Consumer Commission online through e-Jagriti.', hi: 'जिस सामान या सेवा के लिए आपने पैसे दिए वह खराब, नकली, ज़्यादा दाम वाला निकला या मिला ही नहीं: ऑनलाइन शॉपिंग का ऑर्डर, रिफ़ंड न मिलना, गलत या नकली सामान, एक्सपायर्ड खाना या दवा, खराब मरम्मत या सर्विस, कोचिंग, यात्रा, एयरलाइन, कूरियर या ई-कॉमर्स की परेशानी, MRP से ज़्यादा वसूली, या किसानों को नकली बीज और खाद बेचना। पहले राष्ट्रीय उपभोक्ता हेल्पलाइन 1915 पर कॉल करें; मामला न सुलझे तो ई-जागृति से उपभोक्ता आयोग में ऑनलाइन केस करें।'}
+  not_for: {en: 'If you were tricked into paying a fake seller through a link or call, also go to Cyber fraud (1930). A builder delaying your flat: RERA.', hi: 'अगर किसी लिंक या कॉल से नकली विक्रेता ने आपसे पैसे ठग लिए, तो साइबर धोखाधड़ी (1930) पर भी जाएँ। बिल्डर फ़्लैट देने में देरी करे: रेरा।'}
+  helplines:
+  - name: {en: National Consumer Helpline (8 am to 8 pm), hi: राष्ट्रीय उपभोक्ता हेल्पलाइन (सुबह 8 से रात 8)}
+    number: '1915'
+    url: https://consumerhelpline.gov.in
+    source_url: https://consumerhelpline.gov.in
+    verified: true
+  - name: {en: National Consumer Helpline on WhatsApp, hi: राष्ट्रीय उपभोक्ता हेल्पलाइन (व्हाट्सऐप)}
+    number: +91-8800001915
+    source_url: https://consumerhelpline.gov.in
+    verified: true
+  portals:
+  - name: {en: National Consumer Helpline portal, hi: राष्ट्रीय उपभोक्ता हेल्पलाइन पोर्टल}
+    url: https://consumerhelpline.gov.in
+    source_url: https://consumerhelpline.gov.in
+    verified: true
+  - &id013
+    name: {en: 'e-Jagriti: file a case in the Consumer Commission (replaced e-Daakhil)', hi: 'ई-जागृति: उपभोक्ता आयोग में केस दायर करें (ई-दाखिल की जगह)'}
+    url: https://e-jagriti.gov.in
+    source_url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2269994
+    verified: true
+  base_severity: 1
+  sensitive: false
+  crisis: false
+  escalate_above_station: false
+  icon: shop
+  ivr_path: [4, 2]
+  source: ai-drafted
+- id: banking_ombudsman
+  group: civil
+  police_side: false
+  name: {en: Bank complaint (RBI Ombudsman), hi: बैंक की शिकायत (आरबीआई लोकपाल)}
+  mandate: {en: 'A problem with your own bank, NBFC or payment app with no fraudster involved: money debited but the ATM gave no cash, a failed UPI or card payment not reversed, wrong or hidden charges, an account frozen without reason, loan or EMI errors, rude recovery agents, cheque or passbook problems, or poor service. Complain to the bank first; if it is not resolved, go to the RBI Ombudsman at cms.rbi.org.in or call 14448.', hi: 'आपके अपने बैंक, NBFC या पेमेंट ऐप से जुड़ी परेशानी जिसमें कोई ठग शामिल नहीं: ATM से पैसे नहीं निकले पर खाते से कट गए, फेल हुआ UPI या कार्ड पेमेंट वापस नहीं आया, गलत या छिपे हुए चार्ज, बिना वजह खाता फ़्रीज़, लोन या EMI में गड़बड़ी, रिकवरी एजेंट की बदसलूकी, चेक या पासबुक की दिक्कत, या खराब सेवा। पहले बैंक से शिकायत करें; हल न हो तो cms.rbi.org.in पर या 14448 पर कॉल करके आरबीआई लोकपाल के पास जाएँ।'}
+  not_for: {en: 'Money taken by a fraudster through a call, link or OTP (Cyber fraud: call 1930 first).', hi: 'कॉल, लिंक या OTP के ज़रिए ठग ने पैसे निकाले (साइबर धोखाधड़ी: पहले 1930 पर कॉल करें)।'}
+  helplines:
+  - name: {en: RBI Ombudsman contact centre, hi: आरबीआई लोकपाल संपर्क केंद्र}
+    number: '14448'
+    url: https://cms.rbi.org.in
+    source_url: https://cms.rbi.org.in
+    verified: true
+  portals:
+  - name: {en: RBI Complaint Management System, hi: आरबीआई शिकायत प्रबंधन प्रणाली}
+    url: https://cms.rbi.org.in
+    source_url: https://cms.rbi.org.in
+    verified: true
+  base_severity: 1
+  sensitive: false
+  crisis: false
+  escalate_above_station: false
+  icon: money
+  ivr_path: [1, 5]
+  source: ai-drafted
+- id: insurance
+  group: civil
+  police_side: false
+  name: {en: Insurance complaint, hi: बीमा की शिकायत}
+  mandate: {en: 'Your health, life, vehicle, crop or other insurance claim was rejected, delayed or underpaid; cashless treatment was refused; the policy was mis-sold; or premiums were taken but no policy was issued. Complain to the insurance company first. If it does not reply within a month or you are not satisfied, go to IRDAI''s Bima Bharosa or the Insurance Ombudsman, which is free.', hi: 'आपका स्वास्थ्य, जीवन, गाड़ी, फ़सल या कोई और बीमा क्लेम खारिज हुआ, लटका हुआ है या कम पैसा मिला; कैशलेस इलाज से मना किया गया; पॉलिसी गलत बताकर बेची गई; या प्रीमियम लेकर पॉलिसी नहीं दी गई। पहले बीमा कंपनी से शिकायत करें। एक महीने में जवाब न मिले या आप संतुष्ट न हों, तो IRDAI के बीमा भरोसा पोर्टल या बीमा लोकपाल के पास जाएँ, जो मुफ़्त है।'}
+  not_for: {en: A caller asking for a fee to 'release your policy bonus' is a fraudster (Cyber fraud)., hi: '''पॉलिसी बोनस दिलाने'' के नाम पर फ़ीस माँगने वाला कॉलर ठग है (साइबर धोखाधड़ी)।'}
+  helplines:
+  - name: {en: IRDAI Bima Bharosa call centre, hi: IRDAI बीमा भरोसा कॉल सेंटर}
+    number: '155255'
+    url: https://bimabharosa.irdai.gov.in
+    source_url: https://policyholder.gov.in/consumer-complaints
+    verified: true
+  - name: {en: IRDAI Bima Bharosa call centre (alternate), hi: IRDAI बीमा भरोसा कॉल सेंटर (दूसरा नंबर)}
+    number: 1800-4254-732
+    source_url: https://policyholder.gov.in/consumer-complaints
+    verified: true
+  portals:
+  - name: {en: IRDAI Bima Bharosa, hi: IRDAI बीमा भरोसा}
+    url: https://bimabharosa.irdai.gov.in
+    source_url: https://bimabharosa.irdai.gov.in
+    verified: true
+  - name: {en: Insurance Ombudsman (free), hi: बीमा लोकपाल (मुफ़्त)}
+    url: https://www.cioins.co.in
+    source_url: https://www.cioins.co.in
+    verified: true
+  base_severity: 1
+  sensitive: false
+  crisis: false
+  escalate_above_station: false
+  icon: money
+  ivr_path: [1, 7]
+  source: ai-drafted
+- id: telecom_spam
+  group: civil
+  police_side: false
+  name: {en: Spam and fraud calls or SMS (no money lost), hi: स्पैम और फ़र्ज़ी कॉल या SMS (पैसे नहीं गए)}
+  mandate: {en: 'You are getting suspicious calls, SMS or WhatsApp messages: fake KYC or ''your electricity will be cut'' warnings, lottery or prize offers, fake job offers, calls pretending to be from TRAI, the police or a courier, international calls showing an Indian number, or nonstop marketing calls. No money has been lost yet. Report the number on Chakshu (Sanchar Saathi), and report marketing calls to 1909 or the DND app. You can also check which SIM cards are issued in your name.', hi: 'आपको शक वाली कॉल, SMS या व्हाट्सऐप मैसेज आ रहे हैं: नकली KYC या ''आपकी बिजली कट जाएगी'' वाले मैसेज, लॉटरी या इनाम का लालच, नकली नौकरी के ऑफ़र, TRAI, पुलिस या कूरियर के नाम पर कॉल, भारतीय नंबर दिखाकर आने वाली विदेशी कॉल, या लगातार मार्केटिंग कॉल। अभी तक कोई पैसा नहीं गया है। नंबर की शिकायत चक्षु (संचार साथी) पर करें, और मार्केटिंग कॉल की शिकायत 1909 या DND ऐप पर। आप यह भी देख सकते हैं कि आपके नाम पर कौन-कौन सी सिम चल रही हैं।'}
+  not_for: {en: 'If you have already lost money, call 1930 (Cyber fraud).', hi: 'अगर पैसे जा चुके हैं, तो 1930 पर कॉल करें (साइबर धोखाधड़ी)।'}
+  helplines:
+  - name: {en: Report marketing calls/SMS (DND), hi: मार्केटिंग कॉल/SMS की शिकायत (DND)}
+    number: '1909'
+    source_url: https://trai.gov.in/faqcategory/unsolicited-commercial-communicationsucc
+    verified: true
+  portals:
+  - *id011
+  base_severity: 0
+  sensitive: false
+  crisis: false
+  escalate_above_station: false
+  icon: online
+  ivr_path: [1, 4]
+  source: ai-drafted
+- id: labour_wages
+  group: civil
+  police_side: false
+  name: {en: Unpaid wages and work problems, hi: मज़दूरी न मिलना और काम की परेशानियाँ}
+  mandate: {en: 'Your employer or contractor has not paid your salary or wages, paid less than the minimum wage, cut pay unfairly, dismissed you without notice or dues, did not deposit your PF or ESI, denied maternity benefit, or made you work long hours without overtime pay. This covers factory, construction, domestic, shop, gig and migrant workers. Go to the Labour Commissioner or labour office; use SAMADHAN for disputes in the central sphere and EPFiGMS for PF.', hi: 'आपके मालिक या ठेकेदार ने तनख्वाह या मज़दूरी नहीं दी, न्यूनतम मज़दूरी से कम दी, बिना वजह पैसे काटे, बिना नोटिस या बकाया दिए काम से निकाल दिया, PF या ESI जमा नहीं किया, मातृत्व लाभ नहीं दिया, या ओवरटाइम दिए बिना ज़्यादा घंटे काम करवाया। फ़ैक्टरी, निर्माण, घरेलू काम, दुकान, गिग और प्रवासी मज़दूर सब इसमें आते हैं। श्रम आयुक्त या श्रम कार्यालय जाएँ; केंद्र के दायरे वाले विवादों के लिए समाधान (SAMADHAN) पोर्टल और PF के लिए EPFiGMS का इस्तेमाल करें।'}
+  not_for: {en: 'Workers locked up, not allowed to leave or working off a debt (Human trafficking and bonded labour); a child made to work (Child protection).', hi: 'मज़दूरों को बंद रखना, जाने न देना या कर्ज़ के बदले काम करवाना (मानव तस्करी और बंधुआ मज़दूरी); बच्चे से काम करवाना (बच्चों की सुरक्षा)।'}
+  helplines: []
+  portals:
+  - name: {en: SAMADHAN (labour disputes and wage claims), hi: समाधान (श्रम विवाद और मज़दूरी के दावे)}
+    url: https://samadhan.labour.gov.in
+    source_url: https://samadhan.labour.gov.in/Faqs/about_us
+    verified: true
+  - name: {en: EPFiGMS (PF grievances), hi: EPFiGMS (PF की शिकायत)}
+    url: https://epfigms.gov.in
+    source_url: https://epfigms.gov.in
+    verified: true
+  base_severity: 1
+  sensitive: false
+  crisis: false
+  escalate_above_station: false
+  icon: work
+  ivr_path: [4, 1]
+  source: ai-drafted
+- id: municipal_civic
+  group: civic
+  police_side: false
+  name: {en: 'Civic problems (garbage, water, roads, streetlights)', hi: 'नगर की समस्याएँ (कचरा, पानी, सड़क, स्ट्रीट लाइट)'}
+  mandate: {en: 'Problems in your street or locality that the municipal corporation, municipality or gram panchayat must fix: garbage not collected, blocked drains or overflowing sewage, no water or dirty water, potholes and broken roads, streetlights not working, stray animals, mosquitoes, illegal construction or encroachment on public land, broken public toilets, or noise and pollution. Complain to your city''s municipal helpline or app; if the problem keeps coming back, escalate to the commissioner or your state''s grievance portal.', hi: 'आपकी गली या मोहल्ले की वे समस्याएँ जिन्हें नगर निगम, नगर पालिका या ग्राम पंचायत को ठीक करना है: कचरा न उठना, नाली जाम या सीवर उफनना, पानी न आना या गंदा पानी, गड्ढे और टूटी सड़कें, स्ट्रीट लाइट बंद, आवारा जानवर, मच्छर, सरकारी ज़मीन पर अवैध निर्माण या कब्ज़ा, टूटे सार्वजनिक शौचालय, या शोर और प्रदूषण। अपने शहर की नगर निगम हेल्पलाइन या ऐप पर शिकायत करें; समस्या बार-बार हो तो आयुक्त या अपने राज्य के शिकायत पोर्टल तक ले जाएँ।'}
+  not_for: {en: Power cuts or electricity bills (Electricity); a road accident (Road accident)., hi: बिजली कटौती या बिजली का बिल (बिजली); सड़क दुर्घटना (सड़क दुर्घटना)।}
+  helplines: []
+  portals: []
+  base_severity: 0
+  sensitive: false
+  crisis: false
+  escalate_above_station: false
+  icon: civic
+  ivr_path: [5, 1]
+  source: ai-drafted
+- id: electricity
+  group: civic
+  police_side: false
+  name: {en: 'Electricity (bills, meters, power cuts)', hi: 'बिजली (बिल, मीटर, बिजली कटौती)'}
+  mandate: {en: 'Problems with your electricity company (DISCOM): long or repeated power cuts, a very high or wrong bill, a faulty or fast-running meter, a delayed new connection, low voltage, a dangerous hanging wire or transformer, or disconnection without notice. Complain to the DISCOM first (many use 1912); if it is not resolved, go to its Consumer Grievance Redressal Forum and then the Electricity Ombudsman.', hi: 'बिजली कंपनी (DISCOM) से जुड़ी परेशानी: लंबी या बार-बार बिजली कटौती, बहुत ज़्यादा या गलत बिल, खराब या तेज़ चलने वाला मीटर, नए कनेक्शन में देरी, कम वोल्टेज, लटकता खतरनाक तार या ट्रांसफ़ॉर्मर, या बिना नोटिस कनेक्शन काटना। पहले बिजली कंपनी से शिकायत करें (कई जगह 1912 पर); हल न हो तो उसके उपभोक्ता शिकायत निवारण फ़ोरम (CGRF) और फिर विद्युत लोकपाल के पास जाएँ।'}
+  not_for: {en: 'Someone in danger from a live wire right now: call 112.', hi: 'अगर अभी किसी को बिजली के तार से खतरा है: 112 पर कॉल करें।'}
+  helplines:
+  - name: {en: Electricity complaints (many DISCOMs), hi: बिजली की शिकायत (कई बिजली कंपनियाँ)}
+    number: '1912'
+    source_url: https://dot.gov.in/sites/default/files/doc00494320150803193611.pdf
+    verified: false
+  - *id003
+  portals: []
+  base_severity: 1
+  sensitive: false
+  crisis: false
+  escalate_above_station: false
+  icon: civic
+  ivr_path: [5, 2]
+  source: ai-drafted
+- id: land_revenue
+  group: civil
+  police_side: false
+  name: {en: Land records and land disputes, hi: ज़मीन के कागज़ और ज़मीन के झगड़े}
+  mandate: {en: 'Problems with land or house records: a wrong name or area in the land record (khatauni, 7/12, patta, jamabandi), mutation (dakhil-kharij) not done, boundary or measurement disputes, someone occupying or encroaching on your land, family quarrels over shares, or forged sale papers. Revenue officials (Patwari or Lekhpal, Tehsildar, SDM) handle records and mutation; ownership and possession disputes go to the civil court. Free legal aid is available if you are eligible.', hi: 'ज़मीन या मकान के कागज़ों से जुड़ी परेशानी: रिकॉर्ड (खतौनी, 7/12, पट्टा, जमाबंदी) में गलत नाम या रकबा, दाखिल-खारिज (म्यूटेशन) न होना, मेड़ या नाप-जोख का झगड़ा, किसी का आपकी ज़मीन पर कब्ज़ा, परिवार में हिस्से को लेकर विवाद, या फ़र्ज़ी बैनामा। रिकॉर्ड और दाखिल-खारिज का काम राजस्व अधिकारी (पटवारी या लेखपाल, तहसीलदार, SDM) करते हैं; मालिकाना हक़ और कब्ज़े के झगड़े सिविल कोर्ट में जाते हैं। पात्र हों तो मुफ़्त कानूनी सहायता मिलती है।'}
+  not_for: {en: 'Threats or violence to grab land: also go to the police (Local police station).', hi: 'ज़मीन हड़पने के लिए धमकी या मारपीट: पुलिस के पास भी जाएँ (नज़दीकी पुलिस थाना)।'}
+  helplines:
+  - *id009
+  portals:
+  - &id012
+    name: {en: 'NALSA: apply for free legal aid', hi: 'नालसा: मुफ़्त कानूनी सहायता के लिए आवेदन'}
+    url: https://nalsa.gov.in/legal-aid/
+    source_url: https://nalsa.gov.in/legal-aid/
+    verified: true
+  base_severity: 1
+  sensitive: false
+  crisis: false
+  escalate_above_station: false
+  icon: home
+  ivr_path: [4, 5]
+  source: ai-drafted
+- id: rent_tenancy
+  group: civil
+  police_side: false
+  name: {en: Rent and tenancy disputes, hi: किराया और किरायेदारी के झगड़े}
+  mandate: {en: 'Disputes between a tenant and a landlord: the security deposit not returned, sudden eviction or being locked out, rent raised without agreement, water or electricity cut to force you out, a tenant not paying rent or not vacating, or repairs not done. Depending on your state these go to the Rent Controller or Rent Authority, or the civil court; many are settled faster through mediation or a Lok Adalat.', hi: 'किरायेदार और मकान मालिक के बीच झगड़े: सिक्योरिटी डिपॉज़िट वापस न करना, अचानक घर खाली कराना या ताला लगा देना, बिना सहमति किराया बढ़ाना, घर खाली कराने के लिए पानी या बिजली काट देना, किरायेदार का किराया न देना या घर खाली न करना, या मरम्मत न करना। राज्य के हिसाब से ये मामले किराया नियंत्रक (रेंट कंट्रोलर) या किराया प्राधिकरण, या सिविल कोर्ट में जाते हैं; कई मामले मध्यस्थता या लोक अदालत में जल्दी सुलझ जाते हैं।'}
+  not_for: {en: Violence or threats by a landlord (Local police station); a builder delaying a flat you bought (RERA)., hi: मकान मालिक की मारपीट या धमकी (नज़दीकी पुलिस थाना); खरीदे गए फ़्लैट में बिल्डर की देरी (रेरा)।}
+  helplines:
+  - *id009
+  portals:
+  - *id012
+  base_severity: 1
+  sensitive: false
+  crisis: false
+  escalate_above_station: false
+  icon: home
+  ivr_path: [4, 4]
+  source: ai-drafted
+- id: family_matrimonial
+  group: civil
+  police_side: false
+  name: {en: Family and marriage disputes, hi: परिवार और शादी के झगड़े}
+  mandate: {en: 'Family matters without ongoing violence: divorce or separation, maintenance for a wife, children or parents, custody of children or the right to meet them, getting back streedhan, or inheritance quarrels in the family. Family courts handle these, and many are settled through counselling, mediation or a Lok Adalat. Women and children are entitled to free legal aid.', hi: 'परिवार के ऐसे मामले जिनमें अभी मारपीट नहीं हो रही: तलाक या अलग रहना, पत्नी, बच्चों या माता-पिता के लिए गुज़ारा भत्ता (खर्चा), बच्चों की कस्टडी या उनसे मिलने का हक़, स्त्रीधन वापस लेना, या परिवार में विरासत के झगड़े। ये मामले फ़ैमिली कोर्ट में जाते हैं, और कई काउंसलिंग, मध्यस्थता या लोक अदालत से सुलझ जाते हैं। महिलाओं और बच्चों को मुफ़्त कानूनी सहायता का हक़ है।'}
+  not_for: {en: 'Beating, threats or dowry harassment at home (Domestic violence).', hi: 'घर में मारपीट, धमकी या दहेज के लिए प्रताड़ना (घरेलू हिंसा)।'}
+  helplines:
+  - *id009
+  - *id006
+  portals:
+  - *id012
+  base_severity: 1
+  sensitive: false
+  crisis: false
+  escalate_above_station: false
+  icon: family
+  ivr_path: [3, 4]
+  source: ai-drafted
+- id: senior_citizen
+  group: welfare
+  police_side: false
+  name: {en: 'Senior citizens (neglect, maintenance)', hi: 'बुज़ुर्ग (अनदेखी, गुज़ारा भत्ता)'}
+  mandate: {en: 'An elderly parent or senior citizen is neglected, abandoned, thrown out of the house, denied food or medicines, has had property taken by children or relatives, or is abused or cheated. Under the Maintenance and Welfare of Parents and Senior Citizens Act, 2007, parents and senior citizens can claim maintenance from their children or relatives before a Maintenance Tribunal. Elderline 14567 gives free information, guidance and help.', hi: 'किसी बुज़ुर्ग माता-पिता या वरिष्ठ नागरिक की देखभाल नहीं हो रही, उन्हें छोड़ दिया गया, घर से निकाल दिया गया, खाना या दवा नहीं दी जा रही, बच्चों या रिश्तेदारों ने उनकी संपत्ति ले ली, या उनके साथ बदसलूकी या धोखा हो रहा है। माता-पिता और वरिष्ठ नागरिक भरण-पोषण कानून, 2007 के तहत माता-पिता और बुज़ुर्ग अपने बच्चों या रिश्तेदारों से गुज़ारा भत्ता पाने के लिए भरण-पोषण न्यायाधिकरण (ट्रिब्यूनल) में आवेदन कर सकते हैं। एल्डरलाइन 14567 मुफ़्त जानकारी, सलाह और मदद देती है।'}
+  not_for: {en: 'An elderly person being beaten or in danger right now: call 112.', hi: 'अगर किसी बुज़ुर्ग के साथ अभी मारपीट हो रही है या वे खतरे में हैं: 112 पर कॉल करें।'}
+  helplines:
+  - name: {en: 'Elderline, national helpline for senior citizens', hi: 'एल्डरलाइन, बुज़ुर्गों की राष्ट्रीय हेल्पलाइन'}
+    number: '14567'
+    source_url: https://pib.gov.in/PressReleasePage.aspx?PRID=1758880
+    verified: true
+  - *id003
+  - *id009
+  portals: []
+  base_severity: 2
+  sensitive: false
+  crisis: false
+  escalate_above_station: false
+  icon: family
+  ivr_path: [3, 5]
+  source: ai-drafted
+- id: real_estate_rera
+  group: civil
+  police_side: false
+  name: {en: Builder and real estate (RERA), hi: बिल्डर और प्रॉपर्टी (रेरा)}
+  mandate: {en: 'Problems with a builder or developer over a flat, house or plot you booked or bought: possession delayed for years, construction stopped, area or amenities different from what was promised, structural defects after handover, refund or interest not paid, or a project that is not registered. These go to your State Real Estate Regulatory Authority (RERA); the Consumer Commission is an alternative.', hi: 'जो फ़्लैट, मकान या प्लॉट आपने बुक किया या खरीदा, उसके बिल्डर या डेवलपर से जुड़ी परेशानी: सालों से कब्ज़ा (पज़ेशन) नहीं मिला, निर्माण रुक गया, वादे से अलग एरिया या सुविधाएँ, कब्ज़े के बाद ढाँचे में खराबी, रिफ़ंड या ब्याज न देना, या प्रोजेक्ट रजिस्टर्ड ही नहीं। ये मामले आपके राज्य के रियल एस्टेट नियामक प्राधिकरण (RERA) में जाते हैं; उपभोक्ता आयोग भी एक विकल्प है।'}
+  not_for: {en: Rent or deposit disputes with a landlord (Rent and tenancy); errors in land records (Land records)., hi: मकान मालिक से किराये या डिपॉज़िट का झगड़ा (किराया और किरायेदारी); ज़मीन के रिकॉर्ड में गलती (ज़मीन के कागज़)।}
+  helplines: []
+  portals:
+  - name: {en: State RERA authorities (list on Ministry of Housing site), hi: राज्य रेरा प्राधिकरण (आवास मंत्रालय की साइट पर सूची)}
+    url: https://mohua.gov.in/cms/real-estate-regulatory-authority.php
+    source_url: https://mohua.gov.in/cms/real-estate-regulatory-authority.php
+    verified: false
+  - *id013
+  base_severity: 1
+  sensitive: false
+  crisis: false
+  escalate_above_station: false
+  icon: home
+  ivr_path: [4, 3]
+  source: ai-drafted
+- id: govt_services_grievance
+  group: civic
+  police_side: false
+  name: {en: Government services and schemes, hi: सरकारी सेवाएँ और योजनाएँ}
+  mandate: {en: 'A government office is delaying or refusing a service or benefit you are entitled to: pension not received, scheme money (PM-Kisan, scholarship, housing, ration) not credited, a caste, income, birth, death or domicile certificate not issued, passport, Aadhaar, PAN or ration card problems, or no reply to your application. File on CPGRAMS (pgportal.gov.in) for central ministries or on your state''s grievance portal, and use RTI to ask for the status of your file.', hi: 'कोई सरकारी दफ़्तर आपको मिलने वाली सेवा या लाभ में देरी कर रहा है या मना कर रहा है: पेंशन न मिलना, योजना का पैसा (पीएम-किसान, छात्रवृत्ति, आवास, राशन) न आना, जाति, आय, जन्म, मृत्यु या निवास प्रमाण पत्र न बनना, पासपोर्ट, आधार, पैन या राशन कार्ड की दिक्कत, या अर्ज़ी का कोई जवाब न मिलना। केंद्र सरकार के मंत्रालयों के लिए CPGRAMS (pgportal.gov.in) पर या अपने राज्य के शिकायत पोर्टल पर शिकायत करें, और अपनी फ़ाइल की स्थिति जानने के लिए RTI लगाएँ।'}
+  not_for: {en: An official demanding a bribe (Corruption by officials)., hi: कोई अधिकारी रिश्वत माँग रहा है (अधिकारियों का भ्रष्टाचार)।}
+  helplines: []
+  portals:
+  - name: {en: CPGRAMS public grievance portal, hi: CPGRAMS लोक शिकायत पोर्टल}
+    url: https://pgportal.gov.in
+    source_url: https://pgportal.gov.in
+    verified: true
+  - name: {en: RTI Online (ask for the status of your file), hi: आरटीआई ऑनलाइन (अपनी फ़ाइल की स्थिति पूछें)}
+    url: https://rtionline.gov.in
+    source_url: https://rtionline.gov.in
+    verified: true
+  base_severity: 1
+  sensitive: false
+  crisis: false
+  escalate_above_station: false
+  icon: govt
+  ivr_path: [5, 3]
+  source: ai-drafted
+- id: mental_health_crisis
+  group: crisis
+  police_side: false
+  name: {en: Mental health support and crisis, hi: मानसिक स्वास्थ्य सहायता और संकट}
+  mandate: {en: 'You or someone you know feels hopeless, wants to die, is thinking about or has tried self-harm, cannot cope with stress, exam pressure, debt, loss or abuse, or has panic attacks, severe anxiety or depression. You are not alone: Tele-MANAS 14416 is free, open 24x7 and speaks many languages. If a life is in danger right now, call 112.', hi: 'आप या आपका कोई अपना बहुत निराश है, जीना नहीं चाहता, ख़ुद को नुकसान पहुँचाने की सोच रहा है या कोशिश कर चुका है, तनाव, परीक्षा के दबाव, कर्ज़, किसी को खोने या ज़ुल्म से उबर नहीं पा रहा, या उसे घबराहट के दौरे, बहुत ज़्यादा बेचैनी या डिप्रेशन है। आप अकेले नहीं हैं: टेली-मानस 14416 मुफ़्त है, 24 घंटे खुला है और कई भाषाओं में बात करता है। अगर अभी किसी की जान को खतरा है, तो 112 पर कॉल करें।'}
+  helplines:
+  - name: {en: 'Tele-MANAS mental health helpline (24x7, free)', hi: 'टेली-मानस मानसिक स्वास्थ्य हेल्पलाइन (24x7, मुफ़्त)'}
+    number: '14416'
+    source_url: https://pib.gov.in/PressReleasePage.aspx?PRID=1866498
+    verified: true
+  - *id003
+  portals: []
+  base_severity: 3
+  sensitive: true
+  crisis: true
+  escalate_above_station: false
+  icon: threat
+  ivr_path: [7]
+  source: ai-drafted
+- id: legal_aid
+  group: legal
+  police_side: false
+  name: {en: Free legal aid and advice, hi: मुफ़्त कानूनी सहायता और सलाह}
+  mandate: {en: 'You need a lawyer or legal advice but cannot afford one: to file or defend a case, send or answer a legal notice, get bail, understand your rights, or settle a dispute in a Lok Adalat. Women, children, SC/ST members, victims of trafficking, persons with disabilities, industrial workers, people in custody, disaster victims and people below the income limit can get free legal services under Section 12 of the Legal Services Authorities Act. Call NALSA 15100 or visit your District Legal Services Authority (DLSA).', hi: 'आपको वकील या कानूनी सलाह चाहिए पर पैसे नहीं हैं: केस दायर करने या लड़ने, कानूनी नोटिस भेजने या उसका जवाब देने, ज़मानत, अपने अधिकार समझने, या लोक अदालत में समझौते के लिए। महिलाएँ, बच्चे, SC/ST, मानव तस्करी के पीड़ित, दिव्यांगजन, औद्योगिक मज़दूर, हिरासत में बंद लोग, आपदा पीड़ित और तय आय सीमा से कम कमाने वाले लोग विधिक सेवा प्राधिकरण कानून की धारा 12 के तहत मुफ़्त कानूनी सेवा पा सकते हैं। नालसा (NALSA) 15100 पर कॉल करें या अपने ज़िला विधिक सेवा प्राधिकरण (DLSA)
+      जाएँ।'}
+  helplines:
+  - *id009
+  - name: {en: Tele-Law (free legal advice), hi: टेली-लॉ (मुफ़्त कानूनी सलाह)}
+    number: '14454'
+    url: https://www.tele-law.in
+    source_url: https://shebox.wcd.gov.in
+    verified: true
+  portals:
+  - *id012
+  - name: {en: Tele-Law, hi: टेली-लॉ}
+    url: https://www.tele-law.in
+    source_url: https://www.tele-law.in
+    verified: true
+  base_severity: 1
+  sensitive: false
+  crisis: false
+  escalate_above_station: false
+  icon: govt
+  ivr_path: [8, 1]
+  source: ai-drafted
+- id: not_a_complaint
+  group: meta
+  police_side: false
+  name: {en: Not a complaint, hi: शिकायत नहीं}
+  mandate: {en: 'Messages that do not describe a problem or grievance: greetings such as hello or namaste, tests, jokes, advertisements, random letters or gibberish, general knowledge questions, or requests unrelated to a complaint. If you have a problem, describe in your own words what happened, when and where.', hi: 'ऐसे संदेश जिनमें कोई समस्या या शिकायत नहीं है: हैलो या नमस्ते जैसे अभिवादन, टेस्ट, मज़ाक, विज्ञापन, बेमतलब अक्षर, सामान्य ज्ञान के सवाल, या शिकायत से अलग कोई माँग। अगर आपको कोई परेशानी है, तो अपने शब्दों में बताइए कि क्या हुआ, कब और कहाँ।'}
+  helplines:
+  - *id003
+  portals: []
+  base_severity: 0
+  sensitive: false
+  crisis: false
+  escalate_above_station: false
+  icon: info
+  ivr_path: [8, 2]
+  source: ai-drafted
+verification_notes:
+- {item: NCST helpline 1800-117777 and portal ncstgrams.gov.in, note: 'Seen only in web-search snippets of ncst.nic.in pages; ncst.nic.in and ncstgrams.gov.in were not reachable from our network to confirm. Team: confirm on ncst.nic.in before release.'}
+- {item: Electricity helpline 1912, note: 'DoT allotted short code 1912 for electricity complaints (DoT letter, 2014) and many DISCOMs use it, but some utilities use their own numbers. Not confirmed on a Ministry of Power page (powermin.gov.in call-centre page returned 404).'}
+- {item: State RERA list on mohua.gov.in, note: 'The MoHUA RERA page loads but its content is rendered by JavaScript, so we could not read the list. RERA is state-specific; the user must use their own state''s RERA website.'}
+- {item: NCW helpline, note: 'ncw.gov.in now lists 14490 as the 24x7 NCW helpline (the older 7827170170 is not shown on the current site), so we use 14490.'}
+- {item: Consumer Commission e-filing, note: e-Daakhil was merged into e-Jagriti (e-jagriti.gov.in) from 1 Jan 2025 per PIB; e-daakhil.nic.in did not respond.}
+- {item: CEIR 14422, note: 'Not used: we could not confirm 14422 as a current helpline for blocking phones; the official route is the Sanchar Saathi / CEIR web portal.'}
+- {item: Tele-MANAS 1-800-891-4416, note: 'Not used: the PIB release we read confirms 14416 only.'}
