@@ -378,3 +378,17 @@ Rules and FAQ
 - API: POST /v1/embeddings {"model":"param2-embedding","input":[...],"instruction":"...","dimensions":N}. Event API base: https://api-3cf4b59f.bharatgen.com/v1 (Bearer PARAM_API_KEY).
 - Strengths (MTEB Indic): translation matching 87.7, classification 77.0, retrieval 89.9. Weakness: STS 62.4 (absolute similarity scores are not comparable across language pairs, so calibrate thresholds per language). Manipuri weak. English retrieval mid-table.
 - Licence Apache-2.0. Needs ~8 GB on GPU; on CPU fp32 needs ~6 GB RAM.
+
+---
+
+## Changes found on 17 Dec 2026, ~17:15 IST (re-checked against bharatgen.com)
+
+Sources: https://bharatgen.com/events/embeddathon/ , https://bharatgen.com/events/embeddathon/submissions/ ,
+the problem-statement PDF (now 4 pages), https://bharatgen.com/events/techfest-2026/ . techfest.org did not render for a fetch.
+
+- **Deadline:** submissions close **17 Dec, 9:00 pm IST** ("extended from 6 pm by popular demand"); late entries are not accepted. The PDF no longer states when API access ends.
+- **Results:** winners announced **22 Dec**. The **top 10 teams demo online to the jury** (organisers email those teams).
+- **Questions:** in the Embeddathon **WhatsApp group** (go.bharatgen.com/site-embeddathon-whatsapp) or the online help desk; latest information is on bharatgen.com/events/embeddathon.
+- **Form:** project name, use case with example, what it does, who it's for, future plans, public GitHub link, languages tested on, API key used, team name and members, lead's email/phone, background, in person/online, age, declarations. **Optional:** live demo link ("preferred"), presentation link, Techfest Team ID (TM-…) and Competition ID (BGA-…) ("if you have them").
+- **Repo:** README (what/for whom, how to run, every model call, results, languages tested, credits), `.env.example`, `.gitignore` with `.env`, requirements, `src/`, `evaluation/`, optional `extra/`. "Never commit your API key."
+- **Unchanged:** Param 2 Embedding is the only AI model; no LLMs, other embedders or re-rankers; judging on usefulness, serving India, working end to end, result quality and clarity.
