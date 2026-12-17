@@ -51,7 +51,7 @@ def main() -> int:
         print("refusing: export SAHI_ALLOW_API=1 in this shell first.")
         return 2
     if not config.api_key():
-        print("refusing: PARAM_API_KEY is not set (env or .env).")
+        print("refusing: BHARATGEN_API_KEY (or PARAM_API_KEY) is not set (env or .env).")
         return 2
     out = Path(args.out)
     if out.exists() and not args.force:

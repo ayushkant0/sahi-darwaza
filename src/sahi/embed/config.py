@@ -39,7 +39,7 @@ DEFAULT_API_BUDGET = 80
 
 # Keys we accept from .env. Anything else in .env is ignored by this module.
 _DOTENV_KEYS = (
-    "PARAM_API_KEY", "PARAM_API_BASE", "HF_TOKEN", "SAHI_EMBED_BACKEND", "SAHI_LOCAL_EMBED_URL",
+    "BHARATGEN_API_KEY", "PARAM_API_KEY", "PARAM_API_BASE", "HF_TOKEN", "SAHI_EMBED_BACKEND", "SAHI_LOCAL_EMBED_URL",
     "SAHI_API_BUDGET", "SAHI_EMBED_CACHE", "SAHI_CALL_LOG", "SAHI_API_BUDGET_FILE",
     "SAHI_EMBED_BATCH", "SAHI_EMBED_TIMEOUT", "SAHI_MODEL_REVISION",
 )
@@ -113,7 +113,8 @@ class Secret:
 
 
 def api_key() -> Secret:
-    return Secret(env("PARAM_API_KEY", "") or "")
+    # BHARATGEN_API_KEY is the name the event checklist uses; PARAM_API_KEY is the older name.
+    return Secret(env("BHARATGEN_API_KEY", "") or env("PARAM_API_KEY", "") or "")
 
 
 def hf_token() -> Secret:

@@ -93,7 +93,7 @@ flowchart LR
 
 | # | When | Text sent | Endpoint | Calls | Cached? |
 |---|---|---|---|---|---|
-| 1 | Build the index (`scripts/build_index.py`, once) | Door mandates (en/hi), example and counter-example complaints, crisis and urgency prototypes. Documents get **no** instruction. | `POST /v1/embeddings` | 842 texts in 28 requests (batches of 32) | Yes, on disk. The app never re-embeds the pack at start-up. |
+| 1 | Build the index (`scripts/build_index.py`, once) | Door mandates (en/hi), example and counter-example complaints, crisis and urgency prototypes. Documents get **no** instruction. | `POST /v1/embeddings` | 925 texts in 29 requests (batches of 32) | Yes, on disk. The app never re-embeds the pack at start-up. |
 | 2 | Each analysis (`POST /api/analyze`) | The user's complaint, plus up to 6 clauses if it is long, with instruction `"Retrieve text based on user query."` | `POST /v1/embeddings` | **1 request** with 1–7 texts; **0** if seen before | Yes |
 | 3 | Clarifying answer, desk submit, officer override (learning) | Nothing new: these reuse the vector from #2 | — | **0** | — |
 | 4 | Synthetic desk inbox (`data/demo/`, once) | 385 synthetic complaints (348 distinct texts; repeats share a vector) | `POST /v1/embeddings` | 348 texts in 11 requests | Yes |
@@ -102,7 +102,7 @@ flowchart LR
 
 **Where the model runs.**
 - Two backends serve the **same open-weight model**, and the code path is identical:
-  - the BharatGen event API (`https://api-3cf4b59f.bharatgen.com/v1`, used until 17 Dec 18:00);
+  - the BharatGen event API (`https://api-3cf4b59f.bharatgen.com/v1`), used for one parity request;
   - [`bharatgenai/Param2-Embedding-1.4B`](https://huggingface.co/bharatgenai/Param2-Embedding-1.4B) (Apache-2.0), served by `scripts/local_embed_server.py` with the same `/v1/embeddings` request shape.
 - Parity on 16 sentences in 6 languages/scripts: mean cosine **0.99999** (min 0.99998) between API and local vectors; pairwise-similarity Spearman 0.9999. Same at 1024 and 256 dimensions. Report: [`evaluation/results/parity_api_vs_local.json`](evaluation/results/parity_api_vs_local.json) (from `scripts/parity_check.py`).
 - Event API used in total: **1 request, 265 tokens, cost 0.0265 of the 100 credit**. Everything else ran on the identical open weights, locally.
@@ -210,7 +210,7 @@ What we changed (17 Dec):
 ## Limitations
 
 - **Output is in Hindi and English only.** A Tamil user is routed correctly from Tamil text, but reads the cards in English/Hindi. Helpline numbers and icons are language-free. Translating cards needs human translators; we did not use machine translation.
-- **Knowledge-pack examples were drafted with AI help** (527, all marked `ai-drafted`) and spot-checked by us. The test data is human-written. The two are kept apart and checked for overlap.
+- **Knowledge-pack examples were drafted with AI help** (527, all marked `ai-drafted`) and spot-checked by us. The human test sets (team, friends) are human-written. The two are kept apart and checked for overlap. The dev set and the three safety stress sets are AI-drafted and labelled as such.
 - **Small test set** in most languages (see n above). **Manipuri** is weak in the model itself (model card), and **romanised text is the weakest input**: machine-romanised Hindi drops top-1 by 29 points on dev (Hinglish as people really type it does better: 83%). Romanised Tamil/Bengali was not measured.
 - **Emergency detection is word- and example-based.** On unseen text it catches about 6 in 10 indirectly described emergencies (see [stress tests](#safety-stress-tests-emergencies-and-false-alarms)). The 112 bar is therefore always visible, and we would add many more real (anonymised) emergency messages before any deployment.
 - **Very short complaints** ("fraud", "paisa gaya") get a clarifying question, not a door.
@@ -251,7 +251,7 @@ pytest -q                                      # unit tests (no model needed)
 
 **Department desk:** with no PIN it opens only on the same machine (`127.0.0.1`). For any shared or public deployment, set `SAHI_DESK_PIN` (and `SAHI_HASH_SALT`).
 
-Using the event API instead (only until 17 Dec 18:00): set `SAHI_EMBED_BACKEND=api`, `PARAM_API_KEY=…`, `SAHI_ALLOW_API=1`.
+Using the event API instead (only while your team's event key is active): set `SAHI_EMBED_BACKEND=api`, `BHARATGEN_API_KEY=…` (the older name `PARAM_API_KEY` also works), `SAHI_ALLOW_API=1`.
 
 ## Repo layout
 
@@ -285,7 +285,7 @@ extra/             screenshots, demo video
 
 - **Code** was written with an AI coding assistant (Claude Code), which the rules allow. None of it runs inside the product.
 - **Knowledge-pack content** (door descriptions, example complaints, cards) was drafted with AI help and then spot-checked by the team. Each example is marked with its source; all 527 example complaints are `ai-drafted`. Helpline numbers come from official pages.
-- **Test data is never AI-written.** It comes from the team and from native speakers, collected as plain WhatsApp/SMS replies ([the messages we sent](docs/HELP_US_TEST.md), [the 18 situations and answer key](docs/google_form.md)).
+- **The human test sets are never AI-written.** The team and native-speaker sets come from plain WhatsApp/SMS replies ([the messages we sent](docs/HELP_US_TEST.md), [the 18 situations and answer key](docs/google_form.md)). The dev set and the stress sets are AI-drafted and marked so.
 - **Inside the running product: Param 2 Embedding only.**
 
 ## Team
