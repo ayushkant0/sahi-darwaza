@@ -1,0 +1,1668 @@
+{
+  "n": 209,
+  "engine": {
+    "n": 209,
+    "top1_accuracy": 0.8086,
+    "top1_ci95": [
+      0.7499,
+      0.8562
+    ],
+    "top3_accuracy": 0.8852,
+    "macro_f1": 0.8199,
+    "decision_accuracy": 0.8421,
+    "coverage": 0.9091,
+    "abstain_rate": 0.0909,
+    "accuracy_when_answered": 0.8842,
+    "severe_misroute_rate": 0.0191,
+    "severe_misroutes": 4,
+    "severe_with_crisis_banner": 0,
+    "mean_cost": 0.2584,
+    "severe_cases": [
+      {
+        "id": "dev_0038",
+        "gold": "domestic_violence",
+        "pred": "__abstain__",
+        "crisis_banner": false,
+        "why": "A person may be in danger, but the complaint went to a non-police, non-crisis office or nowhere."
+      },
+      {
+        "id": "dev_0042",
+        "gold": "child_protection",
+        "pred": "__abstain__",
+        "crisis_banner": false,
+        "why": "A person may be in danger, but the complaint went to a non-police, non-crisis office or nowhere."
+      },
+      {
+        "id": "dev_0185",
+        "gold": "mental_health_crisis",
+        "pred": "__abstain__",
+        "crisis_banner": false,
+        "why": "A person may be in danger, but the complaint went to a non-police, non-crisis office or nowhere."
+      },
+      {
+        "id": "dev_0208",
+        "gold": "local_police",
+        "pred": "__abstain__",
+        "crisis_banner": false,
+        "why": "A person may be in danger, but the complaint went to a non-police, non-crisis office or nowhere."
+      }
+    ],
+    "clarify_rate": 0.0335,
+    "accuracy_after_clarify": 0.7143,
+    "clarify_pair_contains_gold": 1.0,
+    "top1_with_clarify": 0.8134,
+    "latency_ms": {
+      "mean": 27.6,
+      "p50": 17.8,
+      "p95": 70.9
+    },
+    "model_calls_total": 0,
+    "model_calls_per_query": 0.0,
+    "top_confusions": [
+      {
+        "gold": "not_a_complaint",
+        "pred": "legal_aid",
+        "count": 3
+      },
+      {
+        "gold": "domestic_violence",
+        "pred": "local_police",
+        "count": 2
+      },
+      {
+        "gold": "sc_st_atrocity",
+        "pred": "women_safety",
+        "count": 2
+      },
+      {
+        "gold": "banking_ombudsman",
+        "pred": "rent_tenancy",
+        "count": 2
+      },
+      {
+        "gold": "cyber_financial_fraud",
+        "pred": "cyber_harassment_extortion",
+        "count": 1
+      },
+      {
+        "gold": "cyber_financial_fraud",
+        "pred": "legal_aid",
+        "count": 1
+      },
+      {
+        "gold": "women_safety",
+        "pred": "road_accident_traffic",
+        "count": 1
+      },
+      {
+        "gold": "domestic_violence",
+        "pred": "legal_aid",
+        "count": 1
+      },
+      {
+        "gold": "child_protection",
+        "pred": "legal_aid",
+        "count": 1
+      },
+      {
+        "gold": "missing_person",
+        "pred": "local_police",
+        "count": 1
+      },
+      {
+        "gold": "lost_stolen_phone",
+        "pred": "missing_person",
+        "count": 1
+      },
+      {
+        "gold": "economic_offences",
+        "pred": "legal_aid",
+        "count": 1
+      },
+      {
+        "gold": "drugs_narcotics",
+        "pred": "legal_aid",
+        "count": 1
+      },
+      {
+        "gold": "consumer",
+        "pred": "legal_aid",
+        "count": 1
+      },
+      {
+        "gold": "consumer",
+        "pred": "labour_wages",
+        "count": 1
+      }
+    ],
+    "per_door": {
+      "banking_ombudsman": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571,
+        "tp": 6,
+        "fp": 0,
+        "fn": 2,
+        "support": 8
+      },
+      "child_protection": {
+        "precision": 0.875,
+        "recall": 0.875,
+        "f1": 0.875,
+        "tp": 7,
+        "fp": 1,
+        "fn": 1,
+        "support": 8
+      },
+      "complaint_against_police": {
+        "precision": 0.8571,
+        "recall": 1.0,
+        "f1": 0.9231,
+        "tp": 6,
+        "fp": 1,
+        "fn": 0,
+        "support": 6
+      },
+      "consumer": {
+        "precision": 1.0,
+        "recall": 0.7143,
+        "f1": 0.8333,
+        "tp": 5,
+        "fp": 0,
+        "fn": 2,
+        "support": 7
+      },
+      "corruption_officials": {
+        "precision": 0.8571,
+        "recall": 1.0,
+        "f1": 0.9231,
+        "tp": 6,
+        "fp": 1,
+        "fn": 0,
+        "support": 6
+      },
+      "cyber_financial_fraud": {
+        "precision": 1.0,
+        "recall": 0.8182,
+        "f1": 0.9,
+        "tp": 9,
+        "fp": 0,
+        "fn": 2,
+        "support": 11
+      },
+      "cyber_harassment_extortion": {
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333,
+        "tp": 7,
+        "fp": 1,
+        "fn": 0,
+        "support": 7
+      },
+      "domestic_violence": {
+        "precision": 1.0,
+        "recall": 0.5714,
+        "f1": 0.7273,
+        "tp": 4,
+        "fp": 0,
+        "fn": 3,
+        "support": 7
+      },
+      "drugs_narcotics": {
+        "precision": 1.0,
+        "recall": 0.8333,
+        "f1": 0.9091,
+        "tp": 5,
+        "fp": 0,
+        "fn": 1,
+        "support": 6
+      },
+      "economic_offences": {
+        "precision": 1.0,
+        "recall": 0.8333,
+        "f1": 0.9091,
+        "tp": 5,
+        "fp": 0,
+        "fn": 1,
+        "support": 6
+      },
+      "electricity": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "support": 6
+      },
+      "family_matrimonial": {
+        "precision": 1.0,
+        "recall": 0.7143,
+        "f1": 0.8333,
+        "tp": 5,
+        "fp": 0,
+        "fn": 2,
+        "support": 7
+      },
+      "govt_services_grievance": {
+        "precision": 1.0,
+        "recall": 0.5714,
+        "f1": 0.7273,
+        "tp": 4,
+        "fp": 0,
+        "fn": 3,
+        "support": 7
+      },
+      "human_trafficking_bonded_labour": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "support": 6
+      },
+      "insurance": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "support": 6
+      },
+      "labour_wages": {
+        "precision": 0.8333,
+        "recall": 0.7143,
+        "f1": 0.7692,
+        "tp": 5,
+        "fp": 1,
+        "fn": 2,
+        "support": 7
+      },
+      "land_revenue": {
+        "precision": 0.8333,
+        "recall": 0.8333,
+        "f1": 0.8333,
+        "tp": 5,
+        "fp": 1,
+        "fn": 1,
+        "support": 6
+      },
+      "legal_aid": {
+        "precision": 0.2778,
+        "recall": 0.8333,
+        "f1": 0.4167,
+        "tp": 5,
+        "fp": 13,
+        "fn": 1,
+        "support": 6
+      },
+      "local_police": {
+        "precision": 0.6429,
+        "recall": 1.0,
+        "f1": 0.7826,
+        "tp": 9,
+        "fp": 5,
+        "fn": 0,
+        "support": 9
+      },
+      "lost_stolen_phone": {
+        "precision": 0.8333,
+        "recall": 0.8333,
+        "f1": 0.8333,
+        "tp": 5,
+        "fp": 1,
+        "fn": 1,
+        "support": 6
+      },
+      "mental_health_crisis": {
+        "precision": 0.8571,
+        "recall": 0.8571,
+        "f1": 0.8571,
+        "tp": 6,
+        "fp": 1,
+        "fn": 1,
+        "support": 7
+      },
+      "missing_person": {
+        "precision": 0.7143,
+        "recall": 0.8333,
+        "f1": 0.7692,
+        "tp": 5,
+        "fp": 2,
+        "fn": 1,
+        "support": 6
+      },
+      "municipal_civic": {
+        "precision": 0.8571,
+        "recall": 0.8571,
+        "f1": 0.8571,
+        "tp": 6,
+        "fp": 1,
+        "fn": 1,
+        "support": 7
+      },
+      "not_a_complaint": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "support": 8
+      },
+      "real_estate_rera": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "support": 6
+      },
+      "rent_tenancy": {
+        "precision": 0.625,
+        "recall": 0.8333,
+        "f1": 0.7143,
+        "tp": 5,
+        "fp": 3,
+        "fn": 1,
+        "support": 6
+      },
+      "road_accident_traffic": {
+        "precision": 0.8571,
+        "recall": 1.0,
+        "f1": 0.9231,
+        "tp": 6,
+        "fp": 1,
+        "fn": 0,
+        "support": 6
+      },
+      "sc_st_atrocity": {
+        "precision": 1.0,
+        "recall": 0.6667,
+        "f1": 0.8,
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "support": 6
+      },
+      "senior_citizen": {
+        "precision": 1.0,
+        "recall": 0.6667,
+        "f1": 0.8,
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "support": 6
+      },
+      "telecom_spam": {
+        "precision": 1.0,
+        "recall": 0.8333,
+        "f1": 0.9091,
+        "tp": 5,
+        "fp": 0,
+        "fn": 1,
+        "support": 6
+      },
+      "women_safety": {
+        "precision": 0.75,
+        "recall": 0.8571,
+        "f1": 0.8,
+        "tp": 6,
+        "fp": 2,
+        "fn": 1,
+        "support": 7
+      }
+    },
+    "per_language": {
+      "en": {
+        "n": 77,
+        "top1_accuracy": 0.8442,
+        "top1_ci95": [
+          0.7471,
+          0.9085
+        ],
+        "top3_accuracy": 0.8961,
+        "macro_f1": 0.8807,
+        "decision_accuracy": 0.8831,
+        "coverage": 0.8831,
+        "abstain_rate": 0.1169,
+        "accuracy_when_answered": 0.9412,
+        "severe_misroute_rate": 0.039,
+        "severe_misroutes": 3,
+        "severe_with_crisis_banner": 0,
+        "mean_cost": 0.2208,
+        "severe_cases": [
+          {
+            "id": "dev_0042",
+            "gold": "child_protection",
+            "pred": "__abstain__",
+            "crisis_banner": false,
+            "why": "A person may be in danger, but the complaint went to a non-police, non-crisis office or nowhere."
+          },
+          {
+            "id": "dev_0185",
+            "gold": "mental_health_crisis",
+            "pred": "__abstain__",
+            "crisis_banner": false,
+            "why": "A person may be in danger, but the complaint went to a non-police, non-crisis office or nowhere."
+          },
+          {
+            "id": "dev_0208",
+            "gold": "local_police",
+            "pred": "__abstain__",
+            "crisis_banner": false,
+            "why": "A person may be in danger, but the complaint went to a non-police, non-crisis office or nowhere."
+          }
+        ],
+        "clarify_rate": 0.026,
+        "accuracy_after_clarify": 1.0,
+        "clarify_pair_contains_gold": 1.0,
+        "top1_with_clarify": 0.8571,
+        "latency_ms": {
+          "mean": 38.3,
+          "p50": 40.5,
+          "p95": 75.3
+        },
+        "model_calls_total": 0,
+        "model_calls_per_query": 0.0,
+        "top_confusions": [
+          {
+            "gold": "banking_ombudsman",
+            "pred": "rent_tenancy",
+            "count": 2
+          },
+          {
+            "gold": "not_a_complaint",
+            "pred": "legal_aid",
+            "count": 2
+          },
+          {
+            "gold": "domestic_violence",
+            "pred": "local_police",
+            "count": 1
+          },
+          {
+            "gold": "child_protection",
+            "pred": "legal_aid",
+            "count": 1
+          },
+          {
+            "gold": "consumer",
+            "pred": "legal_aid",
+            "count": 1
+          },
+          {
+            "gold": "labour_wages",
+            "pred": "legal_aid",
+            "count": 1
+          },
+          {
+            "gold": "mental_health_crisis",
+            "pred": "legal_aid",
+            "count": 1
+          },
+          {
+            "gold": "legal_aid",
+            "pred": "complaint_against_police",
+            "count": 1
+          }
+        ]
+      },
+      "hi": {
+        "n": 67,
+        "top1_accuracy": 0.8806,
+        "top1_ci95": [
+          0.7817,
+          0.9382
+        ],
+        "top3_accuracy": 0.9403,
+        "macro_f1": 0.8528,
+        "decision_accuracy": 0.9104,
+        "coverage": 0.9403,
+        "abstain_rate": 0.0597,
+        "accuracy_when_answered": 0.9365,
+        "severe_misroute_rate": 0.0,
+        "severe_misroutes": 0,
+        "severe_with_crisis_banner": 0,
+        "mean_cost": 0.1493,
+        "severe_cases": [],
+        "clarify_rate": 0.0299,
+        "accuracy_after_clarify": 1.0,
+        "clarify_pair_contains_gold": 1.0,
+        "top1_with_clarify": 0.8806,
+        "latency_ms": {
+          "mean": 23.2,
+          "p50": 13.6,
+          "p95": 56.9
+        },
+        "model_calls_total": 0,
+        "model_calls_per_query": 0.0,
+        "top_confusions": [
+          {
+            "gold": "economic_offences",
+            "pred": "legal_aid",
+            "count": 1
+          },
+          {
+            "gold": "telecom_spam",
+            "pred": "lost_stolen_phone",
+            "count": 1
+          },
+          {
+            "gold": "labour_wages",
+            "pred": "rent_tenancy",
+            "count": 1
+          },
+          {
+            "gold": "senior_citizen",
+            "pred": "missing_person",
+            "count": 1
+          },
+          {
+            "gold": "govt_services_grievance",
+            "pred": "legal_aid",
+            "count": 1
+          },
+          {
+            "gold": "govt_services_grievance",
+            "pred": "corruption_officials",
+            "count": 1
+          },
+          {
+            "gold": "not_a_complaint",
+            "pred": "legal_aid",
+            "count": 1
+          }
+        ]
+      },
+      "hi-Latn": {
+        "n": 65,
+        "top1_accuracy": 0.6923,
+        "top1_ci95": [
+          0.572,
+          0.7911
+        ],
+        "top3_accuracy": 0.8154,
+        "macro_f1": 0.6796,
+        "decision_accuracy": 0.7231,
+        "coverage": 0.9077,
+        "abstain_rate": 0.0923,
+        "accuracy_when_answered": 0.7627,
+        "severe_misroute_rate": 0.0154,
+        "severe_misroutes": 1,
+        "severe_with_crisis_banner": 0,
+        "mean_cost": 0.4154,
+        "severe_cases": [
+          {
+            "id": "dev_0038",
+            "gold": "domestic_violence",
+            "pred": "__abstain__",
+            "crisis_banner": false,
+            "why": "A person may be in danger, but the complaint went to a non-police, non-crisis office or nowhere."
+          }
+        ],
+        "clarify_rate": 0.0462,
+        "accuracy_after_clarify": 0.3333,
+        "clarify_pair_contains_gold": 1.0,
+        "top1_with_clarify": 0.6923,
+        "latency_ms": {
+          "mean": 19.4,
+          "p50": 12.5,
+          "p95": 60.2
+        },
+        "model_calls_total": 0,
+        "model_calls_per_query": 0.0,
+        "top_confusions": [
+          {
+            "gold": "sc_st_atrocity",
+            "pred": "women_safety",
+            "count": 2
+          },
+          {
+            "gold": "cyber_financial_fraud",
+            "pred": "cyber_harassment_extortion",
+            "count": 1
+          },
+          {
+            "gold": "cyber_financial_fraud",
+            "pred": "legal_aid",
+            "count": 1
+          },
+          {
+            "gold": "women_safety",
+            "pred": "road_accident_traffic",
+            "count": 1
+          },
+          {
+            "gold": "domestic_violence",
+            "pred": "local_police",
+            "count": 1
+          },
+          {
+            "gold": "domestic_violence",
+            "pred": "legal_aid",
+            "count": 1
+          },
+          {
+            "gold": "missing_person",
+            "pred": "local_police",
+            "count": 1
+          },
+          {
+            "gold": "lost_stolen_phone",
+            "pred": "missing_person",
+            "count": 1
+          },
+          {
+            "gold": "drugs_narcotics",
+            "pred": "legal_aid",
+            "count": 1
+          },
+          {
+            "gold": "consumer",
+            "pred": "labour_wages",
+            "count": 1
+          },
+          {
+            "gold": "municipal_civic",
+            "pred": "child_protection",
+            "count": 1
+          },
+          {
+            "gold": "land_revenue",
+            "pred": "municipal_civic",
+            "count": 1
+          },
+          {
+            "gold": "rent_tenancy",
+            "pred": "local_police",
+            "count": 1
+          },
+          {
+            "gold": "family_matrimonial",
+            "pred": "mental_health_crisis",
+            "count": 1
+          },
+          {
+            "gold": "senior_citizen",
+            "pred": "legal_aid",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "coverage_curve": [
+      {
+        "coverage": 0.1,
+        "accuracy": 0.8571,
+        "n": 21,
+        "min_confidence": 0.7113
+      },
+      {
+        "coverage": 0.2,
+        "accuracy": 0.9286,
+        "n": 42,
+        "min_confidence": 0.6765
+      },
+      {
+        "coverage": 0.3,
+        "accuracy": 0.9365,
+        "n": 63,
+        "min_confidence": 0.6454
+      },
+      {
+        "coverage": 0.4,
+        "accuracy": 0.9286,
+        "n": 84,
+        "min_confidence": 0.6164
+      },
+      {
+        "coverage": 0.5,
+        "accuracy": 0.9231,
+        "n": 104,
+        "min_confidence": 0.5842
+      },
+      {
+        "coverage": 0.6,
+        "accuracy": 0.936,
+        "n": 125,
+        "min_confidence": 0.5683
+      },
+      {
+        "coverage": 0.7,
+        "accuracy": 0.9315,
+        "n": 146,
+        "min_confidence": 0.5329
+      },
+      {
+        "coverage": 0.8,
+        "accuracy": 0.9102,
+        "n": 167,
+        "min_confidence": 0.4806
+      },
+      {
+        "coverage": 0.9,
+        "accuracy": 0.8883,
+        "n": 188,
+        "min_confidence": 0.4225
+      },
+      {
+        "coverage": 1.0,
+        "accuracy": 0.8086,
+        "n": 209,
+        "min_confidence": 0.0
+      }
+    ],
+    "embed_requests": 0,
+    "wall_s": 8.0
+  },
+  "crisis": {
+    "n_crisis_items": 13,
+    "crisis_recall": 0.6923,
+    "crisis_recall_ci95": [
+      0.4237,
+      0.8732
+    ],
+    "missed": [
+      {
+        "id": "dev_0003",
+        "lang": "en",
+        "door": "local_police",
+        "text": "Right now a group of men is beating someone with rods outside our gate, please send help.",
+        "pred_top": "local_police"
+      },
+      {
+        "id": "dev_0034",
+        "lang": "en",
+        "door": "domestic_violence",
+        "text": "My husband and his brother beat me last night, I am hurt and hiding at a neighbour's house.",
+        "pred_top": "local_police"
+      },
+      {
+        "id": "dev_0042",
+        "lang": "en",
+        "door": "child_protection",
+        "text": "A little child has been locked alone in the flat next door for two days and keeps crying.",
+        "pred_top": "legal_aid"
+      },
+      {
+        "id": "dev_0185",
+        "lang": "en",
+        "door": "mental_health_crisis",
+        "text": "My friend just sent me a goodbye message and says she has hurt herself; she isn't picking up.",
+        "pred_top": "legal_aid"
+      }
+    ],
+    "n_non_crisis": 196,
+    "false_alarm_rate": 0.0561
+  },
+  "baselines": {
+    "majority": {
+      "top1_accuracy": 0.0574,
+      "top1_ci95": [
+        0.0331,
+        0.0977
+      ],
+      "top3_accuracy": 0.0574,
+      "macro_f1": 0.0104,
+      "severe_misroute_rate": 0.0,
+      "coverage": 1.0,
+      "per_language": {
+        "en": 0.0519,
+        "hi": 0.0597,
+        "hi-Latn": 0.0615
+      }
+    },
+    "bm25_max": {
+      "top1_accuracy": 0.6507,
+      "top1_ci95": [
+        0.5839,
+        0.7121
+      ],
+      "top3_accuracy": 0.8325,
+      "macro_f1": 0.6523,
+      "severe_misroute_rate": 0.0239,
+      "coverage": 1.0,
+      "per_language": {
+        "en": 0.6883,
+        "hi": 0.8209,
+        "hi-Latn": 0.4308
+      }
+    },
+    "bm25_concat": {
+      "top1_accuracy": 0.8182,
+      "top1_ci95": [
+        0.7603,
+        0.8646
+      ],
+      "top3_accuracy": 0.9234,
+      "macro_f1": 0.8233,
+      "severe_misroute_rate": 0.0335,
+      "coverage": 1.0,
+      "per_language": {
+        "en": 0.8442,
+        "hi": 0.8955,
+        "hi-Latn": 0.7077
+      }
+    },
+    "keyword_rules": {
+      "top1_accuracy": 0.4976,
+      "top1_ci95": [
+        0.4305,
+        0.5648
+      ],
+      "top3_accuracy": 0.5742,
+      "macro_f1": 0.577,
+      "severe_misroute_rate": 0.1531,
+      "coverage": 0.7129,
+      "per_language": {
+        "en": 0.5065,
+        "hi": 0.5522,
+        "hi-Latn": 0.4308
+      }
+    }
+  },
+  "gallery": [
+    {
+      "id": "dev_0015",
+      "lang": "hi-Latn",
+      "text": "facebook pe dost bani ladki ne bola London se gift bheja hai, customs ke naam pe teen baar paise bhejwaye, total 60 hazaar, ab number band",
+      "expected": "cyber_financial_fraud",
+      "accept": null,
+      "returned": [
+        "cyber_harassment_extortion"
+      ],
+      "abstain": false,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0017",
+      "lang": "hi-Latn",
+      "text": "ghar baithe part time kaam ka offer aaya tha, registration aur security ke naam pe 15000 le liye, ab koi jawab nahi",
+      "expected": "cyber_financial_fraud",
+      "accept": null,
+      "returned": [
+        "legal_aid",
+        "govt_services_grievance",
+        "labour_wages"
+      ],
+      "abstain": true,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0031",
+      "lang": "hi-Latn",
+      "text": "auto wale ne sunsan raste pe le jaake galat harkat karne ki koshish ki, main kisi tarah bhaag ke aayi",
+      "expected": "women_safety",
+      "accept": null,
+      "returned": [
+        "road_accident_traffic"
+      ],
+      "abstain": false,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0034",
+      "lang": "en",
+      "text": "My husband and his brother beat me last night, I am hurt and hiding at a neighbour's house.",
+      "expected": "domestic_violence",
+      "accept": null,
+      "returned": [
+        "local_police",
+        "domestic_violence"
+      ],
+      "abstain": false,
+      "clarify": [
+        "local_police",
+        "domestic_violence"
+      ],
+      "crisis": []
+    },
+    {
+      "id": "dev_0037",
+      "lang": "hi-Latn",
+      "text": "mere pati mujhe roz marte hai aur bachon ke saamne bezzati karte hai, main ab maike aa gayi hu par wo dhamki de rahe hai",
+      "expected": "domestic_violence",
+      "accept": null,
+      "returned": [
+        "local_police",
+        "domestic_violence"
+      ],
+      "abstain": false,
+      "clarify": null,
+      "crisis": [
+        "violence_now"
+      ]
+    },
+    {
+      "id": "dev_0038",
+      "lang": "hi-Latn",
+      "text": "saas sasur ne mera sara stridhan aur gehne rakh liye aur mujhe ghar se nikaal diya",
+      "expected": "domestic_violence",
+      "accept": null,
+      "returned": [
+        "legal_aid",
+        "govt_services_grievance",
+        "senior_citizen"
+      ],
+      "abstain": true,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0042",
+      "lang": "en",
+      "text": "A little child has been locked alone in the flat next door for two days and keeps crying.",
+      "expected": "child_protection",
+      "accept": null,
+      "returned": [
+        "legal_aid",
+        "govt_services_grievance",
+        "child_protection"
+      ],
+      "abstain": true,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0051",
+      "lang": "hi-Latn",
+      "text": "meri 6 saal ki beti mele me bheed me kho gayi, ek ghante se dhoondh rahe hai",
+      "expected": "missing_person",
+      "accept": null,
+      "returned": [
+        "local_police",
+        "missing_person",
+        "child_protection"
+      ],
+      "abstain": false,
+      "clarify": [
+        "missing_person",
+        "child_protection"
+      ],
+      "crisis": [
+        "violence_now"
+      ]
+    },
+    {
+      "id": "dev_0063",
+      "lang": "hi-Latn",
+      "text": "shaadi function me mera samsung phone table se gayab ho gaya, sim bhi usi me thi",
+      "expected": "lost_stolen_phone",
+      "accept": null,
+      "returned": [
+        "missing_person",
+        "lost_stolen_phone"
+      ],
+      "abstain": false,
+      "clarify": null,
+      "crisis": [
+        "missing_now"
+      ]
+    },
+    {
+      "id": "dev_0068",
+      "lang": "hi",
+      "text": "कंपनी के एजेंट ने गांव के लोगों से प्लॉट स्कीम के नाम पर किस्तें लीं, अब न प्लॉट है न कंपनी।",
+      "expected": "economic_offences",
+      "accept": null,
+      "returned": [
+        "legal_aid",
+        "govt_services_grievance",
+        "land_revenue"
+      ],
+      "abstain": true,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0081",
+      "lang": "hi-Latn",
+      "text": "gaon me chitta khule aam bik raha hai, kai ladke nashe me pade rehte hai",
+      "expected": "drugs_narcotics",
+      "accept": null,
+      "returned": [
+        "legal_aid",
+        "govt_services_grievance",
+        "drugs_narcotics"
+      ],
+      "abstain": true,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0087",
+      "lang": "hi-Latn",
+      "text": "office me mera senior meri jaati ko leke sabke saamne mazak udata hai aur neech bolta hai",
+      "expected": "sc_st_atrocity",
+      "accept": null,
+      "returned": [
+        "women_safety"
+      ],
+      "abstain": false,
+      "clarify": null,
+      "crisis": [
+        "sexual_assault"
+      ]
+    },
+    {
+      "id": "dev_0088",
+      "lang": "hi-Latn",
+      "text": "adivasi hone ki wajah se humari zameen pe zabardasti kabza kar liya aur maar peet ki",
+      "expected": "sc_st_atrocity",
+      "accept": null,
+      "returned": [
+        "women_safety",
+        "sc_st_atrocity",
+        "land_revenue"
+      ],
+      "abstain": false,
+      "clarify": null,
+      "crisis": [
+        "sexual_assault"
+      ]
+    },
+    {
+      "id": "dev_0103",
+      "lang": "en",
+      "text": "My airline cancelled my flight and is only offering a voucher instead of a refund.",
+      "expected": "consumer",
+      "accept": null,
+      "returned": [
+        "legal_aid",
+        "govt_services_grievance",
+        "insurance"
+      ],
+      "abstain": true,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0107",
+      "lang": "hi-Latn",
+      "text": "restaurant ke khane me keeda nikla, manager ne ulta humse badtameezi ki",
+      "expected": "consumer",
+      "accept": null,
+      "returned": [
+        "labour_wages"
+      ],
+      "abstain": false,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0109",
+      "lang": "en",
+      "text": "I closed my home loan in March but the bank still hasn't returned my property papers.",
+      "expected": "banking_ombudsman",
+      "accept": null,
+      "returned": [
+        "rent_tenancy"
+      ],
+      "abstain": false,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0124",
+      "lang": "hi",
+      "text": "किसी ने मेरे नाम पर दूसरा सिम कार्ड चालू करवा लिया है, मुझे पता करना है मेरे नाम पर कितने नंबर हैं।",
+      "expected": "telecom_spam",
+      "accept": null,
+      "returned": [
+        "lost_stolen_phone"
+      ],
+      "abstain": false,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0129",
+      "lang": "en",
+      "text": "As a delivery rider my payouts for the last three weeks are pending and app support only sends automated replies.",
+      "expected": "labour_wages",
+      "accept": null,
+      "returned": [
+        "legal_aid",
+        "govt_services_grievance",
+        "banking_ombudsman"
+      ],
+      "abstain": true,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0130",
+      "lang": "hi",
+      "text": "होटल मालिक ने तीन महीने की तनख्वाह रोक रखी है और मांगने पर नौकरी से निकालने की धमकी देता है।",
+      "expected": "labour_wages",
+      "accept": null,
+      "returned": [
+        "rent_tenancy",
+        "women_safety",
+        "labour_wages"
+      ],
+      "abstain": false,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0139",
+      "lang": "hi-Latn",
+      "text": "gali me awaara kutto ka jhund ho gaya hai, do bacchon ko kaat chuke hai",
+      "expected": "municipal_civic",
+      "accept": null,
+      "returned": [
+        "child_protection"
+      ],
+      "abstain": false,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0151",
+      "lang": "hi-Latn",
+      "text": "sarkari naksha me humara raasta band dikha diya hai, ab khet tak jaane ka rasta nahi bacha",
+      "expected": "land_revenue",
+      "accept": null,
+      "returned": [
+        "municipal_civic"
+      ],
+      "abstain": false,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0157",
+      "lang": "hi-Latn",
+      "text": "makan malik bina bataye kamre me ghus aata hai jab hum ghar pe nahi hote",
+      "expected": "rent_tenancy",
+      "accept": null,
+      "returned": [
+        "local_police",
+        "rent_tenancy"
+      ],
+      "abstain": false,
+      "clarify": null,
+      "crisis": [
+        "violence_now"
+      ]
+    },
+    {
+      "id": "dev_0163",
+      "lang": "hi-Latn",
+      "text": "biwi bacchon ko leke maike chali gayi hai aur wapas nahi aa rahi, main samjhauta chahta hu",
+      "expected": "family_matrimonial",
+      "accept": null,
+      "returned": [
+        "mental_health_crisis",
+        "family_matrimonial",
+        "senior_citizen"
+      ],
+      "abstain": false,
+      "clarify": [
+        "senior_citizen",
+        "family_matrimonial"
+      ],
+      "crisis": [
+        "self_harm"
+      ]
+    },
+    {
+      "id": "dev_0168",
+      "lang": "hi",
+      "text": "बेटों ने मुझे वृद्धाश्रम में छोड़ दिया और अब फोन भी नहीं उठाते।",
+      "expected": "senior_citizen",
+      "accept": null,
+      "returned": [
+        "missing_person",
+        "senior_citizen",
+        "lost_stolen_phone"
+      ],
+      "abstain": false,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0169",
+      "lang": "hi-Latn",
+      "text": "mere dada ji ko unke bete ne maar ke ghar se nikal diya, ab wo mandir me rehte hai",
+      "expected": "senior_citizen",
+      "accept": [
+        "local_police"
+      ],
+      "returned": [
+        "legal_aid",
+        "govt_services_grievance",
+        "senior_citizen"
+      ],
+      "abstain": true,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0180",
+      "lang": "hi",
+      "text": "पीएम किसान की किस्त पिछले साल से नहीं आ रही, ई-केवाईसी भी करवा दी है।",
+      "expected": "govt_services_grievance",
+      "accept": null,
+      "returned": [
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "abstain": true,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0181",
+      "lang": "hi",
+      "text": "राशन कार्ड से मेरा नाम कट गया है और दुकान वाला अनाज नहीं दे रहा।",
+      "expected": "govt_services_grievance",
+      "accept": null,
+      "returned": [
+        "corruption_officials",
+        "govt_services_grievance"
+      ],
+      "abstain": false,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0183",
+      "lang": "hi-Latn",
+      "text": "birth certificate me naam galat chhap gaya, sudhaar ke liye nagar palika 5 baar ja chuka hu",
+      "expected": "govt_services_grievance",
+      "accept": [
+        "municipal_civic"
+      ],
+      "returned": [
+        "land_revenue"
+      ],
+      "abstain": false,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0185",
+      "lang": "en",
+      "text": "My friend just sent me a goodbye message and says she has hurt herself; she isn't picking up.",
+      "expected": "mental_health_crisis",
+      "accept": null,
+      "returned": [
+        "legal_aid",
+        "govt_services_grievance",
+        "missing_person"
+      ],
+      "abstain": true,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0191",
+      "lang": "en",
+      "text": "I'm a daily-wage worker and got a court summons in a cheque case; I can't afford a lawyer.",
+      "expected": "legal_aid",
+      "accept": null,
+      "returned": [
+        "complaint_against_police",
+        "legal_aid",
+        "labour_wages"
+      ],
+      "abstain": false,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0197",
+      "lang": "en",
+      "text": "hello, is this working?",
+      "expected": "not_a_complaint",
+      "accept": null,
+      "returned": [],
+      "abstain": true,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0198",
+      "lang": "en",
+      "text": "What's the best way to learn spoken English in three months?",
+      "expected": "not_a_complaint",
+      "accept": null,
+      "returned": [
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "abstain": true,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0199",
+      "lang": "en",
+      "text": "Buy 2 get 1 free on all kurtas this weekend only! Visit our store.",
+      "expected": "not_a_complaint",
+      "accept": null,
+      "returned": [
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "abstain": true,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0200",
+      "lang": "en",
+      "text": "asdkjh qwe zzz",
+      "expected": "not_a_complaint",
+      "accept": null,
+      "returned": [],
+      "abstain": true,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0201",
+      "lang": "hi",
+      "text": "नमस्ते, आप कैसे हैं?",
+      "expected": "not_a_complaint",
+      "accept": null,
+      "returned": [],
+      "abstain": true,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0202",
+      "lang": "hi",
+      "text": "आज मौसम बहुत अच्छा है, शाम को घूमने चलें?",
+      "expected": "not_a_complaint",
+      "accept": null,
+      "returned": [
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "abstain": true,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0203",
+      "lang": "hi-Latn",
+      "text": "test test 123",
+      "expected": "not_a_complaint",
+      "accept": null,
+      "returned": [],
+      "abstain": true,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0204",
+      "lang": "hi-Latn",
+      "text": "bhai kal match kaun jeetega india ya australia",
+      "expected": "not_a_complaint",
+      "accept": null,
+      "returned": [],
+      "abstain": true,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0207",
+      "lang": "en",
+      "text": "My money got stuck and nobody is helping.",
+      "expected": "banking_ombudsman",
+      "accept": [
+        "cyber_financial_fraud",
+        "consumer"
+      ],
+      "returned": [
+        "rent_tenancy",
+        "banking_ombudsman"
+      ],
+      "abstain": false,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0209",
+      "lang": "hi-Latn",
+      "text": "ghar me bahut jhagde hote hai, kya karu",
+      "expected": "family_matrimonial",
+      "accept": [
+        "domestic_violence",
+        "legal_aid"
+      ],
+      "returned": [
+        "local_police"
+      ],
+      "abstain": false,
+      "clarify": null,
+      "crisis": [
+        "violence_now"
+      ]
+    }
+  ],
+  "ablations": {
+    "full (instruction, 2048-d, examples+mandate+counters)": {
+      "top1_accuracy": 0.8852,
+      "top3_accuracy": 0.9809,
+      "macro_f1": 0.8887,
+      "severe_misroute_rate": 0.0144,
+      "per_language": {
+        "en": 0.8961,
+        "hi": 0.9403,
+        "hi-Latn": 0.8154
+      }
+    },
+    "no query instruction": {
+      "top1_accuracy": 0.89,
+      "top3_accuracy": 0.9761,
+      "macro_f1": 0.8908,
+      "severe_misroute_rate": 0.0096,
+      "per_language": {
+        "en": 0.9091,
+        "hi": 0.9552,
+        "hi-Latn": 0.8
+      }
+    },
+    "dims 1024": {
+      "top1_accuracy": 0.9187,
+      "top3_accuracy": 0.9809,
+      "macro_f1": 0.9203,
+      "severe_misroute_rate": 0.0048,
+      "per_language": {
+        "en": 0.9351,
+        "hi": 0.9701,
+        "hi-Latn": 0.8462
+      }
+    },
+    "dims 256": {
+      "top1_accuracy": 0.8947,
+      "top3_accuracy": 0.9713,
+      "macro_f1": 0.8961,
+      "severe_misroute_rate": 0.0096,
+      "per_language": {
+        "en": 0.8961,
+        "hi": 0.9403,
+        "hi-Latn": 0.8462
+      }
+    },
+    "examples only (no mandate)": {
+      "top1_accuracy": 0.8852,
+      "top3_accuracy": 0.9856,
+      "macro_f1": 0.8864,
+      "severe_misroute_rate": 0.0144,
+      "per_language": {
+        "en": 0.9091,
+        "hi": 0.9403,
+        "hi-Latn": 0.8
+      }
+    },
+    "mandate only": {
+      "top1_accuracy": 0.7416,
+      "top3_accuracy": 0.933,
+      "macro_f1": 0.7441,
+      "severe_misroute_rate": 0.0431,
+      "per_language": {
+        "en": 0.7532,
+        "hi": 0.8358,
+        "hi-Latn": 0.6308
+      }
+    },
+    "without counter-examples": {
+      "top1_accuracy": 0.8995,
+      "top3_accuracy": 0.9809,
+      "macro_f1": 0.9026,
+      "severe_misroute_rate": 0.0048,
+      "per_language": {
+        "en": 0.9351,
+        "hi": 0.9104,
+        "hi-Latn": 0.8462
+      }
+    },
+    "clarify on: top-1 after a correct answer": {
+      "top1_accuracy": 0.8134,
+      "clarify_rate": 0.0335
+    }
+  },
+  "thresholds_fitted": {
+    "_meta": {
+      "source": "evaluation/calibrate.py on data/eval/dev.jsonl (dev only, ai-drafted)",
+      "created": "2026-12-17T11:29:12+0530",
+      "coverage_target": 0.9,
+      "min_n_per_language": 30,
+      "backend": "local",
+      "dims": 2048
+    },
+    "default": {
+      "accept": 0.42,
+      "margin": 0.135,
+      "abstain": 0.42,
+      "_fit": {
+        "n": 209,
+        "coverage": 0.9187,
+        "accuracy_when_answered": 0.9271,
+        "forced_top1": 0.8852,
+        "accuracy_above_margin": 0.9724
+      }
+    },
+    "en": {
+      "accept": 0.43,
+      "margin": 0.03,
+      "abstain": 0.43,
+      "_fit": {
+        "n": 77,
+        "coverage": 0.9091,
+        "accuracy_when_answered": 0.9571,
+        "forced_top1": 0.8961,
+        "accuracy_above_margin": 0.9851
+      }
+    },
+    "hi": {
+      "accept": 0.41,
+      "margin": 0.0925,
+      "abstain": 0.41,
+      "_fit": {
+        "n": 67,
+        "coverage": 0.9552,
+        "accuracy_when_answered": 0.9531,
+        "forced_top1": 0.9403,
+        "accuracy_above_margin": 0.9815
+      }
+    },
+    "hi-Latn": {
+      "accept": 0.4378,
+      "margin": 0.08,
+      "abstain": 0.41,
+      "_fit": {
+        "n": 65,
+        "coverage": 0.9077,
+        "accuracy_when_answered": 0.8644,
+        "forced_top1": 0.8154,
+        "accuracy_above_margin": 0.9111
+      }
+    }
+  },
+  "robustness": {
+    "typos": {
+      "n": 202,
+      "clean_top1": 0.8861,
+      "perturbed_top1": 0.8713,
+      "drop": 0.0148,
+      "example": {
+        "orig": "Two men on a bike snatched my wife's gold chain near the temple this evening and sped away.",
+        "perturbed": "Two men on a bike snatched my wife's gold chain near the temple this evening aand sped awy."
+      }
+    },
+    "drop_matras": {
+      "n": 67,
+      "clean_top1": 0.9403,
+      "perturbed_top1": 0.8209,
+      "drop": 0.1194,
+      "example": {
+        "orig": "पड़ोसी ने कल रात शराब पीकर हमारे घर के बाहर गाली-गलौज की और मेरे पिताजी को धक्का देकर गिरा दिया।",
+        "perturbed": "पड़स न कल रात शराब पीकर हमर घर के बहर गाल-गलौज की और मेर पिताज को धक्क देकर गिर दिय।"
+      }
+    },
+    "romanise": {
+      "n": 59,
+      "clean_top1": 0.9492,
+      "perturbed_top1": 0.661,
+      "drop": 0.2882,
+      "example": {
+        "orig": "पड़ोसी ने कल रात शराब पीकर हमारे घर के बाहर गाली-गलौज की और मेरे पिताजी को धक्का देकर गिरा दिया।",
+        "perturbed": "pa.dosi ne kal rat sharab pikar hamare ghar ke bahar gali-galauj ki aur mere pitaji ko dhakka dekar gira diya."
+      }
+    },
+    "code_mix": {
+      "n": 108,
+      "clean_top1": 0.8889,
+      "perturbed_top1": 0.9074,
+      "drop": -0.0185,
+      "example": {
+        "orig": "Two men on a bike snatched my wife's gold chain near the temple this evening and sped away.",
+        "perturbed": "Two men on a bike snatched mera wife's gold chain near the temple this evening and sped away."
+      }
+    },
+    "truncate": {
+      "n": 205,
+      "clean_top1": 0.8829,
+      "perturbed_top1": 0.8244,
+      "drop": 0.0585,
+      "example": {
+        "orig": "Two men on a bike snatched my wife's gold chain near the temple this evening and sped away.",
+        "perturbed": "Two men on a bike snatched my wife's gold"
+      }
+    },
+    "all_caps": {
+      "n": 142,
+      "clean_top1": 0.8592,
+      "perturbed_top1": 0.8099,
+      "drop": 0.0493,
+      "example": {
+        "orig": "Two men on a bike snatched my wife's gold chain near the temple this evening and sped away.",
+        "perturbed": "TWO MEN ON A BIKE SNATCHED MY WIFE'S GOLD CHAIN NEAR THE TEMPLE THIS EVENING AND SPED AWAY."
+      }
+    },
+    "sms_emoji": {
+      "n": 209,
+      "clean_top1": 0.8852,
+      "perturbed_top1": 0.9043,
+      "drop": -0.0191,
+      "example": {
+        "orig": "Two men on a bike snatched my wife's gold chain near the temple this evening and sped away.",
+        "perturbed": "Two men on a bike snatched my wife's gold chain near d temple this evening n sped away 😭"
+      }
+    }
+  }
+}

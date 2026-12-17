@@ -154,6 +154,16 @@ def _as_dict(result: Any) -> dict:
     return dict(result)
 
 
+def _door_sensitive(door: str | None, result: dict) -> bool:
+    """Sensitivity follows the door the complaint is filed under (doors.yaml `sensitive`), not every
+    candidate the engine considered. Unrouted complaints keep the engine's flag."""
+    if door:
+        from .config import load_doors
+        info = load_doors().get(door)
+        return bool(info and info.sensitive)
+    return bool(result.get("sensitive"))
+
+
 @dataclass
 class Complaint:
     seq: int
@@ -330,7 +340,7 @@ class ComplaintStore:
             id=cid, text=text, text_masked=masked, lang=lang_v, door=door_v, door_original=door_v,
             doors_json=_dump([{k: d.get(k) for k in ("door_id", "score", "confidence")} for d in doors[:3]]),
             confidence=top.get("confidence"), score=top.get("score"), abstain=int(bool(r.get("abstain"))),
-            urgency=urgency, sensitive=int(bool(r.get("sensitive"))), entities_json=_dump(ent),
+            urgency=urgency, sensitive=int(_door_sensitive(door_v, r)), entities_json=_dump(ent),
             features_json=_dump(feats), vector=vec_blob, dims=dims,
             complainant_hash=self.hash_ref(complainant_ref), location=(location or None),
             state=place["state"], district=place["district"], ts=when.isoformat(), ts_epoch=when.timestamp(),
@@ -373,8 +383,8 @@ class ComplaintStore:
                 hist = json.loads(row["overrides_json"] or "[]")
                 ev = {"ts": _utcnow().isoformat(), "from": row["door"], "to": door_id, "by": by, "note": note}
                 hist.append(ev)
-                self._write("UPDATE complaints SET door = ?, overrides_json = ?, confidence = 'officer' WHERE id = ?",
-                            (door_id, _dump(hist), cid))
+                self._write("UPDATE complaints SET door = ?, overrides_json = ?, confidence = 'officer', sensitive = ? "
+                            "WHERE id = ?", (door_id, _dump(hist), int(_door_sensitive(door_id, {})), cid))
                 self._audit(cid, "override", by, ev)
                 c.execute("COMMIT")
             except KeyError:

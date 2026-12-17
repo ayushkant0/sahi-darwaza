@@ -1,0 +1,58 @@
+{
+  "_meta": {
+    "source": "evaluation/calibrate.py on data/eval/dev.jsonl (dev only, ai-drafted)",
+    "created": "2026-12-17T11:29:12+0530",
+    "coverage_target": 0.9,
+    "min_n_per_language": 30,
+    "backend": "local",
+    "dims": 2048
+  },
+  "default": {
+    "accept": 0.42,
+    "margin": 0.135,
+    "abstain": 0.42,
+    "_fit": {
+      "n": 209,
+      "coverage": 0.9187,
+      "accuracy_when_answered": 0.9271,
+      "forced_top1": 0.8852,
+      "accuracy_above_margin": 0.9724
+    }
+  },
+  "en": {
+    "accept": 0.43,
+    "margin": 0.03,
+    "abstain": 0.43,
+    "_fit": {
+      "n": 77,
+      "coverage": 0.9091,
+      "accuracy_when_answered": 0.9571,
+      "forced_top1": 0.8961,
+      "accuracy_above_margin": 0.9851
+    }
+  },
+  "hi": {
+    "accept": 0.41,
+    "margin": 0.0925,
+    "abstain": 0.41,
+    "_fit": {
+      "n": 67,
+      "coverage": 0.9552,
+      "accuracy_when_answered": 0.9531,
+      "forced_top1": 0.9403,
+      "accuracy_above_margin": 0.9815
+    }
+  },
+  "hi-Latn": {
+    "accept": 0.4378,
+    "margin": 0.08,
+    "abstain": 0.41,
+    "_fit": {
+      "n": 65,
+      "coverage": 0.9077,
+      "accuracy_when_answered": 0.8644,
+      "forced_top1": 0.8154,
+      "accuracy_above_margin": 0.9111
+    }
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "backend": "local",
+  "model": "param2-embedding",
+  "started": "2026-12-17T11:28:57+0530",
+  "sets": {
+    "dev": {
+      "n": 209,
+      "file": "evaluation/results/dev.json"
+    },
+    "team": {
+      "n": 0,
+      "status": "empty: data/eval/test_team.jsonl has no items yet"
+    },
+    "crowd": {
+      "n": 0,
+      "status": "empty: data/eval/test_crowd.jsonl has no items yet"
+    },
+    "linking": {
+      "file": "evaluation/results/linking.json"
+    }
+  },
+  "engine_config": {
+    "dims": 2048,
+    "query_instruction": "Retrieve text based on user query.",
+    "doc_instruction": null,
+    "embed_masked": true,
+    "max_clauses": 6,
+    "min_clause_chars": 12,
+    "knn_k": 7,
+    "ex_topm": 2,
+    "w_knn": 0.5,
+    "w_max": 0.3,
+    "w_mandate": 0.2,
+    "mandate_langs": [
+      "en",
+      "hi"
+    ],
+    "near_dup": 0.97,
+    "use_counter": true,
+    "use_learned": false,
+    "max_doors": 3,
+    "fallback_doors": [
+      "legal_aid",
+      "govt_services_grievance"
+    ],
+    "multi_door": true,
+    "clarify": true,
+    "conflict_guard": true,
+    "conflict_window": 0.06,
+    "secondary_window": 0.15,
+    "nac_door": "not_a_complaint",
+    "default_thresholds": {
+      "accept": 0.5,
+      "margin": 0.03,
+      "abstain": 0.36
+    },
+    "crisis_threshold": 0.76,
+    "crisis_door_floor": 0.0,
+    "urgency_threshold": 0.72,
+    "golden_hour_door": "cyber_financial_fraud",
+    "golden_hour_hours": 24.0,
+    "crisis_category_doors": [
+      [
+        "self_harm",
+        "mental_health_crisis"
+      ],
+      [
+        "violence_now",
+        "local_police"
+      ],
+      [
+        "child_in_danger",
+        "child_protection"
+      ],
+      [
+        "sexual_assault",
+        "women_safety"
+      ],
+      [
+        "missing_now",
+        "missing_person"
+      ]
+    ]
+  },
+  "thresholds_used": {
+    "default": {
+      "accept": 0.42,
+      "margin": 0.135,
+      "abstain": 0.42
+    },
+    "en": {
+      "accept": 0.43,
+      "margin": 0.03,
+      "abstain": 0.43
+    },
+    "hi": {
+      "accept": 0.41,
+      "margin": 0.0925,
+      "abstain": 0.41
+    },
+    "hi-Latn": {
+      "accept": 0.4378,
+      "margin": 0.08,
+      "abstain": 0.41
+    }
+  },
+  "leakage_audit": {
+    "dev": {
+      "n_items": 209,
+      "n_examples": 527,
+      "n_flagged": 23,
+      "flagged": [
+        {
+          "id": "dev_0001",
+          "shared_5grams": 7,
+          "max_trigram_jaccard": 0.55
+        },
+        {
+          "id": "dev_0024",
+          "shared_5grams": 1,
+          "max_trigram_jaccard": 0.083
+        },
+        {
+          "id": "dev_0028",
+          "shared_5grams": 4,
+          "max_trigram_jaccard": 0.261
+        },
+        {
+          "id": "dev_0029",
+          "shared_5grams": 1,
+          "max_trigram_jaccard": 0.088
+        },
+        {
+          "id": "dev_0032",
+          "shared_5grams": 1,
+          "max_trigram_jaccard": 0.091
+        },
+        {
+          "id": "dev_0036",
+          "shared_5grams": 2,
+          "max_trigram_jaccard": 0.111
+        },
+        {
+          "id": "dev_0043",
+          "shared_5grams": 1,
+          "max_trigram_jaccard": 0.097
+        },
+        {
+          "id": "dev_0045",
+          "shared_5grams": 1,
+          "max_trigram_jaccard": 0.115
+        },
+        {
+          "id": "dev_0053",
+          "shared_5grams": 1,
+          "max_trigram_jaccard": 0.086
+        },
+        {
+          "id": "dev_0072",
+          "shared_5grams": 1,
+          "max_trigram_jaccard": 0.079
+        },
+        {
+          "id": "dev_0088",
+          "shared_5grams": 1,
+          "max_trigram_jaccard": 0.12
+        },
+        {
+          "id": "dev_0097",
+          "shared_5grams": 1,
+          "max_trigram_jaccard": 0.097
+        },
+        {
+          "id": "dev_0110",
+          "shared_5grams": 1,
+          "max_trigram_jaccard": 0.1
+        },
+        {
+          "id": "dev_0118",
+          "shared_5grams": 4,
+          "max_trigram_jaccard": 0.25
+        },
+        {
+          "id": "dev_0128",
+          "shared_5grams": 2,
+          "max_trigram_jaccard": 0.222
+        },
+        {
+          "id": "dev_0130",
+          "shared_5grams": 3,
+          "max_trigram_jaccard": 0.167
+        },
+        {
+          "id": "dev_0159",
+          "shared_5grams": 1,
+          "max_trigram_jaccard": 0.091
+        },
+        {
+          "id": "dev_0161",
+          "shared_5grams": 1,
+          "max_trigram_jaccard": 0.103
+        },
+        {
+          "id": "dev_0162",
+          "shared_5grams": 3,
+          "max_trigram_jaccard": 0.227
+        },
+        {
+          "id": "dev_0178",
+          "shared_5grams": 2,
+          "max_trigram_jaccard": 0.24
+        },
+        {
+          "id": "dev_0183",
+          "shared_5grams": 1,
+          "max_trigram_jaccard": 0.158
+        },
+        {
+          "id": "dev_0187",
+          "shared_5grams": 2,
+          "max_trigram_jaccard": 0.174
+        },
+        {
+          "id": "dev_0199",
+          "shared_5grams": 1,
+          "max_trigram_jaccard": 0.19
+        }
+      ]
+    },
+    "team": {
+      "n_items": 0,
+      "n_examples": 527,
+      "n_flagged": 0,
+      "flagged": []
+    },
+    "crowd": {
+      "n_items": 0,
+      "n_examples": 527,
+      "n_flagged": 0,
+      "flagged": []
+    }
+  },
+  "embed_client_stats": {
+    "requests": 34,
+    "inputs_sent": 975,
+    "cache_hits": 1591,
+    "cache_misses": 975
+  },
+  "finished": "2026-12-17T11:32:41+0530"
+}

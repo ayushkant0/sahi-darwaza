@@ -1,0 +1,78 @@
+{
+  "status": "ok",
+  "db": "data/runtime/complaints.sqlite (synthetic seed, gold labels)",
+  "n": 349,
+  "campaigns": {
+    "gold": 6,
+    "predicted": 8,
+    "precision": 1.0,
+    "recall": 0.814,
+    "f1": 0.897,
+    "purity": 1.0,
+    "completeness": 0.871,
+    "per_campaign": {
+      "camp_paisapatang": {
+        "size": 31,
+        "best_overlap": 28
+      },
+      "camp_bijli_sms": {
+        "size": 13,
+        "best_overlap": 10
+      },
+      "camp_niveshninja": {
+        "size": 11,
+        "best_overlap": 11
+      },
+      "camp_sukhnidhi": {
+        "size": 9,
+        "best_overlap": 4
+      },
+      "camp_tasktara": {
+        "size": 22,
+        "best_overlap": 21
+      },
+      "camp_videocall_sextortion": {
+        "size": 7,
+        "best_overlap": 7
+      }
+    }
+  },
+  "hub_guard": {
+    "hub_keys": {
+      "domain:cybercrime.gov.in": "infrastructure_domain",
+      "phone:+917000000100": "door_spread (5 doors, top 43%)"
+    },
+    "hub_complaints_wrongly_merged": 0
+  },
+  "repeats": {
+    "gold_chains": 11,
+    "predicted_chains": 11,
+    "precision": 1.0,
+    "recall": 0.851,
+    "f1": 0.919,
+    "escalate_recommended": 10,
+    "chains_with_3plus": 10
+  },
+  "incidents": {
+    "gold": 3,
+    "predicted": 7,
+    "precision": 0.857,
+    "recall": 0.9,
+    "f1": 0.878
+  },
+  "discovery": {
+    "gold_themes": 3,
+    "clusters": 3,
+    "purity": 0.375,
+    "completeness": 0.267
+  },
+  "radar": {
+    "rising": [
+      "electricity",
+      "cyber_financial_fraud"
+    ],
+    "campaigns": 8,
+    "unresolved_repeat_chains": 10,
+    "incidents": 7
+  }
+}

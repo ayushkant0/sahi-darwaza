@@ -1,0 +1,104 @@
+{
+ "n": 385,
+ "campaigns": {
+  "gold": 6,
+  "predicted": 8,
+  "precision": 1.0,
+  "recall": 0.814,
+  "f1": 0.897,
+  "purity": 1.0,
+  "completeness": 0.871,
+  "per_campaign": {
+   "camp_paisapatang": {
+    "size": 31,
+    "best_overlap": 28
+   },
+   "camp_bijli_sms": {
+    "size": 13,
+    "best_overlap": 10
+   },
+   "camp_niveshninja": {
+    "size": 11,
+    "best_overlap": 11
+   },
+   "camp_sukhnidhi": {
+    "size": 9,
+    "best_overlap": 4
+   },
+   "camp_tasktara": {
+    "size": 22,
+    "best_overlap": 21
+   },
+   "camp_videocall_sextortion": {
+    "size": 7,
+    "best_overlap": 7
+   }
+  }
+ },
+ "hub_guard": {
+  "hub_keys": {
+   "domain:cybercrime.gov.in": "infrastructure_domain",
+   "phone:+917000000100": "door_spread (5 doors, top 42%)"
+  },
+  "hub_complaints_wrongly_merged": 0
+ },
+ "repeats": {
+  "gold_chains": 11,
+  "predicted_chains": 11,
+  "precision": 1.0,
+  "recall": 0.851,
+  "f1": 0.919,
+  "escalate_recommended": 10,
+  "chains_with_3plus": 10
+ },
+ "incidents": {
+  "gold": 3,
+  "predicted": 7,
+  "precision": 0.857,
+  "recall": 0.9,
+  "f1": 0.878
+ },
+ "discovery": {
+  "gold_themes": 3,
+  "clusters": 5,
+  "purity": 0.364,
+  "completeness": 0.267
+ },
+ "radar": {
+  "rising": [
+   "electricity",
+   "cyber_financial_fraud"
+  ],
+  "campaigns": 8,
+  "unresolved_repeat_chains": 10,
+  "incidents": 7
+ },
+ "backend_family": "real",
+ "config": {
+  "tau_repeat": 0.7,
+  "escalate_count": 3,
+  "escalate_days": 14.0,
+  "tau_dup": 0.8,
+  "dup_window_hours": 48.0,
+  "dup_city_margin": 0.13,
+  "tau_mo": 0.75,
+  "mo_mutual_k": 8,
+  "campaign_min_size": 3,
+  "hub_df_cap_frac": 0.1,
+  "hub_df_cap_min": 30,
+  "hub_check_min_df": 8,
+  "hub_max_top_door_share": 0.5,
+  "hub_min_distinct_doors": 4,
+  "amount_max_df": 40,
+  "brand_max_df": 60,
+  "tau_cluster": 0.72,
+  "cluster_min_size": 3,
+  "discover_max_items": 3000,
+  "low_conf_score": 0.0,
+  "rising_min_count": 6,
+  "rising_ratio": 1.5,
+  "rising_baseline_weeks": 4,
+  "max_text_chars": 20000,
+  "backend_family": "real"
+ }
+}
