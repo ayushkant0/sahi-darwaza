@@ -11,6 +11,16 @@
   </section>
 
   <form id="ask" class="card ask no-print" novalidate>
+
+    <div class="field">
+      <label for="text" class="big-label">{{t:citizen.text.label}}</label>
+      <p class="hint" id="text-hint">{{t:citizen.text.hint}}</p>
+      <textarea id="text" name="text" rows="5" maxlength="5000" dir="auto" required aria-describedby="text-hint text-count" placeholder="{{t:citizen.text.placeholder}}"></textarea>
+      <p class="counter small" id="text-count" aria-live="off"><span id="count">0</span> / 5000</p>
+    </div>
+    <div class="actions">
+      <button type="submit" class="btn primary big" id="go">{{t:citizen.submit}}</button>
+    </div>
     <fieldset class="icons">
       <legend>{{t:citizen.icons.legend}}</legend>
       <div class="icon-grid" id="icon-grid">
@@ -27,13 +37,6 @@
       </div>
       <div id="cat-hint" class="cat-hint" aria-live="polite" hidden></div>
     </fieldset>
-
-    <div class="field">
-      <label for="text" class="big-label">{{t:citizen.text.label}}</label>
-      <p class="hint" id="text-hint">{{t:citizen.text.hint}}</p>
-      <textarea id="text" name="text" rows="5" maxlength="5000" dir="auto" required aria-describedby="text-hint text-count" placeholder="{{t:citizen.text.placeholder}}"></textarea>
-      <p class="counter small" id="text-count" aria-live="off"><span id="count">0</span> / 5000</p>
-    </div>
 
     <details class="examples">
       <summary>{{t:citizen.examples.label}}</summary>
@@ -56,9 +59,6 @@
       <select id="lang" name="lang"></select>
     </div>
 
-    <div class="actions">
-      <button type="submit" class="btn primary big" id="go">{{t:citizen.submit}}</button>
-    </div>
     <p class="privacy small">{{t:citizen.privacy}}</p>
   </form>
 

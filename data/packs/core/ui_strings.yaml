@@ -45,9 +45,9 @@ err.invalid: {en: "Something in the form is not valid. Please check and try agai
 
 citizen.h1: {en: "Tell us what happened. We'll show you the right door.", hi: "बताइए क्या हुआ। हम आपको सही दरवाज़ा दिखाएँगे।"}
 citizen.lead: {en: "Write in any Indian language, in your own words: Hindi, Tamil, Bengali, Hinglish, English or any other.", hi: "किसी भी भारतीय भाषा में, अपने शब्दों में लिखें: हिंदी, तमिल, बांग्ला, हिंग्लिश, अंग्रेज़ी या कोई और।"}
-citizen.icons.legend: {en: "What happened? (optional: tap a picture)", hi: "क्या हुआ? (चाहें तो कोई चित्र दबाएँ)"}
+citizen.icons.legend: {en: "Or tap a picture (optional)", hi: "या कोई चित्र दबाएँ (चाहें तो)"}
 citizen.text.label: {en: "Describe your problem", hi: "अपनी समस्या लिखें"}
-citizen.text.hint: {en: "Who, what, when and where. Do not write passwords, OTPs or full card numbers.", hi: "किसने, क्या, कब और कहाँ। पासवर्ड, OTP या पूरा कार्ड नंबर न लिखें।"}
+citizen.text.hint: {en: "What happened, when and where. Never write your OTP, password or card number.", hi: "क्या हुआ, कब और कहाँ। OTP, पासवर्ड या कार्ड नंबर कभी न लिखें।"}
 citizen.text.placeholder: {en: "For example: someone called pretending to be from my bank, took my OTP and ₹20,000 went from my account an hour ago", hi: "जैसे: किसी ने बैंक वाला बनकर फ़ोन किया, OTP लिया और एक घंटे पहले मेरे खाते से ₹20,000 कट गए"}
 citizen.examples.label: {en: "Try an example (in different languages)", hi: "कोई उदाहरण आज़माएँ (अलग-अलग भाषाओं में)"}
 citizen.lang.label: {en: "Language you wrote in", hi: "आपने किस भाषा में लिखा"}
@@ -67,7 +67,7 @@ cat.shop: {en: "Shop or online order", hi: "दुकान या ऑनला�
 cat.govt: {en: "Government office", hi: "सरकारी दफ़्तर"}
 cat.civic: {en: "Street, water or power", hi: "सड़क, पानी या बिजली"}
 cat.family: {en: "Family matter", hi: "पारिवारिक मामला"}
-cat.hint: {en: "For \"{cat}\" these doors usually help. Describe what happened below to get the best match.", hi: "\"{cat}\" के लिए आमतौर पर ये दरवाज़े मदद करते हैं। सबसे सही मिलान के लिए नीचे लिखें कि क्या हुआ।"}
+cat.hint: {en: "For \"{cat}\" these doors usually help. Tap a number to call, or write what happened in the box above for the best match.", hi: "\"{cat}\" के लिए आमतौर पर ये दरवाज़े मदद करते हैं। नंबर दबाकर फ़ोन करें, या सबसे सही मिलान के लिए ऊपर के बॉक्स में लिखें कि क्या हुआ।"}
 cat.also: {en: "You picked \"{cat}\". These doors also handle it:", hi: "आपने \"{cat}\" चुना था। ये दरवाज़े भी इसमें मदद करते हैं:"}
 
 ex.1.label: {en: "मराठी · digital arrest", hi: "मराठी · डिजिटल अरेस्ट"}

@@ -44,7 +44,7 @@
       ul.appendChild(li);
     });
     catHint.appendChild(ul);
-    ta.focus();
+    catHint.scrollIntoView({ block: 'nearest' });
   });
   sel.addEventListener('change', function () {
     try { localStorage.setItem('sd_lang', sel.value); } catch (e) { /* ignore */ }
