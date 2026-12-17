@@ -1,4 +1,4 @@
-/* Shared helpers. All user/server text goes into the DOM via textContent (never innerHTML). */
+/* Shared helpers. All user/server text goes into the DOM via textContent (never as HTML markup). */
 (function () {
   'use strict';
   var boot = {};

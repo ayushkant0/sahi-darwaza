@@ -208,7 +208,7 @@ desk.detail.h: {en: "Complaint {id}", hi: "शिकायत {id}"}
 desk.masked_note: {en: "Phone numbers, account numbers and IDs are masked.", hi: "फ़ोन नंबर, खाता नंबर और ID छिपाए गए हैं।"}
 desk.urgency_reasons: {en: "Why urgent", hi: "ज़रूरी क्यों"}
 desk.location: {en: "Location", hi: "स्थान"}
-bridge.h: {en: "Meaning bridge for a {lang} reader", hi: "{lang} पाठक के लिए अर्थ-सेतु"}
+bridge.h: {en: "Meaning bridge for {lang} readers", hi: "{lang} पाठकों के लिए अर्थ-सेतु"}
 bridge.p: {en: "No translation: the text is shown in a script you can read, next to similar complaints written in your language.", hi: "कोई अनुवाद नहीं: पाठ आपकी पढ़ी जा सकने वाली लिपि में दिखाया गया है, आपकी भाषा में लिखी मिलती-जुलती शिकायतों के साथ।"}
 bridge.translit: {en: "Same text in your script (letter by letter)", hi: "वही पाठ आपकी लिपि में (अक्षर-दर-अक्षर)"}
 bridge.nearest: {en: "Closest known complaints in your language", hi: "आपकी भाषा में सबसे मिलती-जुलती शिकायतें"}
@@ -242,11 +242,9 @@ desk.status.go: {en: "Update status", hi: "स्थिति बदलें"}
 desk.status.done: {en: "Status updated.", hi: "स्थिति बदल गई।"}
 desk.audit: {en: "Audit trail", hi: "कार्रवाई का रिकॉर्ड"}
 status.new: {en: "New", hi: "नई"}
-status.acknowledged: {en: "Acknowledged", hi: "प्राप्त"}
-status.in_progress: {en: "In progress", hi: "कार्रवाई जारी"}
-status.referred: {en: "Referred", hi: "आगे भेजी"}
+status.assigned: {en: "Assigned", hi: "सौंपी गई"}
+status.escalated: {en: "Escalated", hi: "ऊपर भेजी गई"}
 status.resolved: {en: "Resolved", hi: "हल हुई"}
-status.closed: {en: "Closed", hi: "बंद"}
 flag.repeat: {en: "repeat ×{n}", hi: "दोहराई ×{n}"}
 flag.repeat_one: {en: "repeat", hi: "दोहराई"}
 flag.dup: {en: "same incident ×{n}", hi: "वही घटना ×{n}"}

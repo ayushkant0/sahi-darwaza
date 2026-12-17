@@ -40,7 +40,7 @@ log = logging.getLogger("sahi.app")
 
 ROOT = Path(os.environ.get("SAHI_ROOT", Path(__file__).resolve().parents[3]))
 APP_DIR = Path(__file__).resolve().parent
-STATUSES = ("new", "acknowledged", "in_progress", "referred", "resolved", "closed")
+STATUSES = ("new", "assigned", "escalated", "resolved")  # same vocabulary as sahi.linking
 MAX_TEXT = 5000
 _CTRL = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
 _ID = re.compile(r"^[A-Za-z0-9_\-]{1,64}$")
@@ -128,7 +128,7 @@ class OverrideIn(BaseModel):
 class StatusIn(BaseModel):
     model_config = ConfigDict(extra="forbid")
     complaint_id: str = Field(min_length=1, max_length=64)
-    status: Literal["new", "acknowledged", "in_progress", "referred", "resolved", "closed"]
+    status: Literal["new", "assigned", "escalated", "resolved"]
 
 
 class LoginIn(BaseModel):
@@ -596,7 +596,7 @@ def create_app(engine=None, store=None, *, pack_dir: str | Path | None = None, r
                 continue
             if urgency is not None and r["urgency"] != urgency:
                 continue
-            if status == "open" and r["status"] in ("resolved", "closed"):
+            if status == "open" and r["status"] == "resolved":
                 continue
             if status and status != "open" and r["status"] != status:
                 continue
@@ -779,9 +779,11 @@ def _inbox_rows(S: AppState) -> list[dict]:
         dups = it["duplicates"] if "duplicates" in it else _safe(lambda: st.duplicates(cid), [])
         n_rep = reps if isinstance(reps, int) else len(reps)
         n_dup = dups if isinstance(dups, int) else len(dups)
+        dmeta = S.packs.doors.get(it.get("door_id") or "") or {}
+        it["escalate"] = bool(it.get("escalate")) or bool(dmeta.get("escalate_above_station")) or it.get("status") == "escalated"
+        it["sensitive"] = bool(it.get("sensitive")) or bool(dmeta.get("sensitive"))
         it["badges"] = {"repeat": n_rep + 1 if n_rep else 0, "duplicate": n_dup, "campaign": camp_of.get(cid),
-                        "sensitive": bool(it.get("sensitive")),
-                        "escalate": bool(it.get("escalate")) or n_rep + 1 >= 3}
+                        "sensitive": it["sensitive"], "escalate": it["escalate"] or n_rep + 1 >= 3}
         rows.append(it)
     rows.sort(key=lambda r: (-(r.get("urgency") or 0) - (1 if r["badges"]["escalate"] else 0),
                              -(parse_ts(r.get("ts")) or now_utc()).timestamp()))
@@ -882,34 +884,68 @@ def _transliterate(text: str, officer_lang: str, src_lang: str | None) -> tuple[
     return out[:6000], None
 
 
+def _keys_of(x) -> list:
+    if isinstance(x, dict):
+        return [k for k, _ in sorted(x.items(), key=lambda kv: -(kv[1] if isinstance(kv[1], (int, float)) else 0))]
+    return list(x or [])
+
+
 def _campaign_public(c) -> dict:
     c = to_dict(c) or {}
     ids = c.get("complaint_ids") or c.get("members") or []
+    ev = []
+    for k in c.get("shared_keys") or []:  # prefer masked display keys
+        ev.append(str(k.get("display") or k.get("key")) if isinstance(k, dict) else str(k))
+    for b in c.get("brands") or []:
+        ev.append("'" + str(b.get("brand") if isinstance(b, dict) else b) + "'")
+    if not ev:
+        for e in c.get("evidence") or c.get("keys") or []:
+            ev.append(str(e.get("text") or e.get("key")) if isinstance(e, dict) else str(e))
     return {"id": c.get("id"), "size": c.get("size") or len(ids), "victims": c.get("victims") or c.get("n_complainants") or len(ids),
-            "languages": c.get("languages") or [], "states": c.get("states") or [],
-            "total_inr": c.get("total_inr") or c.get("total_loss_inr") or 0, "evidence": [str(x) for x in (c.get("evidence") or c.get("keys") or [])][:12],
-            "doors": c.get("doors") or [], "first_seen": c.get("first_seen"), "last_seen": c.get("last_seen"),
-            "complaint_ids": [str(x) for x in ids][:200]}
+            "languages": _keys_of(c.get("languages")), "states": _keys_of(c.get("states")),
+            "total_inr": c.get("total_inr") or c.get("total_amount") or c.get("total_loss_inr") or 0, "evidence": ev[:12],
+            "doors": _keys_of(c.get("doors")), "first_seen": c.get("first_seen"), "last_seen": c.get("last_seen"),
+            "label": c.get("label"), "complaint_ids": [str(x) for x in ids][:200]}
 
 
 def _cluster_public(c) -> dict:
     c = to_dict(c) or {}
     ids = c.get("complaint_ids") or c.get("members") or []
-    return {"id": c.get("id"), "size": c.get("size") or len(ids), "examples": [str(x)[:200] for x in (c.get("examples") or [])][:5],
-            "languages": c.get("languages") or [], "complaint_ids": [str(x) for x in ids][:100]}
+    ex = []
+    for r in (c.get("examples") or c.get("representatives") or [])[:5]:
+        ex.append(str(r.get("text_masked") or r.get("text") or "")[:200] if isinstance(r, dict) else str(r)[:200])
+    return {"id": c.get("id"), "size": c.get("size") or len(ids), "examples": ex,
+            "languages": _keys_of(c.get("languages")), "suggested_doors": _keys_of(c.get("suggested_doors"))[:3],
+            "complaint_ids": [str(x) for x in ids][:100]}
 
 
 def _radar_public(r: dict) -> dict:
-    counts = r.get("counts") or r.get("counts_per_door") or r.get("per_door") or {}
-    weeks = r.get("weeks") or []
+    counts = r.get("counts") or r.get("doors") or r.get("counts_per_door") or r.get("per_door") or {}
+    weeks = r.get("weeks") or [str(w)[:10] for w in (r.get("week_starts") or [])]
     if isinstance(counts, list):  # list of {door_id, counts}
         counts = {x.get("door_id") or x.get("door"): x.get("counts") or [] for x in counts if isinstance(x, dict)}
-    return {"weeks": weeks, "counts": counts, "rising": r.get("rising") or r.get("rising_doors") or [],
-            "top_repeats": r.get("top_repeats") or r.get("top_unresolved_repeats") or []}
+    reps = r.get("top_repeats") or r.get("repeats") or r.get("top_unresolved_repeats") or []
+    if isinstance(reps, dict):
+        reps = reps.get("top") or reps.get("items") or reps.get("chains") or []
+    rising = r.get("rising") or r.get("rising_doors") or []
+    if isinstance(rising, dict):
+        rising = rising.get("top") or rising.get("items") or []
+    out_reps = []
+    for x in reps if isinstance(reps, list) else []:
+        if isinstance(x, dict):
+            out_reps.append({"complaint_id": x.get("complaint_id") or x.get("id") or (x.get("chain_ids") or [""])[-1],
+                             "door_id": x.get("door_id") or x.get("door"), "count": x.get("count") or len(x.get("chain_ids") or []),
+                             "first_seen": x.get("first_seen"), "status": x.get("status") or "new"})
+    out_rise = []
+    for x in rising if isinstance(rising, list) else []:
+        if isinstance(x, dict):
+            out_rise.append({"door_id": x.get("door_id") or x.get("door"), "this_week": x.get("this_week") or x.get("last") or x.get("count"),
+                             "prev_avg": x.get("prev_avg") or x.get("baseline") or x.get("avg")})
+    return {"weeks": weeks, "counts": counts, "rising": out_rise, "top_repeats": out_reps, "totals": r.get("totals")}
 
 
 def _model_call_aggregates(S: AppState) -> dict:
-    p = S.runtime / "model_calls.jsonl"
+    p = Path(os.environ.get("SAHI_CALL_LOG") or ROOT / "data/runtime/model_calls.jsonl")  # written by sahi.embed
     key = None
     if p.is_file():
         stt = p.stat()

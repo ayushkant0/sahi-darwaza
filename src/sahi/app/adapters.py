@@ -75,9 +75,13 @@ class EngineAdapter:
 
     def analyze(self, payload: dict) -> tuple[dict, Any]:
         req = self._req_cls(**payload) if self._req_cls is not None else payload
-        res = self.engine.analyze(req)
         vector = None
-        for k in _VECTOR_KEYS:
+        awv = getattr(self.engine, "analyze_with_vector", None)
+        if callable(awv):
+            res, vector = awv(req)
+        else:
+            res = self.engine.analyze(req)
+        for k in (() if vector is not None else _VECTOR_KEYS):
             v = res.get(k) if isinstance(res, dict) else getattr(res, k, None)
             if v is not None:
                 vector = v
@@ -108,7 +112,7 @@ class EngineAdapter:
             fn = getattr(self.engine, meth, None)
             if callable(fn):
                 try:
-                    out = fn(vector=vector, lang=lang, k=k, door_id=door_id) if vector is not None else None
+                    out = fn(vector, lang, k=k, door_id=door_id, fallback_langs=("en",) if lang != "en" else ("hi",)) if vector is not None else None
                 except TypeError:
                     try:
                         out = fn(text, lang, k=k, door_id=door_id) if self.is_mock else None

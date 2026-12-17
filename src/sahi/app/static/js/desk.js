@@ -5,7 +5,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var tbody = document.querySelector('#inbox tbody'), detail = $('detail');
   var doors = [], doorIndex = {}, selected = null;
-  var STATUSES = ['new', 'acknowledged', 'in_progress', 'referred', 'resolved', 'closed'];
+  var STATUSES = ['new', 'assigned', 'escalated', 'resolved'];
 
   function showDesk() { $('login').hidden = true; $('desk').hidden = false; init(); }
   if (SD.boot.desk_locked) { $('login').hidden = false; } else { showDesk(); }

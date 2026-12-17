@@ -161,8 +161,11 @@ class SecurityMiddleware:
             nonlocal started
             if message["type"] == "http.response.start":
                 started = True
-                hs = [(k, v) for k, v in message.get("headers", []) if k.lower() not in {h for h, _ in SECURITY_HEADERS}]
-                hs.extend(SECURITY_HEADERS)
+                own = message.get("headers", [])
+                has_csp = any(k.lower() == b"content-security-policy" for k, _ in own)  # stricter per-response CSP wins
+                names = {h for h, _ in SECURITY_HEADERS} - ({b"content-security-policy"} if has_csp else set())
+                hs = [(k, v) for k, v in own if k.lower() not in names]
+                hs.extend((k, v) for k, v in SECURITY_HEADERS if k in names)
                 if path.startswith("/api/") and not any(k.lower() == b"cache-control" for k, _ in hs):
                     hs.append((b"cache-control", b"no-store"))
                 message = {**message, "headers": hs}

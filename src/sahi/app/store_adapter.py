@@ -72,7 +72,7 @@ class RealStoreAdapter:
         d.setdefault("sensitive", bool(res.get("sensitive")))
         d.setdefault("escalate", bool(d.get("escalate_above_station") or res.get("escalate_above_station")))
         d.setdefault("entities", res.get("entities") or {})
-        d.pop("text", None) if d.get("_drop_text") else None
+        d.pop("text", None)  # the app only ever shows text_masked
         return d
 
     # -- interface -----------------------------------------------------------------------------
@@ -88,13 +88,22 @@ class RealStoreAdapter:
             self._unm_cache = None
 
     def get(self, cid):
-        return self._row(_call(self.s, ("get", "get_complaint"), cid))
+        d = self._row(_call(self.s, ("get", "get_complaint"), cid))
+        if d is not None and callable(getattr(self.s, "vector", None)):
+            try:
+                d["vector"] = self.s.vector(cid)  # for the officer meaning bridge (no model call)
+            except Exception:
+                d["vector"] = None
+        return d
 
     def all(self) -> list[dict]:
-        rows = _call(self.s, ("all", "list", "list_complaints", "iter_all"))
+        rows = _call(self.s, ("all", "list_complaints", "iter_all"))
         return [x for x in (self._row(r) for r in rows) if x]
 
     def version(self):
+        v = getattr(self.s, "version", None)
+        if v is not None and not callable(v):
+            return (v, self._ver_local)
         for n in ("version", "count", "__len__"):
             fn = getattr(self.s, n, None)
             if callable(fn):
@@ -105,15 +114,19 @@ class RealStoreAdapter:
         return (time.time() // 5, self._ver_local)
 
     def set_status(self, cid, status):
-        _call(self.s, ("set_status", "update_status"), cid, status)
+        _call(self.s, ("set_status", "update_status"), cid, status, by="desk")
         self._bump()
 
     def set_door(self, cid, door_id):
-        _call(self.s, ("set_door", "override_door", "update_door"), cid, door_id)
+        _call(self.s, ("override", "set_door", "override_door"), cid, door_id, by="desk")
         self._bump()
 
     def repeats(self, cid):
         return [to_dict(x) for x in self.L.find_repeats(self.s, cid)]
+
+    def link_info(self, cid):
+        fn = getattr(self.L, "link_info", None)
+        return to_dict(fn(self.s, cid)) if callable(fn) else None
 
     def duplicates(self, cid):
         return [to_dict(x) for x in self.L.find_duplicates(self.s, cid)]
