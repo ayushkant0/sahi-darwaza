@@ -6,6 +6,16 @@
 
 BharatGen Embeddathon 2026 · Techfest, IIT Bombay. **Param 2 Embedding is the only AI model in the product.** It finds and shows the right door. It never writes text.
 
+**In 30 seconds**
+
+| | |
+|---|---|
+| **Problem** | People don't know which office handles their problem, so they are sent from place to place. After an online fraud, the first hour (when calling 1930 can freeze the money) is lost. |
+| **You do** | Write the problem in your own words, in any Indian language, English or Hinglish. |
+| **You get** | The right door (out of 31), the number to call, what to take with you, and a slip to show at the police station. If it is not sure, it asks one simple question. Danger always shows **112** first. |
+| **AI inside** | Only Param 2 Embedding, which compares meanings. No chatbot, no translation, no speech model. |
+| **Try it** | [Replay demo](https://ayushk500-sahi-darwaza.static.hf.space/) (no install) · slides ([PDF](extra/Sahi_Darwaza_slides.pdf), [PPTX](extra/Sahi_Darwaza_slides.pptx)) · [results](#results) |
+
 ![Citizen page on a phone: a complaint routed to its door, with the helplines, the checklist and the slip.](extra/screenshots/citizen_hi_mobile_result.png)
 
 ![Department desk: inbox sorted by door and urgency, with repeat and campaign badges (synthetic data).](extra/screenshots/desk_en_desktop.png)
@@ -269,7 +279,7 @@ data/demo/         synthetic desk inbox (labelled synthetic)
 evaluation/        evaluation code, results and REPORT.md
 scripts/           local model server, index build, parity check
 tests/             unit tests
-extra/             screenshots, demo video
+extra/             slides (PPTX + PDF), screenshots, demo video
 ```
 
 ## Credits and licences
