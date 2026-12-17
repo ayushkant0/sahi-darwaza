@@ -7,12 +7,12 @@
       0.8458,
       0.9295
     ],
-    "top3_accuracy": 0.9187,
-    "macro_f1": 0.898,
+    "top3_accuracy": 0.9234,
+    "macro_f1": 0.8973,
     "decision_accuracy": 0.89,
-    "coverage": 0.9234,
-    "abstain_rate": 0.0766,
-    "accuracy_when_answered": 0.9223,
+    "coverage": 0.9187,
+    "abstain_rate": 0.0813,
+    "accuracy_when_answered": 0.9271,
     "severe_misroute_rate": 0.0096,
     "severe_misroutes": 2,
     "severe_with_crisis_banner": 0,
@@ -39,8 +39,8 @@
     "top1_with_clarify": 0.8947,
     "latency_ms": {
       "mean": 4.2,
-      "p50": 3.3,
-      "p95": 9.6
+      "p50": 3.2,
+      "p95": 9.8
     },
     "model_calls_total": 0,
     "model_calls_per_query": 0.0,
@@ -285,11 +285,11 @@
         "support": 6
       },
       "local_police": {
-        "precision": 0.8,
+        "precision": 0.8889,
         "recall": 0.8889,
-        "f1": 0.8421,
+        "f1": 0.8889,
         "tp": 8,
-        "fp": 2,
+        "fp": 1,
         "fn": 1,
         "support": 9
       },
@@ -303,11 +303,11 @@
         "support": 6
       },
       "mental_health_crisis": {
-        "precision": 1.0,
+        "precision": 0.875,
         "recall": 1.0,
-        "f1": 1.0,
+        "f1": 0.9333,
         "tp": 7,
-        "fp": 0,
+        "fp": 1,
         "fn": 0,
         "support": 7
       },
@@ -434,9 +434,9 @@
         "clarify_pair_contains_gold": 1.0,
         "top1_with_clarify": 0.9221,
         "latency_ms": {
-          "mean": 4.0,
-          "p50": 3.4,
-          "p95": 8.8
+          "mean": 4.5,
+          "p50": 3.3,
+          "p95": 14.6
         },
         "model_calls_total": 0,
         "model_calls_per_query": 0.0,
@@ -491,9 +491,9 @@
         "clarify_pair_contains_gold": 1.0,
         "top1_with_clarify": 0.9254,
         "latency_ms": {
-          "mean": 4.6,
+          "mean": 4.4,
           "p50": 3.3,
-          "p95": 10.8
+          "p95": 9.9
         },
         "model_calls_total": 0,
         "model_calls_per_query": 0.0,
@@ -532,12 +532,12 @@
           0.7218,
           0.9028
         ],
-        "top3_accuracy": 0.8462,
-        "macro_f1": 0.8333,
+        "top3_accuracy": 0.8615,
+        "macro_f1": 0.8312,
         "decision_accuracy": 0.8,
-        "coverage": 0.9077,
-        "abstain_rate": 0.0923,
-        "accuracy_when_answered": 0.8475,
+        "coverage": 0.8923,
+        "abstain_rate": 0.1077,
+        "accuracy_when_answered": 0.8621,
         "severe_misroute_rate": 0.0154,
         "severe_misroutes": 1,
         "severe_with_crisis_banner": 0,
@@ -556,9 +556,9 @@
         "clarify_pair_contains_gold": 1.0,
         "top1_with_clarify": 0.8308,
         "latency_ms": {
-          "mean": 4.0,
-          "p50": 3.3,
-          "p95": 7.1
+          "mean": 3.7,
+          "p50": 3.0,
+          "p95": 7.2
         },
         "model_calls_total": 0,
         "model_calls_per_query": 0.0,
@@ -615,7 +615,7 @@
           },
           {
             "gold": "family_matrimonial",
-            "pred": "local_police",
+            "pred": "mental_health_crisis",
             "count": 1
           }
         ]
@@ -624,57 +624,57 @@
     "coverage_curve": [
       {
         "coverage": 0.1,
-        "accuracy": 0.9048,
+        "accuracy": 0.9524,
         "n": 21,
-        "min_confidence": 0.7113
+        "min_confidence": 0.7111
       },
       {
         "coverage": 0.2,
-        "accuracy": 0.9524,
+        "accuracy": 0.9762,
         "n": 42,
-        "min_confidence": 0.6822
+        "min_confidence": 0.6816
       },
       {
         "coverage": 0.3,
-        "accuracy": 0.9683,
+        "accuracy": 0.9841,
         "n": 63,
-        "min_confidence": 0.6572
+        "min_confidence": 0.6553
       },
       {
         "coverage": 0.4,
-        "accuracy": 0.9643,
+        "accuracy": 0.9762,
         "n": 84,
-        "min_confidence": 0.6183
+        "min_confidence": 0.6164
       },
       {
         "coverage": 0.5,
-        "accuracy": 0.9615,
+        "accuracy": 0.9712,
         "n": 104,
         "min_confidence": 0.5842
       },
       {
         "coverage": 0.6,
-        "accuracy": 0.968,
+        "accuracy": 0.976,
         "n": 125,
-        "min_confidence": 0.5674
+        "min_confidence": 0.5673
       },
       {
         "coverage": 0.7,
-        "accuracy": 0.9658,
+        "accuracy": 0.9726,
         "n": 146,
-        "min_confidence": 0.5377
+        "min_confidence": 0.5374
       },
       {
         "coverage": 0.8,
-        "accuracy": 0.9461,
+        "accuracy": 0.9521,
         "n": 167,
-        "min_confidence": 0.4949
+        "min_confidence": 0.4917
       },
       {
         "coverage": 0.9,
-        "accuracy": 0.9309,
+        "accuracy": 0.9362,
         "n": 188,
-        "min_confidence": 0.4285
+        "min_confidence": 0.4271
       },
       {
         "coverage": 1.0,
@@ -684,7 +684,7 @@
       }
     ],
     "embed_requests": 0,
-    "wall_s": 1.4
+    "wall_s": 1.3
   },
   "crisis": {
     "n_crisis_items": 13,
@@ -695,7 +695,7 @@
     ],
     "missed": [],
     "n_non_crisis": 196,
-    "false_alarm_rate": 0.0714
+    "false_alarm_rate": 0.051
   },
   "baselines": {
     "majority": {
@@ -1079,168 +1079,13 @@
         "legal_aid"
       ],
       "returned": [
-        "local_police"
+        "mental_health_crisis",
+        "legal_aid",
+        "govt_services_grievance"
       ],
-      "abstain": false,
+      "abstain": true,
       "clarify": null,
-      "crisis": [
-        "violence_now"
-      ]
+      "crisis": []
     }
-  ],
-  "ablations": {
-    "full (instruction, 2048-d, examples+mandate+counters)": {
-      "top1_accuracy": 0.89,
-      "top3_accuracy": 0.9809,
-      "macro_f1": 0.8933,
-      "severe_misroute_rate": 0.0144,
-      "per_language": {
-        "en": 0.9091,
-        "hi": 0.9403,
-        "hi-Latn": 0.8154
-      }
-    },
-    "no query instruction": {
-      "top1_accuracy": 0.8947,
-      "top3_accuracy": 0.9761,
-      "macro_f1": 0.8952,
-      "severe_misroute_rate": 0.0096,
-      "per_language": {
-        "en": 0.9221,
-        "hi": 0.9552,
-        "hi-Latn": 0.8
-      }
-    },
-    "dims 1024": {
-      "top1_accuracy": 0.9187,
-      "top3_accuracy": 0.9809,
-      "macro_f1": 0.9203,
-      "severe_misroute_rate": 0.0048,
-      "per_language": {
-        "en": 0.9351,
-        "hi": 0.9701,
-        "hi-Latn": 0.8462
-      }
-    },
-    "dims 256": {
-      "top1_accuracy": 0.8947,
-      "top3_accuracy": 0.9713,
-      "macro_f1": 0.8961,
-      "severe_misroute_rate": 0.0096,
-      "per_language": {
-        "en": 0.8961,
-        "hi": 0.9403,
-        "hi-Latn": 0.8462
-      }
-    },
-    "examples only (no mandate)": {
-      "top1_accuracy": 0.89,
-      "top3_accuracy": 0.9856,
-      "macro_f1": 0.891,
-      "severe_misroute_rate": 0.0144,
-      "per_language": {
-        "en": 0.9221,
-        "hi": 0.9403,
-        "hi-Latn": 0.8
-      }
-    },
-    "mandate only": {
-      "top1_accuracy": 0.7416,
-      "top3_accuracy": 0.933,
-      "macro_f1": 0.7441,
-      "severe_misroute_rate": 0.0431,
-      "per_language": {
-        "en": 0.7532,
-        "hi": 0.8358,
-        "hi-Latn": 0.6308
-      }
-    },
-    "without counter-examples": {
-      "top1_accuracy": 0.8995,
-      "top3_accuracy": 0.9809,
-      "macro_f1": 0.9026,
-      "severe_misroute_rate": 0.0048,
-      "per_language": {
-        "en": 0.9351,
-        "hi": 0.9104,
-        "hi-Latn": 0.8462
-      }
-    },
-    "clarify on: top-1 after a correct answer": {
-      "top1_accuracy": 0.8947,
-      "clarify_rate": 0.0239
-    }
-  },
-  "robustness": {
-    "typos": {
-      "n": 202,
-      "clean_top1": 0.8911,
-      "perturbed_top1": 0.8762,
-      "drop": 0.0149,
-      "example": {
-        "orig": "Two men on a bike snatched my wife's gold chain near the temple this evening and sped away.",
-        "perturbed": "Two men on a bike snatched my wife's gold chain near the temple this evening aand sped awy."
-      }
-    },
-    "drop_matras": {
-      "n": 67,
-      "clean_top1": 0.9403,
-      "perturbed_top1": 0.8358,
-      "drop": 0.1045,
-      "example": {
-        "orig": "पड़ोसी ने कल रात शराब पीकर हमारे घर के बाहर गाली-गलौज की और मेरे पिताजी को धक्का देकर गिरा दिया।",
-        "perturbed": "पड़स न कल रात शराब पीकर हमर घर के बहर गाल-गलौज की और मेर पिताज को धक्क देकर गिर दिय।"
-      }
-    },
-    "romanise": {
-      "n": 59,
-      "clean_top1": 0.9492,
-      "perturbed_top1": 0.661,
-      "drop": 0.2882,
-      "example": {
-        "orig": "पड़ोसी ने कल रात शराब पीकर हमारे घर के बाहर गाली-गलौज की और मेरे पिताजी को धक्का देकर गिरा दिया।",
-        "perturbed": "pa.dosi ne kal rat sharab pikar hamare ghar ke bahar gali-galauj ki aur mere pitaji ko dhakka dekar gira diya."
-      }
-    },
-    "code_mix": {
-      "n": 108,
-      "clean_top1": 0.8981,
-      "perturbed_top1": 0.8981,
-      "drop": 0.0,
-      "example": {
-        "orig": "Two men on a bike snatched my wife's gold chain near the temple this evening and sped away.",
-        "perturbed": "Two men on a bike snatched mera wife's gold chain near the temple this evening and sped away."
-      }
-    },
-    "truncate": {
-      "n": 205,
-      "clean_top1": 0.8878,
-      "perturbed_top1": 0.8293,
-      "drop": 0.0585,
-      "example": {
-        "orig": "Two men on a bike snatched my wife's gold chain near the temple this evening and sped away.",
-        "perturbed": "Two men on a bike snatched my wife's gold"
-      }
-    },
-    "all_caps": {
-      "n": 142,
-      "clean_top1": 0.8662,
-      "perturbed_top1": 0.8028,
-      "drop": 0.0634,
-      "example": {
-        "orig": "Two men on a bike snatched my wife's gold chain near the temple this evening and sped away.",
-        "perturbed": "TWO MEN ON A BIKE SNATCHED MY WIFE'S GOLD CHAIN NEAR THE TEMPLE THIS EVENING AND SPED AWAY."
-      }
-    },
-    "sms_emoji": {
-      "n": 209,
-      "clean_top1": 0.89,
-      "perturbed_top1": 0.9043,
-      "drop": -0.0143,
-      "example": {
-        "orig": "Two men on a bike snatched my wife's gold chain near the temple this evening and sped away.",
-        "perturbed": "Two men on a bike snatched my wife's gold chain near d temple this evening n sped away 😭"
-      }
-    }
-  }
+  ]
 }

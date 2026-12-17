@@ -12,6 +12,7 @@ is numpy arithmetic and rules. Never calls /v1/rerank or /v1/score.
 from __future__ import annotations
 
 import json
+import re
 import logging
 import os
 import threading
@@ -21,6 +22,11 @@ from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Iterable
+
+# "no money lost" / "paise nahi gaye": a fraud attempt without loss is not a golden-hour case.
+_NO_MONEY_LOST = re.compile(r"(?i)\bno money (?:was )?(?:lost|deducted|debited)\b|\b(?:didn'?t|did not|have not|haven'?t) (?:lose|lost)\b"
+                            r"|\bnot lost any\b|paise? nahi (?:gaye|kate|kata|nikle)|paisa nahi gaya|koi paisa nahi|"
+                            r"पैसे नहीं (?:गए|कटे|निकले)|पैसा नहीं गया|कोई पैसा नहीं")
 
 import numpy as np
 
@@ -61,6 +67,7 @@ _URG = {
 _SIG_NAMES = {
     "weapons": {"en": "a weapon", "hi": "हथियार"}, "minors": {"en": "a child", "hi": "बच्चा"},
     "ongoing": {"en": "it is still happening", "hi": "अभी भी जारी"},
+    "happening_now": {"en": "it is happening right now", "hi": "अभी हो रहा है"},
 }
 
 
@@ -320,7 +327,11 @@ class Engine:
         margin = s1 - s2
 
         # ---- crisis (always first; never suppressed)
-        crisis = self._crisis(Qd, crisis_kw, thr, ui, r, order)
+        rec_now, _ = recency_hours(field_of(ents_obj, "time_refs", []) or ents.get("time_refs") or [])
+        sig_names = {h.group for h in sig_hits}
+        immediate = (rec_now is not None and rec_now <= self.config.crisis_now_hours) \
+            or "happening_now" in sig_names or "weapons" in sig_names
+        crisis = self._crisis(Qd, crisis_kw, thr, ui, r, order, immediate=immediate, rec=rec_now)
 
         # ---- routing decisions
         chosen: list[dict] = []          # {j, role, score, conf, row, extra: [Reason]}
@@ -473,7 +484,7 @@ class Engine:
         rec, _present = recency_hours(field_of(ents_obj, "time_refs", []) or ents.get("time_refs") or [])
         amounts = field_of(ents_obj, "amounts_inr", None) or ents.get("amounts_inr") or []
         money_kw = next((h for h in sig_hits if h.group == "money_lost"), None)
-        money_lost = bool(amounts) or money_kw is not None
+        money_lost = (bool(amounts) or money_kw is not None) and not _NO_MONEY_LOST.search(text.casefold())
         gh_door = cfg.golden_hour_door
         gh_in = gh_door in chosen_ids or any(gh_door in m.doors for m in multi)
         recent = rec is None or rec <= cfg.golden_hour_hours
@@ -559,7 +570,7 @@ class Engine:
         return None
 
     def _crisis(self, Qd: np.ndarray | None, kw_hits, thr: Thresholds, ui: str, r: np.ndarray,
-                order: np.ndarray) -> list[CrisisHit]:
+                order: np.ndarray, immediate: bool = False, rec: float | None = None) -> list[CrisisHit]:
         cats = self.pack.crisis
         if not cats:
             return []
@@ -576,6 +587,16 @@ class Engine:
             proto_hit = ps is not None and ps >= tau
             if not k and not proto_hit:
                 continue
+            # Only an old time is mentioned ("do saal pehle peeta tha, ab samjhauta chahiye") and nothing says
+            # it is happening now: not an emergency. Self-harm is never suppressed (a helpline never hurts).
+            if c.id in self.config.crisis_past_suppress and rec is not None and rec >= self.config.crisis_past_hours \
+                    and not immediate:
+                continue
+            if not k and ps < self.config.crisis_strong and len(order):
+                cdoor = self._crisis_door.get(c.id)
+                top = [self.door_ids[int(j)] for j in order[: self.config.crisis_corroborate_rank + 1]]
+                if cdoor and cdoor not in top:
+                    continue          # weak prototype match the router does not agree with: no alarm
             trigger = "both" if (k and proto_hit) else ("keyword" if k else "prototype")
             matched = k.matched if k else (st.crisis_views[int(arg[ci])][2] if arg is not None and arg[ci] >= 0 else None)
             hits.append(CrisisHit(category=c.id, banner=pick(c.banner, ui), helplines=[h.to_dict(ui) for h in c.helplines],
@@ -586,9 +607,15 @@ class Engine:
             j = int(order[0])
             door = self.pack.doors[self.door_ids[j]]
             floor = max(self.config.crisis_door_floor, thr.abstain)
-            if door.crisis and float(r[j]) >= floor:
+            # A crisis door on top raises its category; so does an emergency-capable door (police,
+            # child protection, missing person, women's safety, domestic violence) when the text says it
+            # is happening now (time <= crisis_now_hours, "right now" words, or a weapon).
+            capable = door.id in self.config.crisis_capable_doors and immediate \
+                and float(r[j]) >= thr.accept
+            if (door.crisis and float(r[j]) >= floor) or capable:
                 for c in cats:
-                    if self._crisis_door.get(c.id) == door.id and not any(h.category == c.id for h in hits):
+                    if (self._crisis_door.get(c.id) == door.id or self.config.crisis_capable_doors.get(door.id) == c.id) \
+                            and not any(h.category == c.id for h in hits):
                         hits.append(CrisisHit(category=c.id, banner=pick(c.banner, ui),
                                               helplines=[h.to_dict(ui) for h in c.helplines], trigger="door",
                                               score=round(float(r[j]), 4), matched=None, door_id=door.id))

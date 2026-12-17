@@ -68,6 +68,16 @@ class EngineConfig:
     # --- crisis / urgency
     crisis_threshold: float = 0.74                    # prototype similarity that triggers a crisis hit
     crisis_door_floor: float = 0.0                    # crisis door as top route also raises a crisis (0 = abstain thr)
+    # A crisis matched only by a prototype (no keyword) must be corroborated: the router ranks
+    # that crisis's door in the top `crisis_corroborate_rank`+1, or the match is very strong.
+    crisis_corroborate_rank: int = 1
+    crisis_strong: float = 0.84
+    crisis_now_hours: float = 3.0
+    crisis_past_hours: float = 168.0
+    crisis_past_suppress: tuple = ("violence_now", "sexual_assault", "missing_now")
+    crisis_capable_doors: dict = field(default_factory=lambda: {
+        "local_police": "violence_now", "domestic_violence": "violence_now", "child_protection": "child_in_danger",
+        "missing_person": "missing_now", "women_safety": "sexual_assault", "mental_health_crisis": "self_harm"})
     urgency_threshold: float = 0.72                   # nearest urgency prototype must reach this
     golden_hour_door: str = "cyber_financial_fraud"
     golden_hour_hours: float = 24.0

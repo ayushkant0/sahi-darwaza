@@ -4,6 +4,13 @@ set -u
 cd "${SAHI_ROOT:-/home/user/app}"
 mkdir -p data/runtime data/cache
 
+# Behind the Space proxy: rate limits per real client IP, not per proxy.
+export SAHI_TRUST_PROXY="${SAHI_TRUST_PROXY:-1}"
+# Set these as Space secrets. Without SAHI_DESK_PIN the desk is closed to remote visitors;
+# without SAHI_HASH_SALT complainant hashes use a public development salt.
+[ -n "${SAHI_DESK_PIN:-}" ] || echo "[start] NOTE: SAHI_DESK_PIN not set: the department desk is disabled for remote visitors"
+[ -n "${SAHI_HASH_SALT:-}" ] || { export SAHI_HASH_SALT="$(head -c 24 /dev/urandom | od -An -tx1 | tr -d ' \n')"; echo "[start] NOTE: SAHI_HASH_SALT not set: using a random per-container salt"; }
+
 THREADS="${SAHI_TORCH_THREADS:-$(nproc)}"
 LOG=data/runtime/local_embed_server.log
 

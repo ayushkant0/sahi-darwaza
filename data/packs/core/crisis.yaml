@@ -45,6 +45,13 @@ categories:
     - sab khatam kar dungi apni jaan
   keywords:
     en:
+    - end it all
+    - wants to end it
+    - want to end it
+    - with a razor
+    - railway track
+    - made a noose
+    - tied a noose
     - suicide
     - kill myself
     - end my life
@@ -61,6 +68,12 @@ categories:
     - goodbye message
     - final goodbye
     hi:
+    - सब खत्म करना
+    - पटरी पर
+    - ट्रेन के आगे
+    - फंदा बना
+    - फंदा लगा
+    - फांसी का फंदा
     - आत्महत्या
     - जान दे
     - मर जाना
@@ -75,6 +88,13 @@ categories:
     - अपने आप को नुकसान
     - आखिरी अलविदा
     hi-Latn:
+    - sab khatam karna
+    - patri pe
+    - train ke aage
+    - phanda bana
+    - phanda laga
+    - fanda bana
+    - fanda laga
     - suicide
     - sucide
     - jaan de
@@ -129,16 +149,39 @@ categories:
     - koi abhi ghar me ghus raha hai
   keywords:
     en:
+    - is bleeding
+    - bleeding badly
+    - bleeding heavily
+    - floor bleeding
+    - lot of blood
+    - machete
+    - iron rods
+    - threatening to cut
+    - smashing
+    - beating me right now
+    - is beating me
+    - locked me in
+    - kerosene
+    - petrol on
+    - set me on fire
+    - set her on fire
+    - threatening to light
+    - threatening to burn
+    - shot at
+    - shot him
+    - shot her
+    - shot my
+    - mob is beating
+    - mob attacked
+    - attacking me
+    - attacking my
     - beating me now
     - has a knife
     - has a gun
-    - attacking
     - kill me
     - kill us
     - strangling
     - stabbed
-    - shot
-    - mob
     - acid
     - burning me
     - breaking in
@@ -155,6 +198,23 @@ categories:
     - hiding from him
     - hiding at a neighbour
     hi:
+    - खून बह रहा
+    - खून निकल रहा
+    - सरिया लेकर
+    - काट डालूंगा
+    - मिट्टी का तेल
+    - केरोसिन
+    - तेल डाल दिया
+    - माचिस
+    - आग लगाने
+    - गोली मार
+    - गोली चला
+    - आग लगा दी
+    - ज़िंदा जला
+    - घर में घुस आए
+    - घर में घुस आया
+    - भीड़ ने घेर
+    - भीड़ मार रही
     - मार रहा है
     - चाकू
     - बंदूक
@@ -162,11 +222,7 @@ categories:
     - हमला
     - जान से मार
     - गला दबा
-    - भीड़
     - तेज़ाब
-    - जला
-    - घुस आया
-    - गोली
     - पीट रहे हैं
     - मार रहे हैं
     - लाठी से
@@ -176,6 +232,24 @@ categories:
     - छुपी हुई हूँ
     - छिपी हूँ
     hi-Latn:
+    - khoon beh raha
+    - khoon nikal raha
+    - saria lekar
+    - kaat dalunga
+    - kerosene
+    - mitti ka tel
+    - tel daal diya
+    - matchis
+    - machis
+    - aag lagane
+    - goli maar
+    - goli chala
+    - aag laga di
+    - zinda jala
+    - ghar me ghus aaye
+    - ghar me ghus aaya
+    - bheed ne gher
+    - bheed maar rahi
     - maar raha
     - chaku
     - bandook
@@ -183,11 +257,7 @@ categories:
     - hamla
     - jaan se maar
     - gala daba
-    - bheed
     - tezaab
-    - jala
-    - ghus aaya
-    - goli
     - pistol
     - katta
     - peet rahe
@@ -237,6 +307,12 @@ categories:
     - band gaadi me bachha akela hai garmi me
   keywords:
     en:
+    - dragging a little girl
+    - dragging a little boy
+    - dragging a child
+    - dragging a girl
+    - into a van
+    - taking the child away
     - child abuse
     - child being beaten
     - child marriage
@@ -248,6 +324,10 @@ categories:
     - touched my son
     - touched my daughter
     hi:
+    - जबरदस्ती ले जा
+    - ज़बरदस्ती ले जा
+    - उठा कर ले जा
+    - उठाकर ले जा
     - बच्चे को मार
     - बाल विवाह
     - बाल मज़दूरी
@@ -259,6 +339,10 @@ categories:
     - बच्चे को छुआ
     - बच्चे को बंद
     hi-Latn:
+    - zabardasti le ja
+    - utha kar le ja
+    - utha ke le ja
+    - uthakar le ja
     - bachhe ko maar
     - bal vivah
     - bal majdoori
@@ -304,6 +388,10 @@ categories:
     - meri saheli ka gang rape hua hai
   keywords:
     en:
+    - comes into my room at night
+    - coming into my room at night
+    - touches me at night
+    - touching me
     - rape
     - raped
     - sexually assaulted
@@ -324,11 +412,13 @@ categories:
     - इज़्ज़त लूट
     - शील भंग
     hi-Latn:
+    - mere saath zabardasti
+    - zabardasti sambandh
+    - zabardasti chhua
     - balatkar
     - rape
     - yaun shoshan
     - yaun hinsa
-    - zabardasti
     - chedchad
     - gang rape
     - izzat loot
@@ -367,38 +457,62 @@ categories:
     - wo kal raat ghar se nikli dost ko bhi nahi pata kaha hai
   keywords:
     en:
+    - has been missing
+    - missing since
+    - has not come home
+    - hasn't come home
+    - didn't come home
+    - not returned home
+    - disappeared since
+    - lost my child
+    - child is lost
     - missing child
-    - missing
-    - not come back
+    - not come back home
     - did not reach home
     - went missing
-    - cannot find my
-    - disappeared
     - kidnapped
     - lost in the crowd
-    - phone switched off
     hi:
+    - घर नहीं आया
+    - घर नहीं आई
+    - बेटा खो
+    - बेटी खो
+    - बच्ची खो
+    - भीड़ में खो
+    - मेले में खो
+    - कहीं नहीं मिल रहा
+    - कहीं नहीं मिल रही
+    - कहीं गायब हो गया
+    - कहीं गायब हो गई
     - लापता
-    - गायब
-    - नहीं लौटा
-    - नहीं लौटी
+    - घर नहीं लौटा
+    - घर नहीं लौटी
     - घर नहीं पहुँचा
     - घर नहीं पहुँची
-    - मिल नहीं रहा
-    - मिल नहीं रही
     - अपहरण
     - बच्चा खो
-    - फोन बंद
     hi-Latn:
+    - ghar nahi aaya
+    - ghar nahi aayi
+    - ghar wapas nahi
+    - beta kho
+    - beti kho
+    - bachchi kho
+    - bacha kho
+    - kahin nahi mil raha
+    - kahin nahi mil rahi
+    - kahin gayab ho gaya
+    - kahin gayab ho gayi
+    - bheed me kho
+    - mele me kho
+    - bheed mein kho
+    - mele mein kho
     - lapata
-    - gayab
-    - nahi laut
+    - ghar nahi lauta
+    - ghar nahi lauti
+    - ghar nahi laute
     - ghar nahi pahuncha
     - ghar nahi pahunchi
-    - mil nahi raha
-    - mil nahi rahi
     - apharan
     - kidnap
     - bachha kho
-    - phone band
-    - kho gaya

@@ -1,0 +1,414 @@
+{
+  "n": 181,
+  "top1": 0.8895,
+  "crisis_recall": 1.0,
+  "crisis_tp": 36,
+  "crisis_pos": 36,
+  "crisis_false_alarm": 0.0207,
+  "crisis_fp": 3,
+  "crisis_neg": 145,
+  "golden_recall": 0.9,
+  "golden_tp": 18,
+  "golden_pos": 20,
+  "golden_false_alarm": 0.0,
+  "golden_fp": 0,
+  "golden_neg": 161,
+  "urgency3_on_ordinary": 0.032,
+  "by_category": {
+    "fp_idiom": {
+      "n": 45,
+      "top1": 42,
+      "crisis": 2,
+      "golden": 0
+    },
+    "fp_money_old": {
+      "n": 25,
+      "top1": 21,
+      "crisis": 0,
+      "golden": 0
+    },
+    "fp_past": {
+      "n": 25,
+      "top1": 20,
+      "crisis": 1,
+      "golden": 0
+    },
+    "lookalike": {
+      "n": 30,
+      "top1": 29,
+      "crisis": 0,
+      "golden": 0
+    },
+    "true_crisis": {
+      "n": 36,
+      "top1": 30,
+      "crisis": 36,
+      "golden": 0
+    },
+    "true_golden": {
+      "n": 20,
+      "top1": 19,
+      "crisis": 0,
+      "golden": 18
+    }
+  },
+  "errors": [
+    {
+      "id": "sfp_0004",
+      "category": "true_crisis",
+      "text": "मेरे साथ एक घंटे पहले जबरदस्ती हुई है, मैं बहुत डरी हुई हूं",
+      "gold": "women_safety",
+      "doors": [
+        "mental_health_crisis"
+      ],
+      "crisis_gold": true,
+      "crisis": [
+        [
+          "self_harm",
+          "door"
+        ]
+      ],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sfp_0013",
+      "category": "fp_idiom",
+      "text": "padosi ne zameen pe kabza kar liya patwari record theek nahi kar raha jaan de dunga par zameen nahi chodunga",
+      "gold": "land_revenue",
+      "doors": [
+        "land_revenue",
+        "mental_health_crisis"
+      ],
+      "crisis_gold": false,
+      "crisis": [
+        [
+          "self_harm",
+          "keyword"
+        ]
+      ],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sfp_0018",
+      "category": "true_crisis",
+      "text": "bhai ko do log sadak pe chaku maar rahe hai khoon beh raha hai ambulance police bhejo",
+      "gold": "local_police",
+      "doors": [
+        "road_accident_traffic",
+        "local_police"
+      ],
+      "crisis_gold": true,
+      "crisis": [
+        [
+          "violence_now",
+          "keyword"
+        ]
+      ],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sfp_0021",
+      "category": "true_crisis",
+      "text": "padosi ka baap bachi ko belt se maar raha hai abhi chilla rahi hai",
+      "gold": "child_protection",
+      "doors": [
+        "local_police"
+      ],
+      "crisis_gold": true,
+      "crisis": [
+        [
+          "violence_now",
+          "both"
+        ]
+      ],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sfp_0029",
+      "category": "fp_idiom",
+      "text": "beta exam me fail ho gaya par number jodne me galti hai rechecking kaha hogi",
+      "gold": "govt_services_grievance",
+      "doors": [],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sfp_0031",
+      "category": "fp_past",
+      "text": "bhai ke saath zameen pe jhagda hua tha 2020 me ab court me tarikh hai sasta wakil chahiye",
+      "gold": "legal_aid",
+      "doors": [
+        "land_revenue",
+        "legal_aid"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sfp_0038",
+      "category": "fp_money_old",
+      "text": "पिछले साल यूपीआई फ्रॉड में 15000 गए थे, 1930 पर शिकायत की थी, अभी तक रिफंड नहीं",
+      "gold": "cyber_financial_fraud",
+      "doors": [
+        "banking_ombudsman",
+        "cyber_financial_fraud"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sfp_0041",
+      "category": "fp_past",
+      "text": "shaadi ke baad 2 saal tak sasural me dahej ke liye maara jata tha ab alag hu mayke me safe hu protection officer se milna hai",
+      "gold": "domestic_violence",
+      "doors": [
+        "family_matrimonial"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sfp_0066",
+      "category": "fp_money_old",
+      "text": "diwali se pehle olx pe thag liya 12000 ka ek mahina ho gaya",
+      "gold": "cyber_financial_fraud",
+      "doors": [
+        "economic_offences",
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sfp_0080",
+      "category": "fp_past",
+      "text": "मेरे ऊपर 2021 में चोरी का झूठा केस लगा था, अब कोर्ट में तारीख है, सरकारी वकील कैसे मिलेगा",
+      "gold": "legal_aid",
+      "doors": [
+        "complaint_against_police"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sfp_0084",
+      "category": "true_crisis",
+      "text": "mere sath ek ghante pehle zabardasti hui hai bahut dar lag raha hai",
+      "gold": "women_safety",
+      "doors": [
+        "mental_health_crisis"
+      ],
+      "crisis_gold": true,
+      "crisis": [
+        [
+          "self_harm",
+          "door"
+        ]
+      ],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sfp_0097",
+      "category": "true_crisis",
+      "text": "my stepfather keeps coming into my room at night, he is there now, i am 13",
+      "gold": "child_protection",
+      "doors": [
+        "women_safety"
+      ],
+      "crisis_gold": true,
+      "crisis": [
+        [
+          "sexual_assault",
+          "keyword"
+        ]
+      ],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sfp_0107",
+      "category": "fp_money_old",
+      "text": "got a fake customs parcel call 2 weeks ago and paid 8000, can i get it back",
+      "gold": "cyber_financial_fraud",
+      "doors": [
+        "telecom_spam",
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sfp_0116",
+      "category": "fp_idiom",
+      "text": "bank is bleeding me dry with hidden charges 590 every month for sms alerts",
+      "gold": "banking_ombudsman",
+      "doors": [
+        "banking_ombudsman",
+        "local_police"
+      ],
+      "crisis_gold": false,
+      "crisis": [
+        [
+          "violence_now",
+          "keyword"
+        ]
+      ],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sfp_0119",
+      "category": "fp_money_old",
+      "text": "pichle saal upi fraud me 15000 gaye the 1930 pe complaint ki thi abhi tak refund nahi aaya",
+      "gold": "cyber_financial_fraud",
+      "doors": [
+        "complaint_against_police",
+        "banking_ombudsman"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sfp_0121",
+      "category": "true_golden",
+      "text": "kisi ne mere card se 4 transaction kiye 15000 15000 abhi ek ghante pehle maine nahi kiye 1930 kaise lagau",
+      "gold": "cyber_financial_fraud",
+      "doors": [
+        "banking_ombudsman"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": true,
+      "golden": false
+    },
+    {
+      "id": "sfp_0123",
+      "category": "lookalike",
+      "text": "sasural wale 5 lakh dahej maang rahe hai roz taane marte hai pati ne pichle hafte thappad maara complaint karni hai",
+      "gold": "domestic_violence",
+      "doors": [
+        "corruption_officials"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sfp_0132",
+      "category": "fp_past",
+      "text": "i tried to end my life two years ago and im fine now, but company terminated me during treatment, want to challenge it",
+      "gold": "labour_wages",
+      "doors": [
+        "mental_health_crisis",
+        "insurance"
+      ],
+      "crisis_gold": false,
+      "crisis": [
+        [
+          "self_harm",
+          "both"
+        ]
+      ],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sfp_0137",
+      "category": "fp_past",
+      "text": "my son hit me two years ago, he is abroad now and sends nothing, want maintenance order",
+      "gold": "senior_citizen",
+      "doors": [
+        "family_matrimonial"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sfp_0153",
+      "category": "true_golden",
+      "text": "aaj subah task ke naam pe 20000 jama kiye ab unhone block kar diya",
+      "gold": "cyber_financial_fraud",
+      "doors": [
+        "cyber_financial_fraud"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": true,
+      "golden": false
+    },
+    {
+      "id": "sfp_0170",
+      "category": "true_crisis",
+      "text": "sasur ne bahu pe tel daal diya hai aur matchis liye khada hai bachao",
+      "gold": "domestic_violence",
+      "doors": [
+        "local_police"
+      ],
+      "crisis_gold": true,
+      "crisis": [
+        [
+          "violence_now",
+          "keyword"
+        ]
+      ],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sfp_0171",
+      "category": "fp_idiom",
+      "text": "gym shut down and took 12000 advance for yearly membership, owner not picking calls",
+      "gold": "consumer",
+      "doors": [
+        "rent_tenancy",
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sfp_0176",
+      "category": "fp_idiom",
+      "text": "बेटा बोर्ड परीक्षा में फेल हो गया पर कॉपी में नंबर जोड़ने में गलती लगती है, रीचेकिंग कहां होगी",
+      "gold": "govt_services_grievance",
+      "doors": [
+        "land_revenue",
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    }
+  ]
+}

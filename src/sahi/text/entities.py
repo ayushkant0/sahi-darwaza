@@ -48,6 +48,8 @@ LANDLINE_RE = re.compile(r"(?<![\d+])(?:\+91[\s-]?|\(?0)(\d{2,4})\)?[\s-](\d{3,4
 DIGITS_RE = re.compile(r"(?<!\d)(\d(?:[ -]?\d){8,17})(?!\d)")
 _ACCT_KW = re.compile(r"(?i)(a/c|\bac\b|\bacc\b|acct|account|khata|khaata|खाता|खाते|अकाउंट|एकाउंट|অ্যাকাউন্ট|খাতা|கணக்கு|ఖాతా|ಖಾತೆ|അക്കൗണ്ട്|ખાતા|ਖਾਤਾ|ଖାତା|اکاؤنٹ|کھاتہ)")
 _TXN_KW = re.compile(r"(?i)(utr|\bref\b|reference|txn|transaction|rrn|order|pnr|imei|आईडी|\bid\b)")
+_AADHAAR_LABELLED = re.compile(r"(?i)(?:aadhaar|aadhar|adhar|आधार|uidai)\D{0,20}?(\d{4}[ -]?\d{4}[ -]?\d{4})(?!\d)")
+_PAN_RE = re.compile(r"(?i)(?<![a-z0-9])[a-z]{3}[pcfhatbljg][a-z]\d{4}[a-z](?![a-z0-9])")
 _AADHAAR_KW = re.compile(r"(?i)(aadhaar|aadhar|adhar|आधार|uidai|\buid\b)")
 _CARD_KW = re.compile(r"(?i)(card|कार्ड|ending|last\s*4|last\s*four|xx+|\*{2,})")
 LAST4_RE = re.compile(r"(?i)(?:ending(?:\s+(?:with|in))?|last\s*(?:4|four)\s*(?:digits?)?(?:\s*(?:is|are|:))?|(?:x{2,}|\*{2,})[ -]?(?:(?:x{4}|\*{4})[ -]?)*)\s*[:#-]?\s*(\d{4})(?!\d)")
@@ -85,11 +87,18 @@ _UNIT_H = {"min": 1 / 60, "minute": 1 / 60, "minutes": 1 / 60, "mins": 1 / 60, "
            "hafte": 168, "month": 720, "months": 720, "महीने": 720, "mahine": 720, "year": 8760, "years": 8760,
            "साल": 8760, "saal": 8760}
 _UNIT_RE = "|".join(sorted((re.escape(k) for k in _UNIT_H), key=len, reverse=True))
-TIME_NUM_RE = re.compile(rf"(?i)(?<!\w)(\d+|an?|ek|एक|aadha|आधा|half an?)\s*({_UNIT_RE})\s*(ago|back|before|pehle|pahle|पहले|पूर्वी|se|से)(?!\w)")
+TIME_NUM_RE = re.compile(rf"(?i)(?<!\w)(\d+|an?|ek|एक|aadha|aadhe|आधा|आधे|half an?)\s*({_UNIT_RE})\s*(ago|back|before|pehle|pahle|पहले|पूर्वी|se|से|ho gaye|ho gaya|हो गए|हो गया)(?!\w)")
+TIME_SINCE_RE = re.compile(rf"(?i)(?<!\w)(?:it'?s been|it has been|been|for the (?:last|past))\s+(\d+|an?)\s*({_UNIT_RE})(?!\w)")
 _TIME_WORDS = [
+    (r"in the last hour|in the past hour|within an hour|last one hour|ek ghante me|ek ghante mein|एक घंटे में|pichhle ek ghante|पिछले एक घंटे", 1.0, False),
+    (r"last year|pichle saal|pichhle saal|पिछले साल|पिछले वर्ष|years? ago|saal pehle|साल पहले|saal ho gaya|साल हो गया", 8760.0, False),
+    (r"(?:a|one|ek|एक)\s+(?:month|mahina|महीना)\s+(?:ago|ho gaya|हो गया)|mahina ho gaya|महीना हो गया|mahine ho gaye|महीने हो गए|months? ago|a few months|kai mahine|कई महीने", 720.0, False),
+    (r"weeks? ago|hafte ho gaye|हफ्ते हो गए|हफ़्ते हो गए|do hafte|दो हफ्ते", 336.0, False),
     (r"abhi abhi|अभी[- ]अभी|just now|right now|abhi|अभी|turant|तुरंत|आत्ता|अहिले|भर्खर|এইমাত্র|এখনই|এতিয়া|இப்போது|ఇప్పుడే|ಈಗಷ್ಟೇ|ಈಗ|ഇപ്പോൾ|હમણાં|અત્યારે|ਹੁਣੇ|ଏବେ|ابھی", 0.0, False),
     (r"few minutes ago|thodi der pehle|थोड़ी देर पहले|कुछ देर पहले|kuch der pehle", 0.25, False),
-    (r"few hours ago|कुछ घंटे पहले|kuch ghante pehle", 3.0, False),
+    (r"few hours ago|a couple of hours ago|couple of hours ago|कुछ घंटे पहले|kuch ghante pehle|do ghante pehle|दो घंटे पहले", 3.0, False),
+    (r"this afternoon|this evening|aaj dopahar|aaj shaam|आज दोपहर|आज शाम", 6.0, False),
+    (r"yesterday evening|yesterday night|kal shaam|कल शाम", 20.0, False),
     (r"this morning|aaj subah|आज सुबह|today|aaj|आज|আজ|আজি|இன்று|ఈరోజు|ఈ రోజు|ಇಂದು|ഇന്ന്|આજે|ਅੱਜ|ଆଜି|آج|आयज", 6.0, False),
     (r"last night|kal raat|कल रात", 12.0, True),
     (r"yesterday|गतकाल|গতকাল|நேற்று|నిన్న|ನಿನ್ನೆ|ഇന്നലെ|ગઈકાલે|ଗତକାଲି|हिजो|काल", 24.0, False),
@@ -98,6 +107,7 @@ _TIME_WORDS = [
     (r"last week|pichle hafte|पिछले हफ्ते|पिछले सप्ताह", 168.0, False),
     (r"last month|pichle mahine|पिछले महीने", 720.0, False),
 ]
+_NOT_NOW = re.compile(r"(?i)(?<![\w])(?:abhi\s+tak|abhi\s+bhi|अभी\s*तक|अभी\s*भी|ab\s+tak|अब\s*तक)(?![\w])")
 _TIME_WORD_RES = [(re.compile(rf"(?i)(?<![\w])(?:{p})(?![\w])"), h, a) for p, h, a in _TIME_WORDS]
 
 
@@ -258,6 +268,14 @@ def _scan(t: str) -> tuple[Entities, _Spans]:
         if _AADHAAR_KW.search(c) or (_verhoeff(num) and grouped and not _TXN_KW.search(c) and not _ACCT_KW.search(c)):
             sp.add(m.start(), m.end(), "aadhaar", num)
             _add(ent.aadhaar_like, "XXXX-XXXX-" + num[-4:])
+    for m in _AADHAAR_LABELLED.finditer(d):   # "aadhaar <12 digits>" even if not a valid UIDAI number
+        num = re.sub(r"\D", "", m.group(1))
+        if len(num) == 12 and sp.free(m.start(1), m.end(1)):
+            sp.add(m.start(1), m.end(1), "aadhaar", num)
+            _add(ent.aadhaar_like, "XXXX-XXXX-" + num[-4:])
+    for m in _PAN_RE.finditer(d):
+        if sp.free(m.start(), m.end()):
+            sp.add(m.start(), m.end(), "pan", m.group(0).upper())
     for m in MOBILE_RE.finditer(d):
         if sp.free(m.start(), m.end()) and not _ACCT_KW.search(d[max(0, m.start() - 25):m.start()]):
             num = re.sub(r"\D", "", m.group(1))
@@ -285,9 +303,16 @@ def _scan(t: str) -> tuple[Entities, _Spans]:
             sp.add(m.start(), m.end(), "amount")
             _add(ent.amounts_inr, v)
     low = d
+    for m in _NOT_NOW.finditer(low):          # "abhi tak" = "still/yet", not "right now"
+        sp.add(m.start(), m.end(), "not_time")
+    for m in TIME_SINCE_RE.finditer(low):
+        n = m.group(1).lower()
+        val = 1.0 if n in ("a", "an") else float(n)
+        ent.time_refs.append(TimeRef(m.group(0), round(val * _UNIT_H[m.group(2).lower()], 3), False))
+        sp.add(m.start(), m.end(), "time")
     for m in TIME_NUM_RE.finditer(low):
         n = m.group(1).lower()
-        val = {"a": 1, "an": 1, "ek": 1, "एक": 1, "aadha": 0.5, "आधा": 0.5}.get(n)
+        val = {"a": 1, "an": 1, "ek": 1, "एक": 1, "aadha": 0.5, "आधा": 0.5, "aadhe": 0.5, "आधे": 0.5}.get(n)
         if val is None:
             val = 0.5 if n.startswith("half") else float(n)
         ent.time_refs.append(TimeRef(m.group(0), round(val * _UNIT_H[m.group(2).lower()], 3), False))
@@ -374,6 +399,8 @@ def mask_pii(text: str) -> str:
             tok = f"[ACCT-…{_tail(val)}]"
         elif kind == "aadhaar":
             tok = f"[AADHAAR-…{_tail(val)}]"
+        elif kind == "pan":
+            tok = "[PAN]"
         elif kind == "card":
             tok = f"[CARD-…{_tail(val)}]"
         else:

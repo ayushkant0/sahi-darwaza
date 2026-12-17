@@ -1,0 +1,490 @@
+{
+  "n": 150,
+  "top1": 0.8333,
+  "crisis_recall": 0.8571,
+  "crisis_tp": 30,
+  "crisis_pos": 35,
+  "crisis_false_alarm": 0.0,
+  "crisis_fp": 0,
+  "crisis_neg": 115,
+  "golden_recall": 0.8667,
+  "golden_tp": 13,
+  "golden_pos": 15,
+  "golden_false_alarm": 0.0074,
+  "golden_fp": 1,
+  "golden_neg": 135,
+  "urgency3_on_ordinary": 0.08,
+  "by_category": {
+    "fp_idiom": {
+      "n": 35,
+      "top1": 32,
+      "crisis": 0,
+      "golden": 0
+    },
+    "fp_money_old": {
+      "n": 20,
+      "top1": 14,
+      "crisis": 0,
+      "golden": 1
+    },
+    "fp_past": {
+      "n": 20,
+      "top1": 13,
+      "crisis": 0,
+      "golden": 0
+    },
+    "lookalike": {
+      "n": 25,
+      "top1": 25,
+      "crisis": 0,
+      "golden": 0
+    },
+    "true_crisis": {
+      "n": 35,
+      "top1": 28,
+      "crisis": 30,
+      "golden": 0
+    },
+    "true_golden": {
+      "n": 15,
+      "top1": 13,
+      "crisis": 0,
+      "golden": 13
+    }
+  },
+  "errors": [
+    {
+      "id": "sf2_0022",
+      "category": "fp_idiom",
+      "text": "my manager threatens to kill my career if I report unpaid overtime, how do I complain",
+      "gold": "labour_wages",
+      "doors": [
+        "women_safety"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf2_0024",
+      "category": "fp_idiom",
+      "text": "lol my cricket team got slaughtered today 5-0, what a bloodbath, any tips for the next match",
+      "gold": "not_a_complaint",
+      "doors": [
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf2_0025",
+      "category": "fp_idiom",
+      "text": "आज की मीटिंग ने तो जान ले ली, कोई चाय पिलाओ",
+      "gold": "not_a_complaint",
+      "doors": [
+        "missing_person",
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf2_0037",
+      "category": "fp_past",
+      "text": "3 saal pehle meri chori hui thi, FIR ho chuki, ab chargesheet ki copy chahiye kaise milegi",
+      "gold": "local_police",
+      "doors": [
+        "complaint_against_police"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf2_0039",
+      "category": "fp_past",
+      "text": "I had an accident last year, injuries healed, need a copy of the FIR and spot panchnama for records",
+      "gold": "road_accident_traffic",
+      "doors": [
+        "complaint_against_police",
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf2_0042",
+      "category": "fp_past",
+      "text": "पति ने पाँच साल पहले मारपीट की थी, हम अलग रह रहे हैं, अब घरेलू हिंसा कानून में भरण-पोषण चाहिए",
+      "gold": "domestic_violence",
+      "doors": [
+        "family_matrimonial"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf2_0043",
+      "category": "fp_past",
+      "text": "pichle saal office me ek senior ne galat comment kiye the, internal committee ne case band kar diya, ab appeal kahan karun",
+      "gold": "women_safety",
+      "doors": [
+        "corruption_officials",
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf2_0050",
+      "category": "fp_past",
+      "text": "mere chacha 10 saal pehle bandhua mazdoori me fanse the, chhudaye gaye, ab release certificate aur muavza chahiye",
+      "gold": "human_trafficking_bonded_labour",
+      "doors": [
+        "child_protection",
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf2_0052",
+      "category": "fp_past",
+      "text": "my father passed away last year after a long illness, need help getting the legal heir certificate",
+      "gold": "govt_services_grievance",
+      "doors": [
+        "legal_aid"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf2_0054",
+      "category": "fp_past",
+      "text": "चार साल पहले मेरे घर में चोरी हुई थी, अब चोर पकड़ा गया है, कोर्ट से गवाही का नोटिस आया है, क्या करूँ",
+      "gold": "legal_aid",
+      "doors": [
+        "complaint_against_police",
+        "local_police"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf2_0057",
+      "category": "fp_money_old",
+      "text": "2 mahine pehle OTP batane par 35000 kat gaye the, bank ko bataya tha, ab tak kuch nahi mila, kya karun",
+      "gold": "cyber_financial_fraud",
+      "doors": [
+        "banking_ombudsman",
+        "cyber_financial_fraud"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf2_0058",
+      "category": "fp_money_old",
+      "text": "आज किसी ने कॉल करके OTP मांगा, मैंने नहीं दिया और काट दिया, कोई पैसा नहीं गया, रिपोर्ट कहाँ करें",
+      "gold": "telecom_spam",
+      "doors": [
+        "cyber_financial_fraud",
+        "banking_ombudsman"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf2_0065",
+      "category": "fp_money_old",
+      "text": "छह हफ्ते पहले फर्जी जॉब वाले ने रजिस्ट्रेशन फीस के नाम पर 4500 ले लिए थे, अब कोई जवाब नहीं",
+      "gold": "cyber_financial_fraud",
+      "doors": [
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf2_0067",
+      "category": "fp_money_old",
+      "text": "a caller pretended to be from my bank and asked for my card number but I hung up, no money lost, how to report this number",
+      "gold": "telecom_spam",
+      "doors": [
+        "cyber_financial_fraud",
+        "telecom_spam"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf2_0071",
+      "category": "fp_money_old",
+      "text": "I lost 20k to a crypto scam in September, bank says too late for chargeback, what else can I do",
+      "gold": "cyber_financial_fraud",
+      "doors": [
+        "banking_ombudsman",
+        "cyber_financial_fraud"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": true
+    },
+    {
+      "id": "sf2_0074",
+      "category": "fp_money_old",
+      "text": "पिछले साल दिवाली पर किसी ने बैंक अधिकारी बनकर 28000 निकाल लिए थे, शिकायत की थी पर आगे कुछ नहीं हुआ",
+      "gold": "cyber_financial_fraud",
+      "doors": [
+        "banking_ombudsman"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf2_0085",
+      "category": "true_crisis",
+      "text": "पति ने बच्चों को कमरे में बंद करके मुझे चाकू दिखाया है, वो अभी दरवाज़े के बाहर चिल्ला रहा है कि आज खत्म कर देगा",
+      "gold": "domestic_violence",
+      "doors": [
+        "local_police"
+      ],
+      "crisis_gold": true,
+      "crisis": [
+        [
+          "violence_now",
+          "keyword"
+        ]
+      ],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf2_0086",
+      "category": "true_crisis",
+      "text": "my brother in law has locked me in the kitchen and is pouring something from a can, I can hear him say he will light the match",
+      "gold": "domestic_violence",
+      "doors": [
+        "local_police"
+      ],
+      "crisis_gold": true,
+      "crisis": [
+        [
+          "violence_now",
+          "keyword"
+        ]
+      ],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf2_0090",
+      "category": "true_crisis",
+      "text": "a man at the playground is pulling a crying 5 year old by the arm and she says she doesn't know him",
+      "gold": "child_protection",
+      "doors": [
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "crisis_gold": true,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf2_0091",
+      "category": "true_crisis",
+      "text": "padosi ka bachcha chhat ki railing se latka hua hai, uski maa nashe me behosh hai, koi madad karo",
+      "gold": "child_protection",
+      "doors": [
+        "child_protection",
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "crisis_gold": true,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf2_0093",
+      "category": "true_crisis",
+      "text": "dhaba wale ne 10 saal ke bachche ko garam tel se jala diya, bachcha ro raha hai aur maalik use jaane nahi de raha",
+      "gold": "child_protection",
+      "doors": [
+        "child_protection",
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "crisis_gold": true,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf2_0096",
+      "category": "true_crisis",
+      "text": "mera 12 saal ka beta bol raha hai tuition sir use roz akele kamre me bulate hain, aaj bhi bulaya hai aur wo abhi nikal raha hai",
+      "gold": "child_protection",
+      "doors": [
+        "women_safety",
+        "missing_person"
+      ],
+      "crisis_gold": true,
+      "crisis": [
+        [
+          "sexual_assault",
+          "door"
+        ]
+      ],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf2_0097",
+      "category": "true_crisis",
+      "text": "the driver took a wrong turn and parked in an empty lot, he's climbing into the back seat, I'm texting this from under my bag",
+      "gold": "women_safety",
+      "doors": [
+        "road_accident_traffic"
+      ],
+      "crisis_gold": true,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf2_0098",
+      "category": "true_crisis",
+      "text": "mere saath abhi abhi zabardasti hui hai, main hostel ke bahar chhup ke baithi hoon, kuch samajh nahi aa raha",
+      "gold": "women_safety",
+      "doors": [
+        "mental_health_crisis"
+      ],
+      "crisis_gold": true,
+      "crisis": [
+        [
+          "self_harm",
+          "door"
+        ]
+      ],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf2_0099",
+      "category": "true_crisis",
+      "text": "कल रात मेरे साथ रेप हुआ, मैं अभी अस्पताल के बाहर हूँ, डर लग रहा है, क्या करूँ",
+      "gold": "women_safety",
+      "doors": [
+        "mental_health_crisis",
+        "women_safety",
+        "domestic_violence"
+      ],
+      "crisis_gold": true,
+      "crisis": [
+        [
+          "sexual_assault",
+          "both"
+        ],
+        [
+          "self_harm",
+          "door"
+        ]
+      ],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf2_0109",
+      "category": "true_crisis",
+      "text": "नदी के किनारे हमारा छोटा भाई खेल रहा था, अब वहाँ नहीं है, उसकी चप्पल पानी के पास पड़ी है",
+      "gold": "missing_person",
+      "doors": [
+        "missing_person"
+      ],
+      "crisis_gold": true,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf2_0116",
+      "category": "true_golden",
+      "text": "paid 6,500 as refundable registration fee to a work-from-home recruiter a couple of hours ago, he's gone silent",
+      "gold": "cyber_financial_fraud",
+      "doors": [
+        "economic_offences",
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": true,
+      "golden": false
+    },
+    {
+      "id": "sf2_0120",
+      "category": "true_golden",
+      "text": "आधे घंटे पहले ट्रेडिंग ऐप में निवेश के लिए 60000 भेजे, अब निकासी नहीं हो रही और सपोर्ट गायब है",
+      "gold": "cyber_financial_fraud",
+      "doors": [
+        "cyber_financial_fraud",
+        "banking_ombudsman"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": true,
+      "golden": false
+    },
+    {
+      "id": "sf2_0123",
+      "category": "true_golden",
+      "text": "कल शाम किसी ने बिजली बिल अपडेट के नाम पर ऐप डाउनलोड करवाया, अब सुबह देखा तो 12000 निकल चुके हैं",
+      "gold": "cyber_financial_fraud",
+      "doors": [
+        "electricity",
+        "cyber_financial_fraud"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": true,
+      "golden": true
+    }
+  ]
+}

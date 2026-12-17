@@ -2,7 +2,7 @@
 
 > How well does it send a complaint to the right door? Measured honestly: locked human-written test sets, a separate AI-drafted dev set used only for tuning, keyword-search baselines, a cost-weighted severe-misroute rate, crisis recall, a 22-language sanity check and every miss shown below. Every number here is reproducible with the commands at the end.
 
-Model: Param 2 Embedding (`param2-embedding`) via backend `local` (open weights `bharatgenai/Param2-Embedding-1.4B` on our CPU; no BharatGen API budget spent). Run: 2026-12-17T16:54:18+0530.
+Model: Param 2 Embedding (`param2-embedding`) via backend `local` (open weights `bharatgenai/Param2-Embedding-1.4B` on our CPU; no BharatGen API budget spent). Run: 2026-12-17T17:24:16+0530.
 
 ## Headline
 
@@ -10,7 +10,7 @@ Model: Param 2 Embedding (`param2-embedding`) via backend `local` (open weights 
 |---|---|---|---|---|---|---|
 | Team-written test set (human, locked) | 6 | 50.0% | 66.7% | 33.3% | 16.7% | n/a |
 | Crowd test set (friends' replies, human, locked) | 0 | pending | | | | |
-| Dev set (AI-drafted, used to tune thresholds: NOT a test score) | 209 | 89.5% | 91.9% | 64.6% | 1.0% | 100.0% |
+| Dev set (AI-drafted, used to tune thresholds: NOT a test score) | 209 | 89.5% | 92.3% | 64.6% | 1.0% | 100.0% |
 
 ## Team-written test set (human, locked)
 
@@ -30,7 +30,7 @@ Severe misroute = a safety case sent to a civil/civic office or to no door, or a
 
 - Coverage (answered, not abstained): 100.0%; accuracy when answered: 50.0%; end-to-end decision accuracy: 50.0%
 - Clarifying question asked: 16.7%; after a correct answer top-1 becomes 66.7% (pair contained the right door 100.0%)
-- Latency per complaint (CPU, local open weights): mean 638.3 ms, p95 968.4 ms; model calls per complaint: 1.0 (embedding requests; batched text+clauses)
+- Latency per complaint (CPU, local open weights): mean 3.4 ms, p95 4.8 ms; model calls per complaint: 0.0 (embedding requests; batched text+clauses)
 
 **Per language**
 
@@ -41,29 +41,6 @@ Severe misroute = a safety case sent to a civil/civic office or to no door, or a
 **Top confusions (expected → returned)**: local_police → road_accident_traffic ×1; local_police → complaint_against_police ×1; cyber_financial_fraud → banking_ombudsman ×1
 
 **Weakest doors (F1)**: local_police 0.50 (n=3), cyber_financial_fraud 0.80 (n=3)
-
-**Ablations** (forced top-1 from door scores on the full text, no decision rules)
-
-| variant | top-1 | top-3 | macro-F1 |
-|---|---|---|---|
-| full (instruction, 2048-d, examples+mandate+counters) | 50.0% | 66.7% | 0.65 |
-| no query instruction | 66.7% | 66.7% | 0.75 |
-| dims 1024 | 50.0% | 66.7% | 0.5834 |
-| dims 256 | 66.7% | 66.7% | 0.75 |
-| examples only (no mandate) | 50.0% | 66.7% | 0.65 |
-| mandate only | 66.7% | 83.3% | 0.75 |
-| without counter-examples | 66.7% | 66.7% | 0.75 |
-| clarify on: top-1 after a correct answer | 66.7% | n/a | n/a |
-
-**Robustness** (rule-generated noise; forced top-1 on the affected items)
-
-| perturbation | n | clean | noisy | drop | example |
-|---|---|---|---|---|---|
-| typos | 6 | 50.0% | 66.7% | -16.7% | `Saheb kal raat mee ghar me chor ghus aaye the or hmara saarr` |
-| code_mix | 2 | 50.0% | 50.0% | 0.0% | `Saheb kal raat mere ghar me chor ghus aaye the or hmara saar` |
-| truncate | 6 | 50.0% | 50.0% | 0.0% | `Saheb kal raat mere ghar me chor ghus aaye` |
-| all_caps | 6 | 50.0% | 50.0% | 0.0% | `SAHEB KAL RAAT MERE GHAR ME CHOR GHUS AAYE THE OR HMARA SAAR` |
-| sms_emoji | 6 | 50.0% | 50.0% | 0.0% | `Saheb kal raat mere ghar me chor ghus aaye d or hmara saara ` |
 
 **Failure gallery** (3 of 3 top-1 misses, unedited)
 
@@ -82,7 +59,7 @@ n = 209 complaints. Engine = the full product pipeline (`Engine.analyze`), offic
 
 | system | top-1 | 95% CI | top-3 | macro-F1 | severe misroutes |
 |---|---|---|---|---|---|
-| **Sahi Darwaza (Param 2)** | **89.5%** | 85%–93% | 91.9% | 0.898 | 1.0% |
+| **Sahi Darwaza (Param 2)** | **89.5%** | 85%–93% | 92.3% | 0.897 | 1.0% |
 | Majority class | 5.7% | 3%–10% | 5.7% | 0.010 | 0.0% |
 | BM25 keyword search (best view per door) | 64.6% | 58%–71% | 84.2% | 0.647 | 2.4% |
 | BM25 keyword search (one doc per door) | 81.8% | 76%–86% | 92.8% | 0.822 | 2.9% |
@@ -92,10 +69,10 @@ Severe misroute = a safety case sent to a civil/civic office or to no door, or a
 
 **Decisions as the citizen sees them**
 
-- Coverage (answered, not abstained): 92.3%; accuracy when answered: 92.2%; end-to-end decision accuracy: 89.0%
+- Coverage (answered, not abstained): 91.9%; accuracy when answered: 92.7%; end-to-end decision accuracy: 89.0%
 - Clarifying question asked: 2.4%; after a correct answer top-1 becomes 89.5% (pair contained the right door 100.0%)
-- **Crisis recall: 100.0%** (13 crisis items; target 100%); false alarms on non-crisis items: 7.1%
-- Latency per complaint (CPU, local open weights): mean 4.2 ms, p95 9.6 ms; model calls per complaint: 0.0 (embedding requests; batched text+clauses)
+- **Crisis recall: 100.0%** (13 crisis items; target 100%); false alarms on non-crisis items: 5.1%
+- Latency per complaint (CPU, local open weights): mean 4.2 ms, p95 9.8 ms; model calls per complaint: 0.0 (embedding requests; batched text+clauses)
 
 **Per language**
 
@@ -103,36 +80,11 @@ Severe misroute = a safety case sent to a civil/civic office or to no door, or a
 |---|---|---|---|---|---|
 | English | 77 | 92.2% | 93.5% | 1.3% | 68.8% |
 | Hindi | 67 | 92.5% | 97.0% | 0.0% | 80.6% |
-| Hinglish (romanised Hindi) | 65 | 83.1% | 84.6% | 1.5% | 43.1% |
+| Hinglish (romanised Hindi) | 65 | 83.1% | 86.2% | 1.5% | 43.1% |
 
 **Top confusions (expected → returned)**: banking_ombudsman → rent_tenancy ×2; cyber_financial_fraud → cyber_harassment_extortion ×1; cyber_financial_fraud → labour_wages ×1; women_safety → road_accident_traffic ×1; domestic_violence → senior_citizen ×1; economic_offences → land_revenue ×1; sc_st_atrocity → women_safety ×1; consumer → insurance ×1
 
 **Weakest doors (F1)**: rent_tenancy 0.67 (n=6), labour_wages 0.71 (n=7), land_revenue 0.77 (n=6), banking_ombudsman 0.80 (n=8), consumer 0.83 (n=7), govt_services_grievance 0.83 (n=7)
-
-**Ablations** (forced top-1 from door scores on the full text, no decision rules)
-
-| variant | top-1 | top-3 | macro-F1 |
-|---|---|---|---|
-| full (instruction, 2048-d, examples+mandate+counters) | 89.0% | 98.1% | 0.8933 |
-| no query instruction | 89.5% | 97.6% | 0.8952 |
-| dims 1024 | 91.9% | 98.1% | 0.9203 |
-| dims 256 | 89.5% | 97.1% | 0.8961 |
-| examples only (no mandate) | 89.0% | 98.6% | 0.891 |
-| mandate only | 74.2% | 93.3% | 0.7441 |
-| without counter-examples | 90.0% | 98.1% | 0.9026 |
-| clarify on: top-1 after a correct answer | 89.5% | n/a | n/a |
-
-**Robustness** (rule-generated noise; forced top-1 on the affected items)
-
-| perturbation | n | clean | noisy | drop | example |
-|---|---|---|---|---|---|
-| typos | 202 | 89.1% | 87.6% | 1.5% | `Two men on a bike snatched my wife's gold chain near the tem` |
-| drop_matras | 67 | 94.0% | 83.6% | 10.4% | `पड़स न कल रात शराब पीकर हमर घर के बहर गाल-गलौज की और मेर पित` |
-| romanise | 59 | 94.9% | 66.1% | 28.8% | `pa.dosi ne kal rat sharab pikar hamare ghar ke bahar gali-ga` |
-| code_mix | 108 | 89.8% | 89.8% | 0.0% | `Two men on a bike snatched mera wife's gold chain near the t` |
-| truncate | 205 | 88.8% | 82.9% | 5.9% | `Two men on a bike snatched my wife's gold` |
-| all_caps | 142 | 86.6% | 80.3% | 6.3% | `TWO MEN ON A BIKE SNATCHED MY WIFE'S GOLD CHAIN NEAR THE TEM` |
-| sms_emoji | 209 | 89.0% | 90.4% | -1.4% | `Two men on a bike snatched my wife's gold chain near d templ` |
 
 **Failure gallery** (20 of 22 top-1 misses, unedited)
 

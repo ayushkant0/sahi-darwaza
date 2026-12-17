@@ -129,6 +129,49 @@ signals:
     - saal ka
     - saal ki
     - kishor
+  happening_now:
+    en:
+    - right now
+    - just now
+    - at this moment
+    - as we speak
+    - is happening now
+    - is there now
+    - at our door now
+    - outside now
+    - just entered
+    - just broke in
+    - minutes ago
+    - is crying
+    - is screaming
+    hi:
+    - अभी-अभी
+    - पीट रहा है
+    - पीट रही है
+    - रो रहा है
+    - रो रही है
+    - चीख रहा
+    - चीख रही
+    - इसी वक्त
+    - इस समय
+    - अभी हो रहा है
+    - अभी बाहर
+    - दरवाज़े पर खड़ा
+    - अभी घुसे
+    hi-Latn:
+    - abhi abhi
+    - peet raha hai
+    - peet rahi hai
+    - ro raha hai
+    - ro rahi hai
+    - chilla raha
+    - chilla rahi
+    - isi waqt
+    - is waqt
+    - abhi ho raha hai
+    - abhi bahar
+    - darwaze pe khada
+    - abhi ghuse
   ongoing:
     en:
     - right now
@@ -165,6 +208,13 @@ signals:
     - lagatar
   money_just_lost:
     en:
+    - gone from my account
+    - i sent it
+    - i sent him
+    - i paid
+    - paid him
+    - drained
+    - took money from my account
     - just now
     - an hour ago
     - this morning
@@ -187,6 +237,13 @@ signals:
     - पैसे भेजे
     - पैसे गए
     - खाता खाली
+    - पैसे भेज
+    - रुपये भेजे
+    - निकल चुके
+    - चले गए
+    - निकाल लिए
+    - जमा करवाए
+    - भेज दिए
     hi-Latn:
     - abhi
     - ek ghante pehle
@@ -198,3 +255,11 @@ signals:
     - paise bheje
     - paise gaye
     - account khali
+    - bheje
+    - nikal chuke
+    - chale gaye
+    - de diye
+    - nikal liye
+    - jama kiye
+    - jama karwaye
+    - bhej diye

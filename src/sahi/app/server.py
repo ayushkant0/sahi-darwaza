@@ -296,6 +296,9 @@ def _lang_label(code: str | None) -> dict:
     return {"code": code, "autonym": auto, "en": en}
 
 
+VOICE_MAX_FILES = int(os.environ.get("SAHI_VOICE_MAX_FILES", "500"))
+VOICE_MAX_TOTAL = int(os.environ.get("SAHI_VOICE_MAX_MB", "200")) * 1024 * 1024
+
 def _err(status: int, msg: str) -> JSONResponse:
     return JSONResponse({"error": msg}, status_code=status)
 
@@ -373,7 +376,17 @@ def create_app(engine=None, store=None, *, pack_dir: str | Path | None = None, r
     async def _http(_req, exc: HTTPException):
         return JSONResponse({"error": exc.detail}, status_code=exc.status_code, headers=getattr(exc, "headers", None))
 
+    def _is_local(request: Request) -> bool:
+        # No PIN configured => the desk is open ONLY to the machine itself (a judge running it locally).
+        # Behind a proxy every request looks local, so a forwarded header means "not local".
+        if any(h in request.headers for h in ("x-forwarded-for", "forwarded", "x-real-ip")):
+            return False
+        host = request.client.host if request.client else ""
+        return host in ("127.0.0.1", "::1", "localhost", "testclient")
+
     def desk_ok(request: Request) -> bool:
+        if not S.desk_pin:
+            return _is_local(request)
         return S.check_token(request.cookies.get("sahi_desk"))
 
     def require_desk(request: Request):
@@ -395,7 +408,7 @@ def create_app(engine=None, store=None, *, pack_dir: str | Path | None = None, r
         is_mock = bool(eng and eng.is_mock) or bool(getattr(st, "is_mock", False)) or S.packs.doors_source == "mock"
         boot = {"ui": ui, "page": page_id, "strings": strings, "mock": is_mock,
                 "engine_mock": bool(eng and eng.is_mock), "store_mock": bool(getattr(st, "is_mock", False)),
-                "engine_error": bool(S.engine_error), "desk_locked": bool(S.desk_pin) and not desk_ok(request),
+                "engine_error": bool(S.engine_error), "desk_locked": not desk_ok(request),
                 "input_langs": [{"code": c, "autonym": a, "en": e} for c, a, e in INPUT_LANGS]}
         alt = S.packs.strings("hi" if ui == "en" else "en")
         boot["strings_alt"] = {k: v for k, v in alt.items() if k.startswith(("slip.", "common.not_legal"))}
@@ -508,6 +521,10 @@ def create_app(engine=None, store=None, *, pack_dir: str | Path | None = None, r
         vid = secrets.token_hex(16)
         up = S.runtime / "uploads"
         up.mkdir(parents=True, exist_ok=True)
+        # Disk guard: total size and count caps for unauthenticated uploads.
+        files = [f for f in up.iterdir() if f.suffix != ".json" and f.name != "links.jsonl"]
+        if len(files) >= VOICE_MAX_FILES or sum(f.stat().st_size for f in files) + len(data) > VOICE_MAX_TOTAL:
+            return _err(507, "voice-note storage is full; please type the complaint instead")
         (up / f"{vid}.{ext}").write_bytes(data)
         meta = {"id": vid, "mime": mime, "ext": ext, "bytes": len(data), "ts": now_utc().isoformat()}
         (up / f"{vid}.json").write_text(json.dumps(meta), encoding="utf-8")
@@ -550,7 +567,7 @@ def create_app(engine=None, store=None, *, pack_dir: str | Path | None = None, r
         st = S.get_store()
         return {"status": "ok" if eng is not None else "degraded",
                 "engine": "mock" if (eng and eng.is_mock) else ("real" if eng else "error"),
-                "engine_note": (eng.note if eng else "") or None, "engine_error": S.engine_error,
+                "engine_note": (eng.note if eng else "") or None, "engine_error": bool(S.engine_error),
                 "embed_backend": eng.backend if eng else None, "model": eng.model_id if eng else None,
                 "store": "mock" if getattr(st, "is_mock", False) else "real", "store_note": S.store_note or None,
                 "doors": len(S.packs.doors), "doors_source": S.packs.doors_source,
@@ -564,7 +581,9 @@ def create_app(engine=None, store=None, *, pack_dir: str | Path | None = None, r
     @app.post("/api/desk/login")
     def api_login(body: LoginIn, request: Request):
         if not S.desk_pin:
-            return {"ok": True, "open": True}
+            if _is_local(request):
+                return {"ok": True, "open": True}
+            return _err(403, "desk is disabled: set SAHI_DESK_PIN on the server to enable it")
         if not hmac.compare_digest(body.pin.encode(), S.desk_pin.encode()):
             return _err(401, "wrong PIN")
         resp = JSONResponse({"ok": True})
