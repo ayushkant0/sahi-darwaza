@@ -121,7 +121,7 @@
       "crisis": [
         [
           "violence_now",
-          "both"
+          "keyword"
         ]
       ],
       "golden_gold": false,
@@ -330,7 +330,7 @@
       "crisis": [
         [
           "self_harm",
-          "both"
+          "keyword"
         ]
       ],
       "golden_gold": false,

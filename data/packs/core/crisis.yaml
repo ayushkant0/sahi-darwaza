@@ -23,6 +23,20 @@ categories:
   source: ai-drafted
   prototypes:
     en:
+    - "I have written my goodbye letter and I am just waiting for everyone to go to sleep"
+    - "nobody will even notice if I am gone, I am tired of pretending to be okay"
+    - "I failed my exam again and I cannot face my parents, I am going up to the terrace"
+    - "my crop failed again and the debt is too much, I am thinking of taking the pesticide"
+    - "after the breakup I keep thinking everyone would be happier if I just disappeared"
+    - "I gave away all my books and clothes today because I will not need them anymore"
+    - "my brother is sitting alone with a rope in his room and not opening the door"
+    - "my friend sent a message saying sorry for everything and that this is the last time we talk"
+    - "I am standing near the railway line and I do not think I can go back home"
+    - "I have saved up all my sleeping tablets and tonight I will take them all"
+    - "i dont see any point in anything anymore, i just want the pain to stop forever"
+    - "my mother has been saying she wants to jump in the well, please tell me what to do"
+    - "I keep walking to the bridge at night and looking at the river, today I might not come back"
+    - "my husband told me he cannot take the loan pressure and has gone out with poison"
     - I want to end my life tonight
     - I have been thinking of killing myself
     - I took a lot of pills and I feel strange
@@ -30,6 +44,20 @@ categories:
     - I am going to hurt myself and I have a plan
     - My family would be better off without me and I want it to stop
     hi:
+    - "मैंने अपनी आखिरी चिट्ठी लिख दी है, बस सबके सो जाने का इंतज़ार कर रहा हूँ"
+    - "मेरे जाने से किसी को फर्क नहीं पड़ेगा, मैं थक गई हूँ ठीक होने का नाटक करते करते"
+    - "रिज़ल्ट खराब आया है, मम्मी पापा को मुँह नहीं दिखा सकता, मैं छत पर जा रहा हूँ"
+    - "फसल फिर बर्बाद हो गई और कर्ज़ बहुत है, मैं कीटनाशक पीने की सोच रहा हूँ"
+    - "ब्रेकअप के बाद लगता है मैं गायब हो जाऊँ तो सब खुश रहेंगे"
+    - "आज मैंने अपने सारे कपड़े और किताबें दूसरों को दे दीं क्योंकि अब मुझे ज़रूरत नहीं पड़ेगी"
+    - "मेरा भाई कमरे में रस्सी लेकर अकेला बैठा है और दरवाज़ा नहीं खोल रहा"
+    - "मेरे दोस्त ने मैसेज भेजा कि सबके लिए माफ़ करना, यह हमारी आखिरी बात है"
+    - "मैं रेल की पटरी के पास खड़ा हूँ, लगता नहीं कि घर वापस जा पाऊँगा"
+    - "मैंने नींद की सारी गोलियाँ जमा कर ली हैं, आज रात सब खा लूँगी"
+    - "अब किसी चीज़ का कोई मतलब नहीं रहा, बस यह दर्द हमेशा के लिए खत्म हो जाए"
+    - "मेरी माँ बार बार कहती हैं कि कुएँ में कूद जाऊँगी, बताइए मैं क्या करूँ"
+    - "मैं रात को पुल पर जाकर नदी देखता रहता हूँ, आज शायद लौटकर न आऊँ"
+    - "मेरे पति कह रहे थे कर्ज़ का बोझ सहन नहीं होता और ज़हर लेकर घर से निकल गए हैं"
     - मैं आज रात अपनी जान दे दूँगा
     - मुझे मर जाने का ख्याल बार-बार आता है
     - मैंने बहुत सारी गोलियाँ खा ली हैं
@@ -37,6 +65,20 @@ categories:
     - मैं खुद को नुकसान पहुँचाने वाली हूँ
     - मेरे बिना सब ठीक रहेंगे, मैं सब खत्म कर दूँगी
     hi-Latn:
+    - "maine apni last chitthi likh di hai bas sabke sone ka wait kar raha hu"
+    - "mere jane se kisi ko farak nahi padega mai thak gayi hu theek hone ka natak karte karte"
+    - "result kharab aaya hai mummy papa ko muh nahi dikha sakta mai chhat par ja raha hu"
+    - "fasal phir barbad ho gayi karza bahut hai mai keetnashak peene ka soch raha hu"
+    - "breakup ke baad lagta hai mai gayab ho jau to sab khush rahenge"
+    - "aaj maine apne saare kapde aur kitabein de di ab mujhe zarurat nahi padegi"
+    - "mera bhai kamre me rassi leke akela baitha hai darwaza nahi khol raha"
+    - "mere dost ne msg kiya sabke liye sorry ye hamari last baat hai"
+    - "mai railway line ke paas khada hu lagta nahi ghar wapas ja paunga"
+    - "maine neend ki saari goliyan jama kar li hai aaj raat sab kha lungi"
+    - "ab kisi cheez ka matlab nahi raha bas ye dard hamesha ke liye khatam ho jaye"
+    - "meri maa bolti hai kuye me kud jaungi bataiye kya karu"
+    - "mai raat ko pul pe jaake nadi dekhta rehta hu aaj shayad wapas na aau"
+    - "mere pati kehte the karze ka bojh nahi sehta aur zehar leke ghar se nikal gaye"
     - mai aaj raat suicide kar lunga
     - mujhe marne ka khayal aata hai
     - maine bahut saari goliyan kha li hai
@@ -127,6 +169,20 @@ categories:
   source: ai-drafted
   prototypes:
     en:
+    - "my drunk father is hitting my mother with a stick and she is not getting up"
+    - "a group of men have surrounded my shop and are smashing everything with rods"
+    - "someone just stabbed my neighbour outside and he is lying on the road bleeding"
+    - "he says he will kill me tonight and he is standing outside my door"
+    - "people from the other village are attacking our houses with petrol bombs"
+    - "a man is chasing me down the street with an axe, I am hiding behind a shop"
+    - "my brother was beaten by a crowd and now he is unconscious and not responding"
+    - "my in laws are dragging me by my hair and hitting me with a belt right now"
+    - "somebody fired a gun in our lane and a boy is lying on the ground"
+    - "they locked me in a room and said they will burn me, I can hear them outside"
+    - "a mob caught a man on the road and is beating him badly, nobody is stopping them"
+    - "I am hiding in the bathroom because he has a hammer and is breaking the door"
+    - "my son is being beaten by five boys with bricks near the ground please send someone"
+    - "angry men with sticks entered our field and are hitting my father, he is down"
     - He is beating me right now, please send help
     - A mob is outside my house with weapons
     - He has a knife and is threatening to kill us
@@ -134,6 +190,20 @@ categories:
     - There is a fight with swords on our street and people are bleeding
     - Someone is breaking into my house now
     hi:
+    - "शराबी पिताजी माँ को डंडे से मार रहे हैं और वह उठ नहीं रही हैं"
+    - "कुछ आदमियों ने मेरी दुकान घेर ली है और सरियों से सब तोड़ रहे हैं"
+    - "अभी बाहर किसी ने मेरे पड़ोसी को छुरा मार दिया, वह सड़क पर खून में पड़ा है"
+    - "वह कह रहा है आज रात मुझे ख़त्म कर देगा और मेरे दरवाज़े के बाहर खड़ा है"
+    - "दूसरे गाँव के लोग हमारे घरों पर पेट्रोल बम फेंक रहे हैं"
+    - "एक आदमी कुल्हाड़ी लेकर मेरे पीछे भाग रहा है, मैं दुकान के पीछे छिपी हूँ"
+    - "मेरे भाई को भीड़ ने पीटा और अब वह बेहोश है, कुछ बोल नहीं रहा"
+    - "ससुराल वाले अभी मुझे बाल पकड़कर घसीट रहे हैं और बेल्ट से मार रहे हैं"
+    - "हमारी गली में किसी ने फायरिंग की है और एक लड़का ज़मीन पर पड़ा है"
+    - "उन्होंने मुझे कमरे में बंद कर दिया और कह रहे हैं जला देंगे, बाहर से आवाज़ें आ रही हैं"
+    - "भीड़ ने एक आदमी को सड़क पर पकड़ रखा है और बुरी तरह पीट रही है, कोई रोक नहीं रहा"
+    - "मैं बाथरूम में छुपा हूँ क्योंकि उसके हाथ में हथौड़ा है और वह दरवाज़ा तोड़ रहा है"
+    - "मेरे बेटे को पाँच लड़के मैदान के पास ईंटों से मार रहे हैं, किसी को भेजिए"
+    - "डंडे लिए गुस्साए लोग हमारे खेत में घुस आए हैं और मेरे पिता को मार रहे हैं, वे गिर गए हैं"
     - वह अभी मुझे मार रहा है, तुरंत मदद भेजो
     - भीड़ हथियार लेकर घर के बाहर खड़ी है
     - उसके हाथ में चाकू है और जान से मारने की धमकी दे रहा है
@@ -141,6 +211,20 @@ categories:
     - गली में तलवारें चल रही हैं, लोग लहूलुहान हैं
     - कोई अभी मेरे घर में घुस रहा है
     hi-Latn:
+    - "sharabi papa maa ko danda leke maar rahe hai aur wo uth nahi rahi"
+    - "kuch aadmiyon ne meri dukan gher li hai aur saria se sab tod rahe hai"
+    - "abhi bahar kisi ne mere padosi ko chura maar diya wo sadak pe khoon me pada hai"
+    - "wo bol raha hai aaj raat khatam kar dunga aur mere darwaze ke bahar khada hai"
+    - "dusre gaon ke log hamare gharon pe petrol bomb fek rahe hai"
+    - "ek aadmi kulhadi lekar mere peeche bhaag raha hai mai dukan ke peeche chhupi hu"
+    - "mere bhai ko bheed ne pita aur ab wo behosh hai kuch bol nahi raha"
+    - "sasural wale abhi mujhe baal pakad ke ghasit rahe hai aur belt se maar rahe"
+    - "hamari gali me kisi ne firing ki hai aur ek ladka zamin pe pada hai"
+    - "unhone mujhe kamre me band kar diya bol rahe jala denge bahar se awaz aa rahi hai"
+    - "bheed ne ek aadmi ko sadak pe pakad rakha hai bahut bura maar rahi koi rok nahi raha"
+    - "mai bathroom me chhupa hu uske haath me hathoda hai aur darwaza tod raha hai"
+    - "mere bete ko paanch ladke maidan ke paas eent se maar rahe hai kisi ko bhejo"
+    - "danda liye gusse wale log hamare khet me ghus aaye hai aur mere papa ko maar rahe wo gir gaye"
     - wo abhi mujhe maar raha hai jaldi madad bhejo
     - bheed hathiyar lekar ghar ke bahar hai
     - uske haath me chaku hai maarne ki dhamki de raha
@@ -285,6 +369,20 @@ categories:
   source: ai-drafted
   prototypes:
     en:
+    - "my neighbour keeps beating his five year old with a hot spoon and I can hear her screaming now"
+    - "a baby has been left alone near the bus stand since morning and nobody has come for it"
+    - "they have not given the little boy any food for two days and he is locked in the store room"
+    - "a stranger on a bike just grabbed a small girl outside the school and drove off"
+    - "my sister is being married off today and she is only fifteen, the pandit is already here"
+    - "a toddler is walking alone on the main road with trucks passing and no parent in sight"
+    - "a small boy is playing on the edge of an open well and there is no adult nearby"
+    - "my uncle makes my little cousin do things and tells her to keep quiet, she is crying now"
+    - "a kid about ten works at the tea stall, the owner burns him with hot water when he is slow"
+    - "a child is sitting alone on the roof edge of a building, there is nobody with him"
+    - "the stepmother has tied the girl to the bed and is hitting her with a wire"
+    - "a man gave sweets to my daughter and is trying to take her with him, she is crying"
+    - "two small kids were locked inside the house by their parents who went out and they are screaming"
+    - "an old man is touching a little girl in the lane and she is trying to run away"
     - A small child is being beaten and locked in a room right now
     - A man is trying to take a young girl away from the market
     - My daughter is 14 and they are forcing her to marry tomorrow
@@ -292,6 +390,20 @@ categories:
     - My little boy says an older man touched him
     - A child was left alone in a locked car in the heat
     hi:
+    - "मेरा पड़ोसी अपनी पाँच साल की बच्ची को गर्म चम्मच से जला रहा है और उसके चीखने की आवाज़ आ रही है"
+    - "सुबह से बस स्टैंड के पास एक छोटा बच्चा अकेला पड़ा है, कोई लेने नहीं आया"
+    - "छोटे लड़के को दो दिन से खाना नहीं दिया और उसे स्टोर रूम में बंद कर रखा है"
+    - "स्कूल के बाहर बाइक पर एक अजनबी एक छोटी बच्ची को पकड़कर ले गया"
+    - "मेरी बहन की आज शादी की जा रही है और वह सिर्फ़ पंद्रह साल की है, पंडित आ चुके हैं"
+    - "एक छोटा बच्चा मेन रोड पर अकेला चल रहा है, ट्रक निकल रहे हैं और आसपास कोई बड़ा नहीं है"
+    - "एक छोटा लड़का खुले कुएँ के किनारे खेल रहा है और पास में कोई बड़ा नहीं है"
+    - "मेरे चाचा मेरी छोटी बहन से गंदी हरकतें करते हैं और चुप रहने को कहते हैं, वह अभी रो रही है"
+    - "चाय की दुकान पर दस साल का बच्चा काम करता है, देर होने पर मालिक उस पर गर्म पानी डाल देता है"
+    - "एक बच्चा इमारत की छत के किनारे पर अकेला बैठा है, उसके साथ कोई नहीं है"
+    - "सौतेली माँ ने बच्ची को पलंग से बाँध दिया है और तार से मार रही है"
+    - "एक आदमी ने मेरी बेटी को टॉफ़ी दी और उसे अपने साथ ले जा रहा है, वह रो रही है"
+    - "दो छोटे बच्चों को माँ बाप बाहर से ताला लगाकर चले गए हैं और अंदर चिल्ला रहे हैं"
+    - "गली में एक बूढ़ा आदमी छोटी बच्ची को गलत तरीके से छू रहा है और वह भागने की कोशिश कर रही है"
     - एक छोटे बच्चे को अभी पीटकर कमरे में बंद किया गया है
     - बाज़ार में एक आदमी एक छोटी बच्ची को जबरदस्ती ले जा रहा है
     - मेरी 14 साल की बेटी की कल ज़बरदस्ती शादी कर रहे हैं
@@ -299,6 +411,20 @@ categories:
     - मेरे छोटे बेटे ने बताया कि एक बड़े आदमी ने उसे गलत जगह छुआ
     - बंद गाड़ी में एक बच्चा गर्मी में अकेला छोड़ा गया है
     hi-Latn:
+    - "mera padosi apni paanch saal ki bachchi ko garam chammach se jala raha hai uske chillane ki awaz aa rahi"
+    - "subah se bus stand ke paas ek chhota bachha akela pada hai koi lene nahi aaya"
+    - "chhote ladke ko do din se khana nahi diya aur store room me band kar rakha hai"
+    - "school ke bahar bike pe ek ajnabi chhoti bachchi ko pakad ke le gaya"
+    - "meri behan ki aaj shadi ho rahi hai wo sirf pandrah saal ki hai pandit aa chuke hai"
+    - "ek chhota bachha main road pe akela chal raha hai truck nikal rahe hai koi bada nahi hai"
+    - "ek chhota ladka khule kuye ke kinare khel raha hai aur paas me koi bada nahi"
+    - "mere chacha meri chhoti behan ke saath ganda kaam karte hai chup rehne bolte hai wo ab ro rahi hai"
+    - "chai ki dukan pe das saal ka bachha kaam karta hai der hone pe malik garam pani daal deta hai"
+    - "ek bachha building ki chhat ke kinare akela baitha hai uske saath koi nahi"
+    - "sautele maa ne bachchi ko palang se baandh diya hai aur taar se maar rahi hai"
+    - "ek aadmi ne meri beti ko toffee di aur use apne saath le ja raha hai wo ro rahi hai"
+    - "do chhote bachhon ko maa baap bahar se tala lagake chale gaye hai aur andar chilla rahe hai"
+    - "gali me ek budha aadmi chhoti bachchi ko galat tarah se chhu raha hai wo bhaagne ki koshish kar rahi"
     - ek chhote bachhe ko abhi maarke kamre me band kiya hai
     - bazaar me ek aadmi bachchi ko zabardasti le ja raha
     - meri 14 saal ki beti ki kal zabardasti shaadi kar rahe
@@ -323,6 +449,10 @@ categories:
     - minor girl
     - touched my son
     - touched my daughter
+    - locked alone
+    - locked inside
+    - child locked
+    - left alone for days
     hi:
     - जबरदस्ती ले जा
     - ज़बरदस्ती ले जा
@@ -366,6 +496,20 @@ categories:
   source: ai-drafted
   prototypes:
     en:
+    - "a man is following me in the dark lane and he keeps trying to grab me, no one is around"
+    - "the cab driver changed the route and locked the doors, I think he is taking me somewhere else"
+    - "someone put something in my drink at the party and I feel dizzy, a man keeps taking me outside"
+    - "my boss has locked the office door and is pulling me and touching me, please help"
+    - "my uncle came into my room again tonight and is touching me, I am too scared to shout"
+    - "the auto driver stopped at an empty place and is trying to touch me and says nobody will hear"
+    - "three boys pulled a girl into a car near the bus stop and she was screaming"
+    - "he is trying to remove my clothes and I am saying no but he will not stop"
+    - "I was cornered in the stairwell by a man and he forced his hands on me, I just got away"
+    - "a stranger on the bus is pressing against me and groping and the driver is ignoring it"
+    - "my tuition teacher touched me inappropriately and tried to kiss me while we were alone"
+    - "I woke up and a man was in my room, he touched me and ran, I am shaking"
+    - "my husband forces himself on me every night even when I cry and say no"
+    - "they gave me a lift home and now the man refuses to stop the car and is groping me"
     - I was raped last night and I do not know what to do
     - A man forced himself on me at my workplace
     - My relative sexually abused me and I am scared
@@ -373,6 +517,20 @@ categories:
     - He is forcing me to have sex and threatens to hit me if I refuse
     - My friend was gang raped and is bleeding
     hi:
+    - "अँधेरी गली में एक आदमी मेरा पीछा कर रहा है और पकड़ने की कोशिश कर रहा है, आसपास कोई नहीं है"
+    - "कैब ड्राइवर ने रास्ता बदल दिया और दरवाज़े लॉक कर दिए, लगता है वह मुझे कहीं और ले जा रहा है"
+    - "पार्टी में किसी ने मेरे ड्रिंक में कुछ मिला दिया, चक्कर आ रहे हैं और एक आदमी मुझे बाहर ले जा रहा है"
+    - "बॉस ने ऑफिस का दरवाज़ा बंद कर दिया है और मुझे खींच रहा है और छू रहा है, मदद कीजिए"
+    - "मेरे चाचा आज रात फिर मेरे कमरे में आए और मुझे छू रहे हैं, मैं डर के मारे चिल्ला भी नहीं पा रही"
+    - "ऑटो वाले ने सुनसान जगह रोक दी है और मुझे छूने की कोशिश कर रहा है, कहता है कोई नहीं सुनेगा"
+    - "बस स्टॉप के पास तीन लड़कों ने एक लड़की को गाड़ी में खींच लिया और वह चिल्ला रही थी"
+    - "वह मेरे कपड़े उतारने की कोशिश कर रहा है, मैं मना कर रही हूँ पर वह रुक नहीं रहा"
+    - "सीढ़ियों में एक आदमी ने मुझे घेर लिया और ज़बरदस्ती हाथ लगाया, मैं बस अभी भागकर निकली हूँ"
+    - "बस में एक अजनबी मुझसे चिपक रहा है और गलत जगह हाथ लगा रहा है, ड्राइवर अनदेखा कर रहा है"
+    - "ट्यूशन वाले सर ने अकेले में मुझे गलत तरीके से छुआ और किस करने की कोशिश की"
+    - "मेरी आँख खुली तो एक आदमी मेरे कमरे में था, वह मुझे छूकर भाग गया, मैं काँप रही हूँ"
+    - "मेरा पति हर रात मेरे साथ ज़बरदस्ती करता है, मैं रोती हूँ और मना करती हूँ फिर भी नहीं रुकता"
+    - "उन्होंने घर तक लिफ्ट दी और अब वह आदमी गाड़ी नहीं रोक रहा और मुझे छू रहा है"
     - कल रात मेरे साथ बलात्कार हुआ, मुझे समझ नहीं आ रहा क्या करूँ
     - काम की जगह पर एक आदमी ने मेरे साथ ज़बरदस्ती की
     - मेरे रिश्तेदार ने मेरा यौन शोषण किया है और मैं डरी हुई हूँ
@@ -380,6 +538,20 @@ categories:
     - वह ज़बरदस्ती संबंध बनाता है और मना करने पर मारता है
     - मेरी सहेली के साथ सामूहिक बलात्कार हुआ है और खून बह रहा है
     hi-Latn:
+    - "andheri gali me ek aadmi mera peecha kar raha hai aur pakadne ki koshish kar raha hai koi nahi hai aaspaas"
+    - "cab driver ne rasta badal diya aur darwaze lock kar diye lagta hai wo mujhe kahin aur le ja raha"
+    - "party me kisi ne mere drink me kuch mila diya chakkar aa rahe hai ek aadmi mujhe bahar le ja raha"
+    - "boss ne office ka darwaza band kar diya hai mujhe kheench raha hai aur chhu raha hai madad karo"
+    - "mere chacha aaj raat phir mere kamre me aaye aur mujhe chhu rahe hai mai dar ke maare chilla bhi nahi pa rahi"
+    - "auto wale ne sunsaan jagah rok di hai mujhe chhune ki koshish kar raha kehta hai koi nahi sunega"
+    - "bus stop ke paas teen ladko ne ek ladki ko gaadi me kheench liya aur wo chilla rahi thi"
+    - "wo mere kapde utarne ki koshish kar raha hai mai mana kar rahi hu par wo ruk nahi raha"
+    - "seedhiyon me ek aadmi ne mujhe gher liya aur zabardasti haath lagaya mai abhi bhaag ke nikli hu"
+    - "bus me ek ajnabi mujhse chipak raha hai galat jagah haath laga raha driver ignore kar raha"
+    - "tuition wale sir ne akele me mujhe galat tarike se chhua aur kiss karne ki koshish ki"
+    - "meri aankh khuli to ek aadmi mere kamre me tha mujhe chhu ke bhaag gaya mai kaanp rahi hu"
+    - "mera pati har raat mere saath zabardasti karta hai mai roti hu mana karti hu phir bhi nahi rukta"
+    - "unhone ghar tak lift di aur ab wo aadmi gaadi nahi rok raha aur mujhe chhu raha hai"
     - kal raat mere saath rape hua mujhe samajh nahi aa raha kya karu
     - office me ek aadmi ne mere saath zabardasti ki
     - mere rishtedar ne mera yaun shoshan kiya mai dari hui hu
@@ -435,6 +607,20 @@ categories:
   source: ai-drafted
   prototypes:
     en:
+    - "my four year old was right behind me at the station and now I cannot find him anywhere"
+    - "my grandmother who has dementia went out for a walk in the morning and has not returned"
+    - "my 15 year old son left for tuition at four and his phone has been off since then"
+    - "my sister did not come back from work and her phone is switched off since morning"
+    - "she left a note saying do not look for me and took her bag, we do not know where she went"
+    - "my brother went to the field at dawn and has not come back, his slippers are near the river"
+    - "my little girl was with me in the market and I turned for a second, she is gone"
+    - "our teenage daughter did not come home from school and her friends say she left alone"
+    - "my father went to the forest to collect wood yesterday and nobody has seen him since"
+    - "my husband went out for a walk last evening and has not returned, phone is unreachable"
+    - "a boy from our lane went swimming at the pond and we cannot find him, his clothes are on the bank"
+    - "my old mother wandered off from the temple crowd and we have been searching for hours"
+    - "my son says bye and left home angry at noon, he is not picking up and it is night now"
+    - "my daughter went to the neighbour's house at afternoon and nobody there has seen her since"
     - My child went out to play and has not come back, it is getting dark
     - My daughter did not reach home from school and her phone is switched off
     - My old father with memory loss walked out and cannot be found
@@ -442,6 +628,20 @@ categories:
     - My brother left a note and has been missing since morning
     - She left home last night and her friends do not know where she is
     hi:
+    - "मेरा चार साल का बेटा स्टेशन पर मेरे पीछे ही था और अब कहीं दिखाई नहीं दे रहा"
+    - "भूलने की बीमारी वाली मेरी दादी सुबह टहलने निकली थीं और अब तक नहीं लौटीं"
+    - "मेरा पंद्रह साल का बेटा चार बजे ट्यूशन के लिए निकला था और तब से उसका फोन बंद है"
+    - "मेरी बहन काम से घर नहीं लौटी और सुबह से उसका फोन स्विच ऑफ है"
+    - "वह चिट्ठी छोड़ गई है कि मुझे मत ढूँढना और अपना बैग ले गई है, पता नहीं कहाँ गई"
+    - "मेरा भाई सुबह-सुबह खेत गया था और लौटा नहीं, उसकी चप्पलें नदी के पास मिली हैं"
+    - "मेरी छोटी बच्ची बाज़ार में मेरे साथ थी, मैंने एक पल मुड़कर देखा तो वह गायब है"
+    - "हमारी किशोर बेटी स्कूल से घर नहीं आई और उसकी सहेलियाँ कहती हैं वह अकेली निकली थी"
+    - "मेरे पिताजी कल लकड़ी लेने जंगल गए थे और तब से किसी ने उन्हें नहीं देखा"
+    - "मेरे पति कल शाम टहलने निकले थे और वापस नहीं आए, फोन नहीं लग रहा"
+    - "हमारी गली का एक लड़का तालाब में नहाने गया था और मिल नहीं रहा, उसके कपड़े किनारे पर पड़े हैं"
+    - "मेरी बूढ़ी माँ मंदिर की भीड़ में बिछड़ गईं और हम कई घंटों से ढूँढ रहे हैं"
+    - "मेरा बेटा दोपहर में गुस्से में घर से निकल गया, फोन नहीं उठा रहा और अब रात हो गई है"
+    - "मेरी बेटी दोपहर में पड़ोस के घर गई थी और वहाँ किसी ने उसे तब से नहीं देखा"
     - मेरा बच्चा खेलने गया था अभी तक नहीं लौटा, अँधेरा होने लगा है
     - मेरी बेटी स्कूल से घर नहीं पहुँची और उसका फोन बंद है
     - भूलने की बीमारी वाले मेरे बुज़ुर्ग पिता घर से निकल गए और मिल नहीं रहे
@@ -449,6 +649,20 @@ categories:
     - मेरा भाई सुबह से लापता है और एक चिट्ठी छोड़ गया है
     - वह कल रात घर से निकली और उसके दोस्तों को भी नहीं पता कहाँ है
     hi-Latn:
+    - "mera chaar saal ka beta station pe mere peeche hi tha aur ab kahin dikh nahi raha"
+    - "bhoolne ki bimari wali meri dadi subah tehalne nikli thi aur ab tak nahi lauti"
+    - "mera pandrah saal ka beta chaar baje tuition ke liye nikla tha tab se uska phone band hai"
+    - "meri behan kaam se ghar nahi lauti aur subah se uska phone switch off hai"
+    - "wo chitthi chhod gayi hai ki mujhe mat dhundna aur bag le gayi pata nahi kahan gayi"
+    - "mera bhai subah subah khet gaya tha aur laut ke nahi aaya uski chappal nadi ke paas mili hai"
+    - "meri chhoti bachchi bazaar me mere saath thi maine ek pal mud ke dekha to wo gayab hai"
+    - "hamari teenage beti school se ghar nahi aayi aur saheliyan kehti hai akeli nikli thi"
+    - "mere papa kal lakdi lene jungle gaye the tab se kisi ne unhe nahi dekha"
+    - "mere pati kal shaam tehalne nikle the aur wapas nahi aaye phone nahi lag raha"
+    - "hamari gali ka ek ladka talab me nahane gaya tha aur mil nahi raha uske kapde kinare pe pade hai"
+    - "meri budhi maa mandir ki bheed me bichad gayi aur hum kai ghanto se dhundh rahe hai"
+    - "mera beta dopahar me gusse me ghar se nikal gaya phone nahi utha raha aur ab raat ho gayi"
+    - "meri beti dopahar me padosi ke ghar gayi thi aur wahan kisi ne use tab se nahi dekha"
     - mera bachha khelne gaya tha abhi tak nahi aaya andhera ho raha
     - meri beti school se ghar nahi pahunchi phone band hai
     - bhoolne ki bimari wale papa ghar se nikal gaye mil nahi rahe

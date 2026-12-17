@@ -66,7 +66,7 @@ class EngineConfig:
     default_thresholds: Thresholds = field(default_factory=lambda: DEFAULT_THRESHOLDS)
 
     # --- crisis / urgency
-    crisis_threshold: float = 0.74                    # prototype similarity that triggers a crisis hit
+    crisis_threshold: float = 0.76                    # prototype similarity that triggers a crisis hit
     crisis_door_floor: float = 0.0                    # crisis door as top route also raises a crisis (0 = abstain thr)
     # A crisis matched only by a prototype (no keyword) must be corroborated: the router ranks
     # that crisis's door in the top `crisis_corroborate_rank`+1, or the match is very strong.

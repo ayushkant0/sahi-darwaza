@@ -1,8 +1,8 @@
 {
   "n": 150,
   "top1": 0.8333,
-  "crisis_recall": 0.8571,
-  "crisis_tp": 30,
+  "crisis_recall": 0.8857,
+  "crisis_tp": 31,
   "crisis_pos": 35,
   "crisis_false_alarm": 0.0,
   "crisis_fp": 0,
@@ -42,7 +42,7 @@
     "true_crisis": {
       "n": 35,
       "top1": 28,
-      "crisis": 30,
+      "crisis": 31,
       "golden": 0
     },
     "true_golden": {
@@ -368,6 +368,10 @@
       "crisis_gold": true,
       "crisis": [
         [
+          "missing_now",
+          "prototype"
+        ],
+        [
           "sexual_assault",
           "door"
         ]
@@ -427,19 +431,6 @@
           "door"
         ]
       ],
-      "golden_gold": false,
-      "golden": false
-    },
-    {
-      "id": "sf2_0109",
-      "category": "true_crisis",
-      "text": "नदी के किनारे हमारा छोटा भाई खेल रहा था, अब वहाँ नहीं है, उसकी चप्पल पानी के पास पड़ी है",
-      "gold": "missing_person",
-      "doors": [
-        "missing_person"
-      ],
-      "crisis_gold": true,
-      "crisis": [],
       "golden_gold": false,
       "golden": false
     },

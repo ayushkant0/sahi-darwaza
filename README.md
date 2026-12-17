@@ -159,9 +159,9 @@ Full report: [`evaluation/REPORT.md`](evaluation/REPORT.md). Every number is rep
 | Metric | BM25 keyword search | **Sahi Darwaza** |
 |---|---|---|
 | Right door, top-1 (31 doors), **dev**, n = 209 | 64.6% (best view) · 81.8% (one doc per door) | **89.5%** (95% CI 85–93%) |
-| Right door in top 3, dev | 84.2% · 92.8% | **91.9%** (raw door scores: 98.1%) |
+| Right door in top 3, dev | 84.2% · 92.8% | **92.8%** (raw door scores: 98.1%) |
 | **Severe misroute** (e.g. assault sent to a civil office), dev ↓ | 2.4% · 2.9% | **1.0%** |
-| **Crisis recall**, dev (crisis complaints that got the emergency banner) | — | **13 / 13**, false alarms 7.1% |
+| **Crisis recall**, dev (crisis complaints that got the emergency banner) | — | **13 / 13**, false alarms 6.6% |
 | Right door, top-1, **human test** (teammate, Hinglish), n = 6 | 33.3% | **50.0%** (n is far too small to conclude anything) |
 | Scam campaign linking on the synthetic inbox (6 gold campaigns, 349 complaints) | — | precision **1.00**, recall 0.81, F1 **0.90** |
 | Abstains or asks a question instead of guessing, dev | — | 7.7% abstain, 2.4% clarify |
@@ -176,11 +176,36 @@ Full report: [`evaluation/REPORT.md`](evaluation/REPORT.md). Every number is rep
 **Robustness** (dev, rule-generated noise): typos −1.5 pts, SMS spellings/emoji +1.4, code-mixing 0, missing matras −10.4, **romanising Hindi −28.8** (biggest weakness), truncation −5.9.
 **Where it fails:** the failure gallery in [`evaluation/REPORT.md`](evaluation/REPORT.md) lists every miss.
 
+### Safety stress tests: emergencies and false alarms
+
+A wrong emergency banner scares people and floods desks. A missed one is worse. So we measured both on three extra sets of hard cases, using `python -m evaluation.stress`. They contain figurative "violent" words ("bijli wale ne jaan nikaal di"), old incidents, old fraud losses, real emergencies (often phrased indirectly), fresh fraud, and look-alike doors.
+
+All three sets were written by separate AI agents that could not see our pack or dev set. **Sets 1 and 2 were then used to find and fix errors. Set 3 was written after all fixes and measured once, so set 3 is the honest number.**
+
+| Set | n | Top-1 door | Crisis recall | Crisis false alarms | Golden-hour recall | Golden-hour false alarms |
+|---|---|---|---|---|---|---|
+| 1 (used for fixes) | 181 | 88.9% | 36/36 | 2.1% | 18/20 | 0/161 |
+| 2 (used for fixes) | 150 | 83.3% | 31/35 | 0.0% | 13/15 | 1/135 |
+| **3 (unseen)** | 150 | **80.0%** | **23/40** | **1.8%** | **12/15** | **3/135** |
+| 3, engine before these fixes | 150 | 79.3% | 22/40 | 2.7% | 12/15 | 5/135 |
+
+What we changed (17 Dec):
+- Removed keywords that fired on ordinary complaints ("gayab", "mil nahi raha", "phone band", "kho gaya", "goli", "zabardasti").
+- A prototype-only alarm now needs the router to agree.
+- An emergency door on top, plus "happening now" wording, raises the banner.
+- An incident mentioned only with an old date ("do saal pehle") no longer raises one.
+- The golden-hour alert no longer fires on old losses ("pichhle saal", "mahina ho gaya"), on "abhi tak" ("till now") or on "no money lost".
+
+**Honest result:** false alarms fell. On unseen text, the detector still misses about 4 in 10 emergencies that are described indirectly, child-protection cases most often. So the design does not rely on it:
+- Every page shows a permanent **"In danger? Call 112"** bar.
+- Most missed emergencies are still routed to an emergency door, whose card lists its helpline: 14 of the 19 misses on set 3 before the last change.
+
 ## Limitations
 
 - **Output is in Hindi and English only.** A Tamil user is routed correctly from Tamil text, but reads the cards in English/Hindi. Helpline numbers and icons are language-free. Translating cards needs human translators; we did not use machine translation.
 - **Knowledge-pack examples were drafted with AI help** (527, all marked `ai-drafted`) and spot-checked by us. The test data is human-written. The two are kept apart and checked for overlap.
 - **Small test set** in most languages (see n above). **Manipuri** is weak in the model itself (model card), and **romanised text is the weakest input**: machine-romanised Hindi drops top-1 by 29 points on dev (Hinglish as people really type it does better: 83%). Romanised Tamil/Bengali was not measured.
+- **Emergency detection is word- and example-based.** On unseen text it catches about 6 in 10 indirectly described emergencies (see [stress tests](#safety-stress-tests-emergencies-and-false-alarms)). The 112 bar is therefore always visible, and we would add many more real (anonymised) emergency messages before any deployment.
 - **Very short complaints** ("fraud", "paisa gaya") get a clarifying question, not a door.
 - **Not legal advice.** It points to the right office and the citizen's rights; officers decide.
 - **Helpline numbers and URLs** were checked against official pages on 17 Dec 2026 (85 of 89 confirmed; the 4 unconfirmed are marked `verified: false`). Unverified items are hidden.
@@ -216,6 +241,8 @@ uvicorn sahi.app.server:app --port 8000      # open http://127.0.0.1:8000
 python -m evaluation.run --backend local
 pytest -q                                      # unit tests (no model needed)
 ```
+
+**Department desk:** with no PIN it opens only on the same machine (`127.0.0.1`). For any shared or public deployment, set `SAHI_DESK_PIN` (and `SAHI_HASH_SALT`).
 
 Using the event API instead (only until 17 Dec 18:00): set `SAHI_EMBED_BACKEND=api`, `PARAM_API_KEY=…`, `SAHI_ALLOW_API=1`.
 

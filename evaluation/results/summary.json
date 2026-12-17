@@ -1,7 +1,7 @@
 {
   "backend": "local",
   "model": "param2-embedding",
-  "started": "2026-12-17T17:24:16+0530",
+  "started": "2026-12-17T17:33:54+0530",
   "sets": {
     "dev": {
       "n": 209,
@@ -10,6 +10,15 @@
     "team": {
       "n": 6,
       "file": "evaluation/results/team.json"
+    },
+    "in22": {
+      "files": [
+        "evaluation/results/in22_langid.json",
+        "evaluation/results/in22_retrieval.json"
+      ]
+    },
+    "linking": {
+      "file": "evaluation/results/linking.json"
     }
   },
   "engine_config": {
@@ -47,7 +56,7 @@
       "margin": 0.03,
       "abstain": 0.36
     },
-    "crisis_threshold": 0.74,
+    "crisis_threshold": 0.76,
     "crisis_door_floor": 0.0,
     "crisis_corroborate_rank": 1,
     "crisis_strong": 0.84,
@@ -258,8 +267,8 @@
   "embed_client_stats": {
     "requests": 0,
     "inputs_sent": 0,
-    "cache_hits": 1161,
+    "cache_hits": 2819,
     "cache_misses": 0
   },
-  "finished": "2026-12-17T17:24:18+0530"
+  "finished": "2026-12-17T17:34:05+0530"
 }

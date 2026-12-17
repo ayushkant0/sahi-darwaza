@@ -31,9 +31,9 @@
     "clarify_pair_contains_gold": 1.0,
     "top1_with_clarify": 0.6667,
     "latency_ms": {
-      "mean": 3.4,
-      "p50": 3.3,
-      "p95": 4.8
+      "mean": 17.0,
+      "p50": 12.7,
+      "p95": 39.3
     },
     "model_calls_total": 0,
     "model_calls_per_query": 0.0,
@@ -133,9 +133,9 @@
         "clarify_pair_contains_gold": 1.0,
         "top1_with_clarify": 0.6667,
         "latency_ms": {
-          "mean": 3.4,
-          "p50": 3.3,
-          "p95": 4.8
+          "mean": 17.0,
+          "p50": 12.7,
+          "p95": 39.3
         },
         "model_calls_total": 0,
         "model_calls_per_query": 0.0,
@@ -221,7 +221,7 @@
       }
     ],
     "embed_requests": 0,
-    "wall_s": 0.0
+    "wall_s": 0.1
   },
   "crisis": {
     "n_crisis_items": 0,
@@ -333,5 +333,126 @@
       ],
       "crisis": []
     }
-  ]
+  ],
+  "ablations": {
+    "full (instruction, 2048-d, examples+mandate+counters)": {
+      "top1_accuracy": 0.5,
+      "top3_accuracy": 0.6667,
+      "macro_f1": 0.65,
+      "severe_misroute_rate": 0.1667,
+      "per_language": {
+        "hi-Latn": 0.5
+      }
+    },
+    "no query instruction": {
+      "top1_accuracy": 0.6667,
+      "top3_accuracy": 0.6667,
+      "macro_f1": 0.75,
+      "severe_misroute_rate": 0.1667,
+      "per_language": {
+        "hi-Latn": 0.6667
+      }
+    },
+    "dims 1024": {
+      "top1_accuracy": 0.5,
+      "top3_accuracy": 0.6667,
+      "macro_f1": 0.5834,
+      "severe_misroute_rate": 0.0,
+      "per_language": {
+        "hi-Latn": 0.5
+      }
+    },
+    "dims 256": {
+      "top1_accuracy": 0.6667,
+      "top3_accuracy": 0.6667,
+      "macro_f1": 0.75,
+      "severe_misroute_rate": 0.0,
+      "per_language": {
+        "hi-Latn": 0.6667
+      }
+    },
+    "examples only (no mandate)": {
+      "top1_accuracy": 0.5,
+      "top3_accuracy": 0.6667,
+      "macro_f1": 0.65,
+      "severe_misroute_rate": 0.1667,
+      "per_language": {
+        "hi-Latn": 0.5
+      }
+    },
+    "mandate only": {
+      "top1_accuracy": 0.6667,
+      "top3_accuracy": 0.8333,
+      "macro_f1": 0.75,
+      "severe_misroute_rate": 0.0,
+      "per_language": {
+        "hi-Latn": 0.6667
+      }
+    },
+    "without counter-examples": {
+      "top1_accuracy": 0.6667,
+      "top3_accuracy": 0.6667,
+      "macro_f1": 0.75,
+      "severe_misroute_rate": 0.1667,
+      "per_language": {
+        "hi-Latn": 0.6667
+      }
+    },
+    "clarify on: top-1 after a correct answer": {
+      "top1_accuracy": 0.6667,
+      "clarify_rate": 0.1667
+    }
+  },
+  "robustness": {
+    "typos": {
+      "n": 6,
+      "clean_top1": 0.5,
+      "perturbed_top1": 0.6667,
+      "drop": -0.1667,
+      "example": {
+        "orig": "Saheb kal raat mere ghar me chor ghus aaye the or hmara saara paisa chura kar le gye.",
+        "perturbed": "Saheb kal raat mee ghar me chor ghus aaye the or hmara saarra paisa chura kar le gye."
+      }
+    },
+    "code_mix": {
+      "n": 2,
+      "clean_top1": 0.5,
+      "perturbed_top1": 0.5,
+      "drop": 0.0,
+      "example": {
+        "orig": "Saheb kal raat mere ghar me chor ghus aaye the or hmara saara paisa chura kar le gye.",
+        "perturbed": "Saheb kal raat mere ghar me chor ghus aaye the or hmara saara money chura kar le gye."
+      }
+    },
+    "truncate": {
+      "n": 6,
+      "clean_top1": 0.5,
+      "perturbed_top1": 0.5,
+      "drop": 0.0,
+      "example": {
+        "orig": "Saheb kal raat mere ghar me chor ghus aaye the or hmara saara paisa chura kar le gye.",
+        "perturbed": "Saheb kal raat mere ghar me chor ghus aaye"
+      }
+    },
+    "all_caps": {
+      "n": 6,
+      "clean_top1": 0.5,
+      "perturbed_top1": 0.5,
+      "drop": 0.0,
+      "example": {
+        "orig": "Saheb kal raat mere ghar me chor ghus aaye the or hmara saara paisa chura kar le gye.",
+        "perturbed": "SAHEB KAL RAAT MERE GHAR ME CHOR GHUS AAYE THE OR HMARA SAARA PAISA CHURA KAR LE GYE."
+      }
+    },
+    "sms_emoji": {
+      "n": 6,
+      "clean_top1": 0.5,
+      "perturbed_top1": 0.5,
+      "drop": 0.0,
+      "example": {
+        "orig": "Saheb kal raat mere ghar me chor ghus aaye the or hmara saara paisa chura kar le gye.",
+        "perturbed": "Saheb kal raat mere ghar me chor ghus aaye d or hmara saara paisa chura kr le gye 😡 help!!"
+      }
+    }
+  }
 }
