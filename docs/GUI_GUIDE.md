@@ -46,15 +46,15 @@ Every page also works with the keyboard. Text from users is always shown as plai
 **Elements, top to bottom**
 
 1. **Heading and intro.** "Tell us what happened. We'll show you the right door."
-2. **Icon picker.** Ten buttons: Money lost or cheated, Threat or violence, Online harassment or phone, Someone is missing, Home/landlord/land, Work or wages, Shop or online order, Government office, Street/water/power, Family matter. This is optional and helps people who find typing hard.
-   - Click one to select it. Click it again to clear it.
-   - A hint box then lists the doors that usually handle that category, with up to two helpline numbers each. The numbers are tap-to-call.
-   - The picked category does not change the routing. It is used only after a result: if none of the shown doors belong to that category, a note appears ("You picked ... These doors also handle it") with the category's doors.
-3. **Text box.** "Describe your problem". Up to 5000 characters, with a live counter. Text direction adjusts to the script. Do not type passwords, OTPs or card numbers; the hint says so.
+2. **Text box.** "Describe your problem". Up to 5000 characters. Text direction adjusts to the script. Do not type passwords, OTPs or card numbers; the hint says so.
    - **Ctrl+Enter** (or Cmd+Enter) submits.
-4. **"Try an example" list** (a folded section). Ten chips: Marathi digital arrest, Hinglish money deducted, Hindi unpaid wages, Tamil phone stolen, English builder delay, Hinglish violence at home, Bengali streetlight, Hindi police refused FIR, English fake profile, Gujarati deposit. Clicking a chip fills the text box and sets the language to "Auto". It does not submit. You still press the button.
-5. **Language you wrote in.** A drop-down: Auto-detect plus the 22 scheduled languages, English and Hinglish. Leave it on Auto unless the guess is wrong. Your choice is remembered in the browser. If you change it after a result, the same text is analysed again with the new language.
-6. **"Find the right door" button.** Sends the text. While waiting, the button is disabled and the status line says "working". Empty text gives "Please write a few words about your problem first."
+3. **"Find the right door" button.** One big button right under the box. Sends the text. While waiting, the button is disabled and the status line says "working". Empty text gives "Please write a few words about your problem first."
+4. **"Or tap a picture" (optional).** Ten picture buttons: Money lost or cheated, Threat or violence, Online harassment or phone, Someone is missing, Home/landlord/land, Work or wages, Shop or online order, Government office, Street/water/power, Family matter. This helps people who find typing hard.
+   - Tap one to select it. Tap it again to clear it.
+   - A hint box then lists the doors that usually handle that category, with up to two helpline numbers each. The numbers are tap-to-call, so a person can get help without typing.
+   - The picked category does not change the routing. It is used only after a result: if none of the shown doors belong to that category, a note appears ("You picked ... These doors also handle it") with the category's doors.
+5. **"Try an example" list** (a folded section). Ten chips: Marathi digital arrest, Hinglish money deducted, Hindi unpaid wages, Tamil phone stolen, English builder delay, Hinglish violence at home, Bengali streetlight, Hindi police refused FIR, English fake profile, Gujarati deposit. Clicking a chip fills the text box and sets the language to "Auto". It does not submit. You still press the button.
+6. **Language you wrote in.** A drop-down: Auto-detect plus the 22 scheduled languages, English and Hinglish. Leave it on Auto unless the guess is wrong. Your choice is remembered in the browser. If you change it after a result, the same text is analysed again with the new language.
 7. **Privacy note.** The text is used only to find the door and is not sent to any office unless you choose to.
 
 **Result area** (appears below the form; the page scrolls to it). Parts appear only when they apply, in this order:
