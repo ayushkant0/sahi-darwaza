@@ -54,15 +54,15 @@ STATUSES = ("new", "assigned", "resolved", "escalated")
 @dataclass
 class LinkConfig:
     # --- repeats (F7) ---
-    tau_repeat: float = 0.55          # cosine between two complaints of the same person
+    tau_repeat: float = 0.70          # cosine between two complaints of the same person
     escalate_count: int = 3           # chain size that triggers "escalate"
     escalate_days: float = 14.0       # days open that triggers "escalate"
     # --- duplicates / incidents (F9) ---
-    tau_dup: float = 0.60
+    tau_dup: float = 0.80
     dup_window_hours: float = 48.0
-    dup_city_margin: float = 0.12     # same city only (no locality/pincode) needs this much extra similarity
+    dup_city_margin: float = 0.13     # same city only (no locality/pincode) needs this much extra similarity
     # --- campaigns (F8) ---
-    tau_mo: float = 0.62              # semantic modus-operandi edge
+    tau_mo: float = 0.75              # semantic modus-operandi edge
     mo_mutual_k: int = 8              # MO edge needs mutual top-k neighbourhood
     campaign_min_size: int = 3        # smallest group reported as a campaign
     hub_df_cap_frac: float = 0.10     # a key in more than this share of complaints ...
@@ -73,7 +73,7 @@ class LinkConfig:
     amount_max_df: int = 40           # an exact amount shared by more complaints is not evidence
     brand_max_df: int = 60            # a brand token in more complaints than this is generic
     # --- discovery (F12) ---
-    tau_cluster: float = 0.55         # average-linkage cosine to join a cluster
+    tau_cluster: float = 0.72         # average-linkage cosine to join a cluster
     cluster_min_size: int = 3
     discover_max_items: int = 3000
     low_conf_score: float = 0.0       # extra rule: doors[0].score below this counts as low confidence
@@ -91,6 +91,8 @@ class LinkConfig:
 
 # Defaults for the fake char-n-gram backend (tests only): its cosines run lower and are
 # script-bound, so thresholds are set on its own scale.
+# Real-model defaults above were calibrated on the synthetic seed with local Param 2 vectors
+# (unrelated complaints sit at cosine ~0.45-0.75, same-issue pairs at ~0.77-0.98).
 _FAKE_OVERRIDES = dict(
     tau_repeat=0.40,
     tau_dup=0.40,

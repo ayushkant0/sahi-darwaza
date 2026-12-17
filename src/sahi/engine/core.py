@@ -471,7 +471,11 @@ class Engine:
         gh_door = cfg.golden_hour_door
         gh_in = gh_door in chosen_ids or any(gh_door in m.doors for m in multi)
         recent = rec is None or rec <= cfg.golden_hour_hours
-        golden = bool(gh_in and money_lost and recent and not abstain)
+        # Golden hour only when fraud is a confident route: not while asking a clarify question
+        # and not on a below-accept guess (avoids alarming banners on vague text like "paise kat gaye").
+        gh_conf = any(self.door_ids[c["j"]] == gh_door and float(r[c["j"]]) >= thr.accept for c in chosen) \
+            or any(gh_door in m.doors for m in multi)
+        golden = bool(gh_in and gh_conf and money_lost and recent and not abstain and clarify is None)
 
         # ---- urgency
         urgency = self._urgency(Qd, chosen, crisis, golden, sig_hits, rec, abstain, abstain_reason, ui)

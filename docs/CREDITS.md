@@ -16,3 +16,10 @@ All door texts, cards and IVR prompts in `data/packs/core/` are **ai-drafted** (
   - FLORES-200 dev/devtest (Meta AI, CC-BY-SA-4.0), https://github.com/facebookresearch/flores
   - IndicCorp v2 samples for Bodo and Dogri (AI4Bharat), https://huggingface.co/datasets/ai4bharat/IndicCorpV2
 - UPI PSP handle list: compiled by hand from public NPCI/bank app handles; extended at runtime from `data/packs/core/gazetteers/upi_handles.txt` if present.
+
+## Evaluation data
+- **IN22-Conv** (AI4Bharat; Gala et al., "IndicTrans2", TMLR 2023), CC-BY-4.0: https://huggingface.co/datasets/ai4bharat/IN22-Conv, read through the non-gated mirror https://huggingface.co/datasets/mteb/IN22-Conv (HF datasets-server API). Stored in `data/eval/in22/`; used for language-ID accuracy and the cross-lingual retrieval matrix. General-domain conversation, not complaints.
+- **Dev set** `data/eval/dev.jsonl`: 209 items AI-drafted by the evaluation agent (`source: ai-drafted`), for threshold tuning only.
+- **Team test set** `data/eval/test_team.jsonl`: written by hand by the two team members (never AI-drafted).
+- **Crowd test set** `data/eval/test_crowd.jsonl`: anonymous Google Form answers from volunteers, labelled by the hidden scenario answer key (`docs/google_form.md`), PII scrubbed.
+- Libraries: rank-bm25 (Apache-2.0) for the BM25 baseline; indic-transliteration (MIT) for romanisation perturbations.

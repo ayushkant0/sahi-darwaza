@@ -66,9 +66,9 @@ class EngineConfig:
     default_thresholds: Thresholds = field(default_factory=lambda: DEFAULT_THRESHOLDS)
 
     # --- crisis / urgency
-    crisis_threshold: float = 0.62                    # prototype similarity that triggers a crisis hit
+    crisis_threshold: float = 0.76                    # prototype similarity that triggers a crisis hit
     crisis_door_floor: float = 0.0                    # crisis door as top route also raises a crisis (0 = abstain thr)
-    urgency_threshold: float = 0.50                   # nearest urgency prototype must reach this
+    urgency_threshold: float = 0.72                   # nearest urgency prototype must reach this
     golden_hour_door: str = "cyber_financial_fraud"
     golden_hour_hours: float = 24.0
     crisis_category_doors: tuple[tuple[str, str], ...] = (
