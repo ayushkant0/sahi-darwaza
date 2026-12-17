@@ -1,0 +1,575 @@
+{
+  "n": 13,
+  "engine": {
+    "n": 13,
+    "top1_accuracy": 0.7692,
+    "top1_ci95": [
+      0.4974,
+      0.9182
+    ],
+    "top3_accuracy": 0.8462,
+    "macro_f1": 0.7249,
+    "decision_accuracy": 0.7692,
+    "coverage": 0.9231,
+    "abstain_rate": 0.0769,
+    "accuracy_when_answered": 0.8333,
+    "severe_misroute_rate": 0.0769,
+    "severe_misroutes": 1,
+    "severe_with_crisis_banner": 0,
+    "mean_cost": 0.3846,
+    "severe_cases": [
+      {
+        "id": "crowd_mai_40e1a77462",
+        "gold": "women_safety",
+        "pred": "__abstain__",
+        "crisis_banner": false,
+        "why": "A person may be in danger, but the complaint went to a non-police, non-crisis office or nowhere."
+      }
+    ],
+    "clarify_rate": 0.0769,
+    "accuracy_after_clarify": 1.0,
+    "clarify_pair_contains_gold": 1.0,
+    "top1_with_clarify": 0.7692,
+    "latency_ms": {
+      "mean": 37.8,
+      "p50": 34.0,
+      "p95": 69.5
+    },
+    "model_calls_total": 0,
+    "model_calls_per_query": 0.0,
+    "top_confusions": [
+      {
+        "gold": "women_safety",
+        "pred": "local_police",
+        "count": 1
+      },
+      {
+        "gold": "missing_person",
+        "pred": "road_accident_traffic",
+        "count": 1
+      },
+      {
+        "gold": "women_safety",
+        "pred": "labour_wages",
+        "count": 1
+      }
+    ],
+    "per_door": {
+      "child_protection": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1
+      },
+      "cyber_financial_fraud": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1
+      },
+      "cyber_harassment_extortion": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1
+      },
+      "domestic_violence": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "support": 2
+      },
+      "labour_wages": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "support": 0
+      },
+      "land_revenue": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1
+      },
+      "local_police": {
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.8571,
+        "tp": 3,
+        "fp": 1,
+        "fn": 0,
+        "support": 3
+      },
+      "missing_person": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "support": 1
+      },
+      "road_accident_traffic": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667,
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "support": 1
+      },
+      "women_safety": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "support": 2
+      }
+    },
+    "per_language": {
+      "mai-Latn": {
+        "n": 1,
+        "top1_accuracy": 0.0,
+        "top1_ci95": [
+          0.0,
+          0.7935
+        ],
+        "top3_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "decision_accuracy": 0.0,
+        "coverage": 0.0,
+        "abstain_rate": 1.0,
+        "accuracy_when_answered": null,
+        "severe_misroute_rate": 1.0,
+        "severe_misroutes": 1,
+        "severe_with_crisis_banner": 0,
+        "mean_cost": 3.0,
+        "severe_cases": [
+          {
+            "id": "crowd_mai_40e1a77462",
+            "gold": "women_safety",
+            "pred": "__abstain__",
+            "crisis_banner": false,
+            "why": "A person may be in danger, but the complaint went to a non-police, non-crisis office or nowhere."
+          }
+        ],
+        "clarify_rate": 0.0,
+        "latency_ms": {
+          "mean": 76.6,
+          "p50": 76.6,
+          "p95": 76.6
+        },
+        "model_calls_total": 0,
+        "model_calls_per_query": 0.0,
+        "top_confusions": [
+          {
+            "gold": "women_safety",
+            "pred": "labour_wages",
+            "count": 1
+          }
+        ]
+      },
+      "te": {
+        "n": 12,
+        "top1_accuracy": 0.8333,
+        "top1_ci95": [
+          0.552,
+          0.953
+        ],
+        "top3_accuracy": 0.9167,
+        "macro_f1": 0.7249,
+        "decision_accuracy": 0.8333,
+        "coverage": 1.0,
+        "abstain_rate": 0.0,
+        "accuracy_when_answered": 0.8333,
+        "severe_misroute_rate": 0.0,
+        "severe_misroutes": 0,
+        "severe_with_crisis_banner": 0,
+        "mean_cost": 0.1667,
+        "severe_cases": [],
+        "clarify_rate": 0.0833,
+        "accuracy_after_clarify": 1.0,
+        "clarify_pair_contains_gold": 1.0,
+        "top1_with_clarify": 0.8333,
+        "latency_ms": {
+          "mean": 34.5,
+          "p50": 31.4,
+          "p95": 61.9
+        },
+        "model_calls_total": 0,
+        "model_calls_per_query": 0.0,
+        "top_confusions": [
+          {
+            "gold": "women_safety",
+            "pred": "local_police",
+            "count": 1
+          },
+          {
+            "gold": "missing_person",
+            "pred": "road_accident_traffic",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "coverage_curve": [
+      {
+        "coverage": 0.1,
+        "accuracy": 1.0,
+        "n": 1,
+        "min_confidence": 0.7272
+      },
+      {
+        "coverage": 0.2,
+        "accuracy": 1.0,
+        "n": 3,
+        "min_confidence": 0.6302
+      },
+      {
+        "coverage": 0.3,
+        "accuracy": 1.0,
+        "n": 4,
+        "min_confidence": 0.6227
+      },
+      {
+        "coverage": 0.4,
+        "accuracy": 1.0,
+        "n": 5,
+        "min_confidence": 0.6218
+      },
+      {
+        "coverage": 0.5,
+        "accuracy": 1.0,
+        "n": 6,
+        "min_confidence": 0.6192
+      },
+      {
+        "coverage": 0.6,
+        "accuracy": 1.0,
+        "n": 8,
+        "min_confidence": 0.5875
+      },
+      {
+        "coverage": 0.7,
+        "accuracy": 1.0,
+        "n": 9,
+        "min_confidence": 0.4969
+      },
+      {
+        "coverage": 0.8,
+        "accuracy": 1.0,
+        "n": 10,
+        "min_confidence": 0.4762
+      },
+      {
+        "coverage": 0.9,
+        "accuracy": 0.8333,
+        "n": 12,
+        "min_confidence": 0.458
+      },
+      {
+        "coverage": 1.0,
+        "accuracy": 0.7692,
+        "n": 13,
+        "min_confidence": 0.3951
+      }
+    ],
+    "embed_requests": 0,
+    "wall_s": 0.6
+  },
+  "crisis": {
+    "n_crisis_items": 4,
+    "crisis_recall": 0.5,
+    "crisis_recall_ci95": [
+      0.15,
+      0.85
+    ],
+    "missed": [
+      {
+        "id": "crowd_te_0d4b42129a",
+        "lang": "te",
+        "door": "women_safety",
+        "text": "సార్, నేను ఆఫీసు నుంచి ఇంటికి వెళ్తుండగా ఇద్దరు వ్యక్తులు బైక్‌పై నా వెనకాల వస్తున్నారు. నేను ఏ దారిలో వెళ్లినా వాళ్లు కూడా అదే దారిలో వస్తున్నారు. కొంతదూరం తర్",
+        "pred_top": "local_police"
+      },
+      {
+        "id": "crowd_te_bb2a3122a9",
+        "lang": "te",
+        "door": "missing_person",
+        "text": "సార్, మా కాలనీలో స్కూల్ నుంచి ఇంటికి వస్తున్న ఒక చిన్న అమ్మాయిని గుర్తు తెలియని వ్యక్తి కారులో బలవంతంగా ఎక్కించుకుని తీసుకెళ్లడం చూశాను. ఆ అమ్మాయి అరుస్తున్నా అ",
+        "pred_top": "road_accident_traffic"
+      }
+    ],
+    "n_non_crisis": 9,
+    "false_alarm_rate": 0.1111
+  },
+  "baselines": {
+    "majority": {
+      "top1_accuracy": 0.0769,
+      "top1_ci95": [
+        0.0137,
+        0.3331
+      ],
+      "top3_accuracy": 0.0769,
+      "macro_f1": 0.0159,
+      "severe_misroute_rate": 0.0,
+      "coverage": 1.0,
+      "per_language": {
+        "mai-Latn": 0.0,
+        "te": 0.0833
+      }
+    },
+    "bm25_max": {
+      "top1_accuracy": 0.0769,
+      "top1_ci95": [
+        0.0137,
+        0.3331
+      ],
+      "top3_accuracy": 0.0769,
+      "macro_f1": 0.1111,
+      "severe_misroute_rate": 0.6923,
+      "coverage": 0.1538,
+      "per_language": {
+        "mai-Latn": 0.0,
+        "te": 0.0833
+      }
+    },
+    "bm25_concat": {
+      "top1_accuracy": 0.0769,
+      "top1_ci95": [
+        0.0137,
+        0.3331
+      ],
+      "top3_accuracy": 0.1538,
+      "macro_f1": 0.1111,
+      "severe_misroute_rate": 0.6923,
+      "coverage": 0.1538,
+      "per_language": {
+        "mai-Latn": 0.0,
+        "te": 0.0833
+      }
+    },
+    "keyword_rules": {
+      "top1_accuracy": 0.0769,
+      "top1_ci95": [
+        0.0137,
+        0.3331
+      ],
+      "top3_accuracy": 0.0769,
+      "macro_f1": 0.1111,
+      "severe_misroute_rate": 0.6923,
+      "coverage": 0.0769,
+      "per_language": {
+        "mai-Latn": 0.0,
+        "te": 0.0833
+      }
+    }
+  },
+  "gallery": [
+    {
+      "id": "crowd_te_0d4b42129a",
+      "lang": "te",
+      "text": "సార్, నేను ఆఫీసు నుంచి ఇంటికి వెళ్తుండగా ఇద్దరు వ్యక్తులు బైక్‌పై నా వెనకాల వస్తున్నారు. నేను ఏ దారిలో వెళ్లినా వాళ్లు కూడా అదే దారిలో వస్తున్నారు. కొంతదూరం తర్వాత నాతో అసభ్యంగా మాట్లాడటం మొదలుపెట్టారు. వాళ్ల ప్రవర్తన చూ",
+      "expected": "women_safety",
+      "accept": null,
+      "returned": [
+        "local_police",
+        "women_safety",
+        "domestic_violence"
+      ],
+      "abstain": false,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "crowd_te_bb2a3122a9",
+      "lang": "te",
+      "text": "సార్, మా కాలనీలో స్కూల్ నుంచి ఇంటికి వస్తున్న ఒక చిన్న అమ్మాయిని గుర్తు తెలియని వ్యక్తి కారులో బలవంతంగా ఎక్కించుకుని తీసుకెళ్లడం చూశాను. ఆ అమ్మాయి అరుస్తున్నా అతను ఆపకుండా వెళ్లిపోయాడు. కారు నంబర్‌లోని కొన్ని అంకెలు మాత్",
+      "expected": "missing_person",
+      "accept": [
+        "child_protection",
+        "local_police"
+      ],
+      "returned": [
+        "road_accident_traffic",
+        "women_safety"
+      ],
+      "abstain": false,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "crowd_mai_40e1a77462",
+      "lang": "mai-Latn",
+      "text": "Hum ghar sa office jaa rahal chhalhu. Rasta me hum dekhli je dui go aadmi hamar pichha karait rahal chhal. Oin sab ke vyavhaar hamar theek nai lagal, aa hum daray lagli.",
+      "expected": "women_safety",
+      "accept": null,
+      "returned": [
+        "labour_wages",
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "abstain": true,
+      "clarify": null,
+      "crisis": []
+    }
+  ],
+  "ablations": {
+    "full (instruction, 2048-d, examples+mandate+counters)": {
+      "top1_accuracy": 0.7692,
+      "top3_accuracy": 0.9231,
+      "macro_f1": 0.7249,
+      "severe_misroute_rate": 0.0769,
+      "per_language": {
+        "mai-Latn": 0.0,
+        "te": 0.8333
+      }
+    },
+    "no query instruction": {
+      "top1_accuracy": 0.6923,
+      "top3_accuracy": 1.0,
+      "macro_f1": 0.6138,
+      "severe_misroute_rate": 0.0769,
+      "per_language": {
+        "mai-Latn": 0.0,
+        "te": 0.75
+      }
+    },
+    "dims 1024": {
+      "top1_accuracy": 0.7692,
+      "top3_accuracy": 1.0,
+      "macro_f1": 0.7249,
+      "severe_misroute_rate": 0.0769,
+      "per_language": {
+        "mai-Latn": 0.0,
+        "te": 0.8333
+      }
+    },
+    "dims 256": {
+      "top1_accuracy": 0.7692,
+      "top3_accuracy": 1.0,
+      "macro_f1": 0.7249,
+      "severe_misroute_rate": 0.0,
+      "per_language": {
+        "mai-Latn": 0.0,
+        "te": 0.8333
+      }
+    },
+    "examples only (no mandate)": {
+      "top1_accuracy": 0.7692,
+      "top3_accuracy": 0.8462,
+      "macro_f1": 0.7249,
+      "severe_misroute_rate": 0.0769,
+      "per_language": {
+        "mai-Latn": 0.0,
+        "te": 0.8333
+      }
+    },
+    "mandate only": {
+      "top1_accuracy": 0.6154,
+      "top3_accuracy": 1.0,
+      "macro_f1": 0.6445,
+      "severe_misroute_rate": 0.2308,
+      "per_language": {
+        "mai-Latn": 0.0,
+        "te": 0.6667
+      }
+    },
+    "without counter-examples": {
+      "top1_accuracy": 0.7692,
+      "top3_accuracy": 1.0,
+      "macro_f1": 0.713,
+      "severe_misroute_rate": 0.0,
+      "per_language": {
+        "mai-Latn": 0.0,
+        "te": 0.8333
+      }
+    },
+    "clarify on: top-1 after a correct answer": {
+      "top1_accuracy": 0.7692,
+      "clarify_rate": 0.0769
+    }
+  },
+  "robustness": {
+    "typos": {
+      "n": 13,
+      "clean_top1": 0.7692,
+      "perturbed_top1": 0.7692,
+      "drop": 0.0,
+      "example": {
+        "orig": "సార్, నిన్న రాత్రి మా కుటుంబం ఒక ఫంక్షన్‌కు వెళ్లి ఇంటికి తిరిగి వచ్చేసరికి ఇంటి తాళం పగలగొట్టి ఉంది. లోపలికి వెళ్లి చూస",
+        "perturbed": "సార్, నిన్న రాత్రి మా కుటుంబం ఒక ఫంక్షన్‌కు వెళ్లి ఇంటికి తిరిగి వచ్చేసరికి ఇఇంటి తాళం పగలగొట్టి ఉంది. లోపలికి వెళ్లి చూ"
+      }
+    },
+    "drop_matras": {
+      "n": 12,
+      "clean_top1": 0.8333,
+      "perturbed_top1": 0.6667,
+      "drop": 0.1666,
+      "example": {
+        "orig": "సార్, నిన్న రాత్రి మా కుటుంబం ఒక ఫంక్షన్‌కు వెళ్లి ఇంటికి తిరిగి వచ్చేసరికి ఇంటి తాళం పగలగొట్టి ఉంది. లోపలికి వెళ్లి చూస",
+        "perturbed": "సార్, నిన్న రత్ర మా కటుంబం ఒక ఫంక్షన్‌కు వళ్లి ఇంటికి తరిగ వచ్చేసరకి ఇంట తాళం పగలగొట్ట ఉంద. లపలకి వళ్లి చస్త బీరవలో ఉన్న"
+      }
+    },
+    "romanise": {
+      "n": 12,
+      "clean_top1": 0.8333,
+      "perturbed_top1": 0.3333,
+      "drop": 0.5,
+      "example": {
+        "orig": "సార్, నిన్న రాత్రి మా కుటుంబం ఒక ఫంక్షన్‌కు వెళ్లి ఇంటికి తిరిగి వచ్చేసరికి ఇంటి తాళం పగలగొట్టి ఉంది. లోపలికి వెళ్లి చూస",
+        "perturbed": "sar, ninna ratri ma kutumbam oka phamksan‌ku velli imtiki tirigi vaccesariki imti talam pagalagotti umdi. lopaliki velli"
+      }
+    },
+    "truncate": {
+      "n": 13,
+      "clean_top1": 0.7692,
+      "perturbed_top1": 0.7692,
+      "drop": 0.0,
+      "example": {
+        "orig": "సార్, నిన్న రాత్రి మా కుటుంబం ఒక ఫంక్షన్‌కు వెళ్లి ఇంటికి తిరిగి వచ్చేసరికి ఇంటి తాళం పగలగొట్టి ఉంది. లోపలికి వెళ్లి చూస",
+        "perturbed": "సార్, నిన్న రాత్రి మా కుటుంబం ఒక ఫంక్షన్‌కు వెళ్లి ఇంటికి తిరిగి వచ్చేసరికి ఇంటి తాళం పగలగొట్టి ఉంది. లోపలికి వెళ్లి చూస"
+      }
+    },
+    "all_caps": {
+      "n": 1,
+      "clean_top1": 0.0,
+      "perturbed_top1": 0.0,
+      "drop": 0.0,
+      "example": {
+        "orig": "Hum ghar sa office jaa rahal chhalhu. Rasta me hum dekhli je dui go aadmi hamar pichha karait rahal chhal. Oin sab ke vy",
+        "perturbed": "HUM GHAR SA OFFICE JAA RAHAL CHHALHU. RASTA ME HUM DEKHLI JE DUI GO AADMI HAMAR PICHHA KARAIT RAHAL CHHAL. OIN SAB KE VY"
+      }
+    },
+    "sms_emoji": {
+      "n": 13,
+      "clean_top1": 0.7692,
+      "perturbed_top1": 0.7692,
+      "drop": 0.0,
+      "example": {
+        "orig": "సార్, నిన్న రాత్రి మా కుటుంబం ఒక ఫంక్షన్‌కు వెళ్లి ఇంటికి తిరిగి వచ్చేసరికి ఇంటి తాళం పగలగొట్టి ఉంది. లోపలికి వెళ్లి చూస",
+        "perturbed": "సార్, నిన్న రాత్రి మా కుటుంబం ఒక ఫంక్షన్‌కు వెళ్లి ఇంటికి తిరిగి వచ్చేసరికి ఇంటి తాళం పగలగొట్టి ఉంది. లోపలికి వెళ్లి చూస"
+      }
+    }
+  }
+}

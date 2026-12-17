@@ -31,9 +31,9 @@
     "clarify_pair_contains_gold": 1.0,
     "top1_with_clarify": 0.6667,
     "latency_ms": {
-      "mean": 17.0,
-      "p50": 12.7,
-      "p95": 39.3
+      "mean": 9.1,
+      "p50": 9.1,
+      "p95": 12.8
     },
     "model_calls_total": 0,
     "model_calls_per_query": 0.0,
@@ -133,9 +133,9 @@
         "clarify_pair_contains_gold": 1.0,
         "top1_with_clarify": 0.6667,
         "latency_ms": {
-          "mean": 17.0,
-          "p50": 12.7,
-          "p95": 39.3
+          "mean": 9.1,
+          "p50": 9.1,
+          "p95": 12.8
         },
         "model_calls_total": 0,
         "model_calls_per_query": 0.0,

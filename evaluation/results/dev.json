@@ -38,9 +38,9 @@
     "clarify_pair_contains_gold": 1.0,
     "top1_with_clarify": 0.8947,
     "latency_ms": {
-      "mean": 10.5,
-      "p50": 6.1,
-      "p95": 44.3
+      "mean": 6.7,
+      "p50": 4.2,
+      "p95": 17.1
     },
     "model_calls_total": 0,
     "model_calls_per_query": 0.0,
@@ -434,9 +434,9 @@
         "clarify_pair_contains_gold": 1.0,
         "top1_with_clarify": 0.9221,
         "latency_ms": {
-          "mean": 12.8,
-          "p50": 6.1,
-          "p95": 43.7
+          "mean": 7.6,
+          "p50": 4.1,
+          "p95": 22.6
         },
         "model_calls_total": 0,
         "model_calls_per_query": 0.0,
@@ -491,9 +491,9 @@
         "clarify_pair_contains_gold": 1.0,
         "top1_with_clarify": 0.9254,
         "latency_ms": {
-          "mean": 11.4,
-          "p50": 6.2,
-          "p95": 45.5
+          "mean": 6.2,
+          "p50": 4.2,
+          "p95": 13.5
         },
         "model_calls_total": 0,
         "model_calls_per_query": 0.0,
@@ -556,9 +556,9 @@
         "clarify_pair_contains_gold": 1.0,
         "top1_with_clarify": 0.8308,
         "latency_ms": {
-          "mean": 6.9,
-          "p50": 6.1,
-          "p95": 12.8
+          "mean": 6.0,
+          "p50": 4.8,
+          "p95": 12.4
         },
         "model_calls_total": 0,
         "model_calls_per_query": 0.0,
@@ -684,7 +684,7 @@
       }
     ],
     "embed_requests": 0,
-    "wall_s": 2.7
+    "wall_s": 2.0
   },
   "crisis": {
     "n_crisis_items": 13,

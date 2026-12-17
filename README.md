@@ -47,7 +47,11 @@ India's grievance and justice system often fails at the first step: **intake**.
 
 ## Try it
 
-Run it on any laptop with the open Param 2 weights ([How to run](#how-to-run), CPU only, ~8 GB RAM). It keeps working after the event API closes, because the local weights give the same vectors as the API ([parity](#every-model-call)). Pages: `/` citizen, `/assist` assisted intake, `/desk` department desk, `/radar` oversight, `/ivr` phone menu, `/about`.
+**Replay demo (always on, free):** https://ayushk500-sahi-darwaza.static.hf.space/. This is the real interface with **recorded** answers of the real engine, for 26 example complaints in 15 languages and scripts (including friends' Telugu and Maithili messages). Pick one from the list at the top. It is built by `scripts/build_replay.py` and calls no model. To type your own text, run the live app as described next.
+
+**Full guide to every page and button:** [`docs/GUI_GUIDE.md`](docs/GUI_GUIDE.md).
+
+**Live app:** run it on any laptop with the open Param 2 weights ([How to run](#how-to-run), CPU only, ~8 GB RAM). It keeps working after the event API closes, because the local weights give the same vectors as the API ([parity](#every-model-call)). Pages: `/` citizen, `/assist` assisted intake, `/desk` department desk, `/radar` oversight, `/ivr` phone menu, `/about`.
 
 Try these (copy-paste):
 
@@ -143,16 +147,18 @@ Two kinds of evidence, kept apart:
 | Hindi | Devanagari | 67 · 92.5% · 97.0% | collection in progress |
 | English | Latin | 77 · 92.2% · 93.5% | collection in progress |
 | Hinglish | Latin | 65 · 83.1% · 84.6% | 6 · 50.0% (3 misses shown below) |
+| **Telugu** | Telugu | none (the pack has **no Telugu examples**) | **12 · 83.3%** (top-3 91.7%) by a native speaker |
+| Maithili | Latin | none | 1 · 0% (abstained: romanised Maithili) |
 
 **2. All 22 scheduled languages (IN22-Conv, AI4Bharat, 100 sentences each):** Param 2 matches a sentence to its own English translation at top-1 **≥ 92% in 19 of 22 languages** (Kashmiri 83%, Santali 88%, Manipuri 56%), and our rule-based language guess is right **95.2%** of the time on average. Because routing compares meaning, not words, a Tamil or Bengali complaint lands near the Hindi/English examples of the same problem (see the Tamil and Bengali rows in [Try it](#try-it)). Full table: [`evaluation/REPORT.md`](evaluation/REPORT.md).
 
-For the submission form, **"Languages tested on" = Hindi, English, Hinglish** (routing), **plus all 22 scheduled languages for cross-lingual matching** (IN22).
+For the submission form, **"Languages tested on" = Hindi, English, Hinglish, Telugu** (routing on human-written complaints), **plus all 22 scheduled languages for cross-lingual matching** (IN22).
 
 ## Results
 
 Full report: [`evaluation/REPORT.md`](evaluation/REPORT.md). Every number is reproducible with `python -m evaluation.run`.
 
-- **Human-written test data:** the teammate's list, collected over WhatsApp, is locked (`data/eval/test_team.jsonl`) and labelled with the door the writer chose. Friends' replies in other languages are still arriving; the converter (`python -m evaluation.convert_whatsapp`) and the evaluation re-run in one command.
+- **Human-written test data:** the teammate's list, collected over WhatsApp, is locked (`data/eval/test_team.jsonl`) and labelled with the door the writer chose. A friend wrote 12 Telugu complaints, each under a title of their own (for example "ఇంట్లో దొంగతనం", theft at home). We assigned the door from that title only, and the title is not part of the test text (`data/eval/crowd_labelled.jsonl`, `label_source` on every row). One Maithili message is labelled by us. More replies re-run in one command: `python -m evaluation.convert_whatsapp && python -m evaluation.run`.
 - **Dev set:** 209 AI-drafted complaints used to tune thresholds. It is **not** a test score and is shown only so you can see the baselines and the effect of each rule.
 - Leakage check: every dev complaint is compared to the 527 pack examples (shared 5-grams, trigram Jaccard); 24 share at least one 5-gram, max Jaccard 0.55. Listed in the report.
 
@@ -163,6 +169,7 @@ Full report: [`evaluation/REPORT.md`](evaluation/REPORT.md). Every number is rep
 | **Severe misroute** (e.g. assault sent to a civil office), dev ↓ | 2.4% · 2.9% | **1.0%** |
 | **Crisis recall**, dev (crisis complaints that got the emergency banner) | — | **13 / 13**, false alarms 6.6% |
 | Right door, top-1, **human test** (teammate, Hinglish), n = 6 | 33.3% | **50.0%** (n is far too small to conclude anything) |
+| Right door, top-1, **human test** (friends: 12 Telugu + 1 Maithili), n = 13 | **7.7%** | **76.9%** (top-3 84.6%; Telugu alone 10/12) |
 | Scam campaign linking on the synthetic inbox (6 gold campaigns, 349 complaints) | — | precision **1.00**, recall 0.81, F1 **0.90** |
 | Abstains or asks a question instead of guessing, dev | — | 7.7% abstain, 2.4% clarify |
 | Latency per analysis, CPU, open weights, uncached (mean / p95) | — | **638 / 968 ms** (cached: 4 / 10 ms) |
@@ -283,4 +290,4 @@ extra/             screenshots, demo video
 
 ## Team
 
-TODO: team name, members, Techfest Team ID (TM-…) and Competition ID (BGA-…). In person or online.
+**Team Galat Number** (a wrong-number team building the right-door app): **Ayush Kant** and **Rajiv Kumar**, IIT Bombay. In person.

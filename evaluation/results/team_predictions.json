@@ -14,7 +14,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 16.9,
+    "latency_ms": 13.0,
     "model_calls": 0,
     "confidence": 0.6149,
     "raw_top": [
@@ -40,7 +40,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 46.8,
+    "latency_ms": 3.5,
     "model_calls": 0,
     "confidence": 0.5271,
     "raw_top": [
@@ -66,7 +66,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 10.2,
+    "latency_ms": 7.9,
     "model_calls": 0,
     "confidence": 0.4261,
     "raw_top": [
@@ -92,7 +92,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 15.2,
+    "latency_ms": 12.2,
     "model_calls": 0,
     "confidence": 0.4975,
     "raw_top": [
@@ -123,7 +123,7 @@
     ],
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 7.1,
+    "latency_ms": 8.3,
     "model_calls": 0,
     "confidence": 0.4919,
     "raw_top": [
@@ -150,7 +150,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 6.0,
+    "latency_ms": 9.9,
     "model_calls": 0,
     "confidence": 0.5168,
     "raw_top": [

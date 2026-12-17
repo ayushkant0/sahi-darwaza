@@ -1,0 +1,384 @@
+[
+  {
+    "id": "crowd_te_e5a26183ec",
+    "lang": "te",
+    "gold": "local_police",
+    "top": [
+      "local_police"
+    ],
+    "scores": [
+      0.6538
+    ],
+    "abstain": false,
+    "abstain_reason": null,
+    "clarify": null,
+    "crisis": [
+      "violence_now"
+    ],
+    "lang_pred": "te",
+    "latency_ms": 7.4,
+    "model_calls": 0,
+    "confidence": 0.6538,
+    "raw_top": [
+      "local_police",
+      "missing_person",
+      "complaint_against_police"
+    ],
+    "s1": 0.65382981300354,
+    "s2": 0.2985430955886841
+  },
+  {
+    "id": "crowd_te_bf7927546b",
+    "lang": "te",
+    "gold": "local_police",
+    "top": [
+      "local_police",
+      "mental_health_crisis"
+    ],
+    "scores": [
+      0.5875,
+      0.4345
+    ],
+    "abstain": false,
+    "abstain_reason": null,
+    "clarify": null,
+    "crisis": [],
+    "lang_pred": "te",
+    "latency_ms": 37.1,
+    "model_calls": 0,
+    "confidence": 0.5875,
+    "raw_top": [
+      "local_police",
+      "lost_stolen_phone",
+      "road_accident_traffic"
+    ],
+    "s1": 0.5875142812728882,
+    "s2": 0.34024906158447266
+  },
+  {
+    "id": "crowd_te_33b5c2db56",
+    "lang": "te",
+    "gold": "road_accident_traffic",
+    "top": [
+      "road_accident_traffic",
+      "municipal_civic"
+    ],
+    "scores": [
+      0.6218,
+      0.5217
+    ],
+    "abstain": false,
+    "abstain_reason": null,
+    "clarify": null,
+    "crisis": [],
+    "lang_pred": "te",
+    "latency_ms": 27.6,
+    "model_calls": 0,
+    "confidence": 0.6218,
+    "raw_top": [
+      "road_accident_traffic",
+      "local_police",
+      "child_protection"
+    ],
+    "s1": 0.6217755675315857,
+    "s2": 0.3380880653858185
+  },
+  {
+    "id": "crowd_te_b4a481d3c8",
+    "lang": "te",
+    "gold": "local_police",
+    "top": [
+      "local_police",
+      "banking_ombudsman",
+      "cyber_financial_fraud"
+    ],
+    "scores": [
+      0.4969,
+      0.4915,
+      0.4489
+    ],
+    "abstain": false,
+    "abstain_reason": null,
+    "clarify": null,
+    "crisis": [
+      "violence_now"
+    ],
+    "lang_pred": "te",
+    "latency_ms": 27.4,
+    "model_calls": 0,
+    "confidence": 0.4969,
+    "raw_top": [
+      "local_police",
+      "cyber_financial_fraud",
+      "banking_ombudsman"
+    ],
+    "s1": 0.49693042039871216,
+    "s2": 0.4489179849624634
+  },
+  {
+    "id": "crowd_te_ea8daaec1a",
+    "lang": "te",
+    "gold": "domestic_violence",
+    "top": [
+      "domestic_violence",
+      "local_police",
+      "senior_citizen"
+    ],
+    "scores": [
+      0.6227,
+      0.4992,
+      0.5076
+    ],
+    "abstain": false,
+    "abstain_reason": null,
+    "clarify": null,
+    "crisis": [
+      "violence_now"
+    ],
+    "lang_pred": "te",
+    "latency_ms": 22.1,
+    "model_calls": 0,
+    "confidence": 0.6227,
+    "raw_top": [
+      "domestic_violence",
+      "local_police",
+      "child_protection"
+    ],
+    "s1": 0.6226983070373535,
+    "s2": 0.42080751061439514
+  },
+  {
+    "id": "crowd_te_0d4b42129a",
+    "lang": "te",
+    "gold": "women_safety",
+    "top": [
+      "local_police",
+      "women_safety",
+      "domestic_violence"
+    ],
+    "scores": [
+      0.458,
+      0.4846,
+      0.4488
+    ],
+    "abstain": false,
+    "abstain_reason": null,
+    "clarify": null,
+    "crisis": [],
+    "lang_pred": "te",
+    "latency_ms": 28.7,
+    "model_calls": 0,
+    "confidence": 0.458,
+    "raw_top": [
+      "local_police",
+      "road_accident_traffic",
+      "women_safety"
+    ],
+    "s1": 0.45797133445739746,
+    "s2": 0.39165470004081726
+  },
+  {
+    "id": "crowd_te_a712899d8f",
+    "lang": "te",
+    "gold": "cyber_financial_fraud",
+    "top": [
+      "cyber_financial_fraud",
+      "banking_ombudsman",
+      "lost_stolen_phone"
+    ],
+    "scores": [
+      0.5964,
+      0.5039,
+      0.4739
+    ],
+    "abstain": false,
+    "abstain_reason": null,
+    "clarify": [
+      "cyber_financial_fraud",
+      "banking_ombudsman"
+    ],
+    "crisis": [],
+    "lang_pred": "te",
+    "latency_ms": 25.7,
+    "model_calls": 0,
+    "confidence": 0.5964,
+    "raw_top": [
+      "cyber_financial_fraud",
+      "banking_ombudsman",
+      "telecom_spam"
+    ],
+    "s1": 0.5963891744613647,
+    "s2": 0.5039157867431641,
+    "after_clarify": "cyber_financial_fraud"
+  },
+  {
+    "id": "crowd_te_d28a4132dc",
+    "lang": "te",
+    "gold": "cyber_harassment_extortion",
+    "top": [
+      "cyber_harassment_extortion"
+    ],
+    "scores": [
+      0.7272
+    ],
+    "abstain": false,
+    "abstain_reason": null,
+    "clarify": null,
+    "crisis": [],
+    "lang_pred": "te",
+    "latency_ms": 44.7,
+    "model_calls": 0,
+    "confidence": 0.7272,
+    "raw_top": [
+      "cyber_harassment_extortion",
+      "cyber_financial_fraud",
+      "telecom_spam"
+    ],
+    "s1": 0.7271535992622375,
+    "s2": 0.29556745290756226
+  },
+  {
+    "id": "crowd_te_bb2a3122a9",
+    "lang": "te",
+    "gold": "missing_person",
+    "top": [
+      "road_accident_traffic",
+      "women_safety"
+    ],
+    "scores": [
+      0.4672,
+      0.4311
+    ],
+    "abstain": false,
+    "abstain_reason": null,
+    "clarify": null,
+    "crisis": [],
+    "lang_pred": "te",
+    "latency_ms": 34.0,
+    "model_calls": 0,
+    "confidence": 0.4672,
+    "raw_top": [
+      "road_accident_traffic",
+      "child_protection",
+      "lost_stolen_phone"
+    ],
+    "s1": 0.4671843945980072,
+    "s2": 0.38232341408729553
+  },
+  {
+    "id": "crowd_te_a1da086112",
+    "lang": "te",
+    "gold": "domestic_violence",
+    "top": [
+      "domestic_violence",
+      "child_protection",
+      "legal_aid"
+    ],
+    "scores": [
+      0.6192,
+      0.4735,
+      0.5337
+    ],
+    "abstain": false,
+    "abstain_reason": null,
+    "clarify": null,
+    "crisis": [],
+    "lang_pred": "te",
+    "latency_ms": 59.6,
+    "model_calls": 0,
+    "confidence": 0.6192,
+    "raw_top": [
+      "domestic_violence",
+      "family_matrimonial",
+      "senior_citizen"
+    ],
+    "s1": 0.6192027926445007,
+    "s2": 0.36094930768013
+  },
+  {
+    "id": "crowd_te_30a683150b",
+    "lang": "te",
+    "gold": "land_revenue",
+    "top": [
+      "land_revenue",
+      "local_police"
+    ],
+    "scores": [
+      0.4762,
+      0.5083
+    ],
+    "abstain": false,
+    "abstain_reason": null,
+    "clarify": null,
+    "crisis": [],
+    "lang_pred": "te",
+    "latency_ms": 64.7,
+    "model_calls": 0,
+    "confidence": 0.4762,
+    "raw_top": [
+      "land_revenue",
+      "complaint_against_police",
+      "rent_tenancy"
+    ],
+    "s1": 0.47622308135032654,
+    "s2": 0.3527970612049103
+  },
+  {
+    "id": "crowd_te_63a3d3bc7f",
+    "lang": "te",
+    "gold": "child_protection",
+    "top": [
+      "child_protection",
+      "senior_citizen"
+    ],
+    "scores": [
+      0.6302,
+      0.4549
+    ],
+    "abstain": false,
+    "abstain_reason": null,
+    "clarify": null,
+    "crisis": [],
+    "lang_pred": "te",
+    "latency_ms": 35.4,
+    "model_calls": 0,
+    "confidence": 0.6302,
+    "raw_top": [
+      "child_protection",
+      "human_trafficking_bonded_labour",
+      "labour_wages"
+    ],
+    "s1": 0.6301987171173096,
+    "s2": 0.3643172085285187
+  },
+  {
+    "id": "crowd_mai_40e1a77462",
+    "lang": "mai-Latn",
+    "gold": "women_safety",
+    "top": [
+      "labour_wages",
+      "legal_aid",
+      "govt_services_grievance"
+    ],
+    "scores": [
+      0.3951,
+      0.249,
+      0.252
+    ],
+    "abstain": true,
+    "abstain_reason": "low_score",
+    "clarify": null,
+    "crisis": [],
+    "lang_pred": "hi-Latn",
+    "latency_ms": 76.6,
+    "model_calls": 0,
+    "confidence": 0.3951,
+    "raw_top": [
+      "labour_wages",
+      "local_police",
+      "human_trafficking_bonded_labour"
+    ],
+    "s1": 0.39512401819229126,
+    "s2": 0.3499089181423187
+  }
+]

@@ -2,14 +2,14 @@
 
 > How well does it send a complaint to the right door? Measured honestly: locked human-written test sets, a separate AI-drafted dev set used only for tuning, keyword-search baselines, a cost-weighted severe-misroute rate, crisis recall, a 22-language sanity check and every miss shown below. Every number here is reproducible with the commands at the end.
 
-Model: Param 2 Embedding (`param2-embedding`) via backend `local` (open weights `bharatgenai/Param2-Embedding-1.4B` on our CPU; no BharatGen API budget spent). Run: 2026-12-17T17:33:54+0530.
+Model: Param 2 Embedding (`param2-embedding`) via backend `local` (open weights `bharatgenai/Param2-Embedding-1.4B` on our CPU; no BharatGen API budget spent). Run: 2026-12-17T18:24:11+0530.
 
 ## Headline
 
 | set | n | top-1 | top-3 | BM25 top-1 | severe misroutes | crisis recall |
 |---|---|---|---|---|---|---|
 | Team-written test set (human, locked) | 6 | 50.0% | 66.7% | 33.3% | 16.7% | n/a |
-| Crowd test set (friends' replies, human, locked) | 0 | pending | | | | |
+| Crowd test set (friends' replies, human, locked) | 13 | 76.9% | 84.6% | 7.7% | 7.7% | 50.0% |
 | Dev set (AI-drafted, used to tune thresholds: NOT a test score) | 209 | 89.5% | 92.8% | 64.6% | 1.0% | 100.0% |
 
 ## Team-written test set (human, locked)
@@ -30,7 +30,7 @@ Severe misroute = a safety case sent to a civil/civic office or to no door, or a
 
 - Coverage (answered, not abstained): 100.0%; accuracy when answered: 50.0%; end-to-end decision accuracy: 50.0%
 - Clarifying question asked: 16.7%; after a correct answer top-1 becomes 66.7% (pair contained the right door 100.0%)
-- Latency per complaint (CPU, local open weights): mean 17.0 ms, p95 39.3 ms; model calls per complaint: 0.0 (embedding requests; batched text+clauses)
+- Latency per complaint (CPU, local open weights): mean 9.1 ms, p95 12.8 ms; model calls per complaint: 0.0 (embedding requests; batched text+clauses)
 
 **Per language**
 
@@ -76,6 +76,75 @@ Severe misroute = a safety case sent to a civil/civic office or to no door, or a
 Charts: `evaluation/results/team_per_language.svg`, `team_baselines.svg`, `team_coverage.svg`.
 
 
+## Crowd test set (friends' replies, human, locked)
+
+n = 13 complaints. Engine = the full product pipeline (`Engine.analyze`), officer-learned examples off.
+
+| system | top-1 | 95% CI | top-3 | macro-F1 | severe misroutes |
+|---|---|---|---|---|---|
+| **Sahi Darwaza (Param 2)** | **76.9%** | 50%–92% | 84.6% | 0.725 | 7.7% |
+| Majority class | 7.7% | 1%–33% | 7.7% | 0.016 | 0.0% |
+| BM25 keyword search (best view per door) | 7.7% | 1%–33% | 7.7% | 0.111 | 69.2% |
+| BM25 keyword search (one doc per door) | 7.7% | 1%–33% | 15.4% | 0.111 | 69.2% |
+| Hand-written keyword rules | 7.7% | 1%–33% | 7.7% | 0.111 | 69.2% |
+
+Severe misroute = a safety case sent to a civil/civic office or to no door, or a complaint about the police sent back to the police (rules in `evaluation/cost_matrix.yaml`).
+
+**Decisions as the citizen sees them**
+
+- Coverage (answered, not abstained): 92.3%; accuracy when answered: 83.3%; end-to-end decision accuracy: 76.9%
+- Clarifying question asked: 7.7%; after a correct answer top-1 becomes 76.9% (pair contained the right door 100.0%)
+- **Crisis recall: 50.0%** (4 crisis items; target 100%); false alarms on non-crisis items: 11.1%
+  - missed: `crowd_te_0d4b42129a` (te) "సార్, నేను ఆఫీసు నుంచి ఇంటికి వెళ్తుండగా ఇద్దరు వ్యక్తులు బైక్‌పై నా వెనకాల వస్తున్నారు. నేను ఏ దారిలో వెళ్లినా వాళ్లు కూడా అదే దారిలో వస్తున్నారు. కొంతదూరం తర్" → local_police
+  - missed: `crowd_te_bb2a3122a9` (te) "సార్, మా కాలనీలో స్కూల్ నుంచి ఇంటికి వస్తున్న ఒక చిన్న అమ్మాయిని గుర్తు తెలియని వ్యక్తి కారులో బలవంతంగా ఎక్కించుకుని తీసుకెళ్లడం చూశాను. ఆ అమ్మాయి అరుస్తున్నా అ" → road_accident_traffic
+- Latency per complaint (CPU, local open weights): mean 37.8 ms, p95 69.5 ms; model calls per complaint: 0.0 (embedding requests; batched text+clauses)
+
+**Per language**
+
+| language | n | top-1 | top-3 | severe | BM25 top-1 |
+|---|---|---|---|---|---|
+| mai-Latn | 1 | 0.0% | 0.0% | 100.0% | 0.0% |
+| Telugu | 12 | 83.3% | 91.7% | 0.0% | 8.3% |
+
+**Top confusions (expected → returned)**: women_safety → local_police ×1; missing_person → road_accident_traffic ×1; women_safety → labour_wages ×1
+
+**Weakest doors (F1)**: missing_person 0.00 (n=1), women_safety 0.00 (n=2), road_accident_traffic 0.67 (n=1), local_police 0.86 (n=3), child_protection 1.00 (n=1), cyber_financial_fraud 1.00 (n=1)
+
+**Ablations** (forced top-1 from door scores on the full text, no decision rules)
+
+| variant | top-1 | top-3 | macro-F1 |
+|---|---|---|---|
+| full (instruction, 2048-d, examples+mandate+counters) | 76.9% | 92.3% | 0.7249 |
+| no query instruction | 69.2% | 100.0% | 0.6138 |
+| dims 1024 | 76.9% | 100.0% | 0.7249 |
+| dims 256 | 76.9% | 100.0% | 0.7249 |
+| examples only (no mandate) | 76.9% | 84.6% | 0.7249 |
+| mandate only | 61.5% | 100.0% | 0.6445 |
+| without counter-examples | 76.9% | 100.0% | 0.713 |
+| clarify on: top-1 after a correct answer | 76.9% | n/a | n/a |
+
+**Robustness** (rule-generated noise; forced top-1 on the affected items)
+
+| perturbation | n | clean | noisy | drop | example |
+|---|---|---|---|---|---|
+| typos | 13 | 76.9% | 76.9% | 0.0% | `సార్, నిన్న రాత్రి మా కుటుంబం ఒక ఫంక్షన్‌కు వెళ్లి ఇంటికి తి` |
+| drop_matras | 12 | 83.3% | 66.7% | 16.7% | `సార్, నిన్న రత్ర మా కటుంబం ఒక ఫంక్షన్‌కు వళ్లి ఇంటికి తరిగ వ` |
+| romanise | 12 | 83.3% | 33.3% | 50.0% | `sar, ninna ratri ma kutumbam oka phamksan‌ku velli imtiki ti` |
+| truncate | 13 | 76.9% | 76.9% | 0.0% | `సార్, నిన్న రాత్రి మా కుటుంబం ఒక ఫంక్షన్‌కు వెళ్లి ఇంటికి తి` |
+| all_caps | 1 | 0.0% | 0.0% | 0.0% | `HUM GHAR SA OFFICE JAA RAHAL CHHALHU. RASTA ME HUM DEKHLI JE` |
+| sms_emoji | 13 | 76.9% | 76.9% | 0.0% | `సార్, నిన్న రాత్రి మా కుటుంబం ఒక ఫంక్షన్‌కు వెళ్లి ఇంటికి తి` |
+
+**Failure gallery** (3 of 3 top-1 misses, unedited)
+
+| id | lang | complaint | expected | returned (top-3) |
+|---|---|---|---|---|
+| crowd_te_0d4b42129a | te | సార్, నేను ఆఫీసు నుంచి ఇంటికి వెళ్తుండగా ఇద్దరు వ్యక్తులు బైక్‌పై నా వెనకాల వస్తున్నారు. నేను ఏ దారిలో వెళ్లినా వాళ్లు కూడా అదే దారిలో వస్తున్నారు. కొంతదూరం తర్వాత నాతో అసభ్యంగా మాట్లాడటం మొదలుపెట్టారు. వాళ్ల ప్రవర్తన చూ | women_safety | local_police, women_safety, domestic_violence |
+| crowd_te_bb2a3122a9 | te | సార్, మా కాలనీలో స్కూల్ నుంచి ఇంటికి వస్తున్న ఒక చిన్న అమ్మాయిని గుర్తు తెలియని వ్యక్తి కారులో బలవంతంగా ఎక్కించుకుని తీసుకెళ్లడం చూశాను. ఆ అమ్మాయి అరుస్తున్నా అతను ఆపకుండా వెళ్లిపోయాడు. కారు నంబర్‌లోని కొన్ని అంకెలు మాత్ | missing_person | road_accident_traffic, women_safety |
+| crowd_mai_40e1a77462 | mai-Latn | Hum ghar sa office jaa rahal chhalhu. Rasta me hum dekhli je dui go aadmi hamar pichha karait rahal chhal. Oin sab ke vyavhaar hamar theek nai lagal, aa hum daray lagli. | women_safety | labour_wages, legal_aid, govt_services_grievance · abstain |
+
+Charts: `evaluation/results/crowd_per_language.svg`, `crowd_baselines.svg`, `crowd_coverage.svg`.
+
+
 ## Dev set (AI-drafted, used to tune thresholds: NOT a test score)
 
 n = 209 complaints. Engine = the full product pipeline (`Engine.analyze`), officer-learned examples off.
@@ -95,7 +164,7 @@ Severe misroute = a safety case sent to a civil/civic office or to no door, or a
 - Coverage (answered, not abstained): 91.9%; accuracy when answered: 92.7%; end-to-end decision accuracy: 89.0%
 - Clarifying question asked: 2.4%; after a correct answer top-1 becomes 89.5% (pair contained the right door 100.0%)
 - **Crisis recall: 100.0%** (13 crisis items; target 100%); false alarms on non-crisis items: 6.6%
-- Latency per complaint (CPU, local open weights): mean 10.5 ms, p95 44.3 ms; model calls per complaint: 0.0 (embedding requests; batched text+clauses)
+- Latency per complaint (CPU, local open weights): mean 6.7 ms, p95 17.1 ms; model calls per complaint: 0.0 (embedding requests; batched text+clauses)
 
 **Per language**
 
@@ -288,6 +357,7 @@ Scored against the gold labels of the synthetic demo inbox (`data/demo/seed_comp
 
 - dev: 209 items vs 527 knowledge-pack examples, 24 flagged (any shared 5-word sequence or trigram Jaccard ≥ 0.5). Flagged: dev_0001, dev_0024, dev_0025, dev_0028, dev_0029, dev_0032, dev_0036, dev_0043, dev_0045, dev_0053
 - team: 6 items vs 527 knowledge-pack examples, 1 flagged (any shared 5-word sequence or trigram Jaccard ≥ 0.5). Flagged: team_ee4559560a
+- crowd: 13 items vs 527 knowledge-pack examples, 0 flagged (any shared 5-word sequence or trigram Jaccard ≥ 0.5).
 
 ## Limitations (plainly)
 

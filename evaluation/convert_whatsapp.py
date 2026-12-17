@@ -285,6 +285,16 @@ def main(argv=None) -> dict:
     review: list[str] = []
     team = _merge_csv("team", raw, convert_team(team_files, stats, review), stats)
     crowd = _merge_csv("crowd", raw, convert_friends(friend_files, stats, review), stats)
+    # Replies that did not follow the 1-18 format (e.g. a friend's own titled list), labelled by the team
+    # from the writer's own title: data/eval/crowd_labelled.jsonl (tracked, label_source on every row).
+    lab = DATA_EVAL / "crowd_labelled.jsonl"
+    if lab.exists():
+        seen = {norm_key(r["text"]) for r in crowd}
+        for r in read_jsonl(lab):
+            if norm_key(r["text"]) not in seen:
+                crowd.append(r)
+                seen.add(norm_key(r["text"]))
+                stats["crowd_team_labelled"] += 1
     stats["team_written"], stats["crowd_written"] = len(team), len(crowd)
     stats["review_lines"] = len(review)
     for r in team:

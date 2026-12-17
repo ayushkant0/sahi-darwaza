@@ -1,7 +1,7 @@
 {
   "backend": "local",
   "model": "param2-embedding",
-  "started": "2026-12-17T17:33:54+0530",
+  "started": "2026-12-17T18:24:11+0530",
   "sets": {
     "dev": {
       "n": 209,
@@ -10,6 +10,10 @@
     "team": {
       "n": 6,
       "file": "evaluation/results/team.json"
+    },
+    "crowd": {
+      "n": 13,
+      "file": "evaluation/results/crowd.json"
     },
     "in22": {
       "files": [
@@ -262,13 +266,19 @@
           "max_trigram_jaccard": 0.115
         }
       ]
+    },
+    "crowd": {
+      "n_items": 13,
+      "n_examples": 527,
+      "n_flagged": 0,
+      "flagged": []
     }
   },
   "embed_client_stats": {
     "requests": 0,
     "inputs_sent": 0,
-    "cache_hits": 2819,
+    "cache_hits": 2979,
     "cache_misses": 0
   },
-  "finished": "2026-12-17T17:34:05+0530"
+  "finished": "2026-12-17T18:24:23+0530"
 }
