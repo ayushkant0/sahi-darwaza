@@ -1,0 +1,200 @@
+version: 1
+source: ai-drafted
+levels:
+  3:
+    prototypes:
+      en:
+      - Someone is attacking me right now
+      - My child is missing and it is getting late
+      - I took poison and feel very sick
+      - He has a gun and is threatening to shoot us
+      hi:
+      - कोई मुझे अभी मार रहा है, जल्दी मदद चाहिए
+      - मेरा बच्चा गायब है और रात होने वाली है
+      - मैंने ज़हर खा लिया है और तबीयत बहुत खराब है
+      - उसके पास बंदूक है और गोली मारने की धमकी दे रहा है
+      hi-Latn:
+      - koi mujhe abhi maar raha hai jaldi madad
+      - bachha gayab hai aur raat hone wali hai
+      - maine zehar kha liya hai bahut bura lag raha
+      - uske paas bandook hai goli maarne ki dhamki de raha
+  2:
+    prototypes:
+      en:
+      - I lost money to a scammer about an hour ago
+      - They are still calling and threatening me today
+      - It happened this morning and the thief is still nearby
+      - My account was emptied just now and the fraudster is still on the line
+      hi:
+      - एक घंटे पहले ठग ने मेरे खाते से पैसे निकाल लिए
+      - वे आज भी फोन करके धमकी दे रहे हैं
+      - आज सुबह हुआ और चोर अभी आसपास ही है
+      - अभी खाता खाली हुआ है और ठग अभी भी लाइन पर है
+      hi-Latn:
+      - ek ghante pehle thag ne account se paisa nikal liya
+      - wo aaj bhi call karke dhamki de rahe hai
+      - aaj subah hua chor abhi aas paas hi hai
+      - abhi account khali hua thug line pe hai
+  1:
+    prototypes:
+      en:
+      - My landlord has not returned my deposit for two months
+      - The company has been delaying my salary for weeks
+      - Garbage has not been collected for several days
+      - My pension has been stuck since last month
+      hi:
+      - मकान मालिक ने दो महीने से डिपॉज़िट नहीं लौटाया
+      - कंपनी हफ्तों से मेरी तनख्वाह टाल रही है
+      - कई दिनों से कचरा नहीं उठा है
+      - मेरी पेंशन पिछले महीने से रुकी है
+      hi-Latn:
+      - malik ne 2 mahine se deposit wapas nahi kiya
+      - company hafto se salary taal rahi hai
+      - kai dino se kachra nahi utha
+      - meri pension pichhle mahine se ruki hai
+signals:
+  weapons:
+    en:
+    - knife
+    - gun
+    - pistol
+    - sword
+    - axe
+    - rod
+    - acid
+    - petrol
+    - kerosene
+    - weapon
+    - blade
+    - rifle
+    hi:
+    - चाकू
+    - बंदूक
+    - पिस्तौल
+    - तलवार
+    - कुल्हाड़ी
+    - सरिया
+    - तेज़ाब
+    - पेट्रोल
+    - मिट्टी का तेल
+    - हथियार
+    - छुरी
+    - कट्टा
+    hi-Latn:
+    - chaku
+    - bandook
+    - pistol
+    - talwar
+    - kulhadi
+    - saria
+    - tezaab
+    - petrol
+    - hathiyar
+    - churi
+    - katta
+    - dang
+  minors:
+    en:
+    - child
+    - minor
+    - kid
+    - baby
+    - toddler
+    - boy
+    - girl
+    - school
+    - years old
+    - year old
+    - teenager
+    - student
+    hi:
+    - बच्चा
+    - बच्ची
+    - नाबालिग
+    - बेटा
+    - बेटी
+    - स्कूल
+    - साल का
+    - साल की
+    - किशोर
+    - छात्र
+    hi-Latn:
+    - bachha
+    - bachhi
+    - bachchi
+    - nabalig
+    - beta
+    - beti
+    - school
+    - saal ka
+    - saal ki
+    - kishor
+  ongoing:
+    en:
+    - right now
+    - just now
+    - still
+    - again and again
+    - keeps
+    - every day
+    - outside my house
+    - at this moment
+    - tonight
+    - is happening
+    hi:
+    - अभी
+    - अभी-अभी
+    - अब भी
+    - बार-बार
+    - रोज़
+    - घर के बाहर
+    - इस समय
+    - आज रात
+    - हो रहा है
+    - लगातार
+    hi-Latn:
+    - abhi
+    - abhi abhi
+    - ab bhi
+    - baar baar
+    - roz
+    - ghar ke bahar
+    - is waqt
+    - aaj raat
+    - ho raha hai
+    - lagatar
+  money_just_lost:
+    en:
+    - just now
+    - an hour ago
+    - this morning
+    - minutes ago
+    - debited
+    - deducted
+    - transferred
+    - sent money
+    - lost money
+    - withdrawn
+    - emptied
+    hi:
+    - अभी
+    - एक घंटे पहले
+    - आज सुबह
+    - कुछ मिनट पहले
+    - कट गए
+    - निकल गए
+    - ट्रांसफर किया
+    - पैसे भेजे
+    - पैसे गए
+    - खाता खाली
+    hi-Latn:
+    - abhi
+    - ek ghante pehle
+    - aaj subah
+    - kuch minute pehle
+    - kat gaye
+    - nikal gaye
+    - transfer kiya
+    - paise bheje
+    - paise gaye
+    - account khali

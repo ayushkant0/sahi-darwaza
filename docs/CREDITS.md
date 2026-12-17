@@ -8,3 +8,11 @@ All door texts, cards and IVR prompts in `data/packs/core/` are **ai-drafted** (
 - `gazetteers/states_districts.csv`: Wikipedia, "List of districts in India" (CC BY-SA 4.0), fetched 17 Dec 2026, parsed into state,district.
 - `gazetteers/upi_handles.txt`: NPCI's member list could not be read by machine (the page is rendered by JavaScript), so the list was compiled from well-known PSP handles plus Wikipedia, "List of Unified Payments Interface applications" (CC BY-SA 4.0). Review before relying on it.
 - `gazetteers/apps.txt`: a hand-made list of apps and platforms commonly named in complaints.
+
+## Text rules (`sahi.text`)
+- **indic_transliteration** (sanscript), MIT licence: rule-based transliteration between Indic scripts and to ISO 15919 / ITRANS Latin. https://github.com/indic-transliteration/indic_transliteration_py
+- **regex** (mrab-regex), Apache-2.0: Unicode property regexes.
+- Language-ID marker lists are hand-written. During development they were cross-checked (frequency lists, and accuracy measured) against public data, which is **not shipped** and not used at runtime:
+  - FLORES-200 dev/devtest (Meta AI, CC-BY-SA-4.0), https://github.com/facebookresearch/flores
+  - IndicCorp v2 samples for Bodo and Dogri (AI4Bharat), https://huggingface.co/datasets/ai4bharat/IndicCorpV2
+- UPI PSP handle list: compiled by hand from public NPCI/bank app handles; extended at runtime from `data/packs/core/gazetteers/upi_handles.txt` if present.

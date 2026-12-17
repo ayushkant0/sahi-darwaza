@@ -65,7 +65,9 @@ class Scores:
 
 class DoorIndex:
     def __init__(self, n_doors: int, ex_vecs: np.ndarray, ex_door: np.ndarray, mand_vecs: np.ndarray,
-                 mand_door: np.ndarray, *, knn_k: int, ex_topm: int, w_knn: float, w_max: float, w_mandate: float):
+                 mand_door: np.ndarray, *, knn_k: int, ex_topm: int, w_knn: float, w_max: float, w_mandate: float,
+                 near_dup: float = 0.97):
+        self.near_dup = float(near_dup)
         self.n_doors = n_doors
         self.ex = np.ascontiguousarray(ex_vecs, dtype=np.float32)
         self.ex_door = np.asarray(ex_door, dtype=np.int64)
@@ -107,6 +109,7 @@ class DoorIndex:
                 cnt = valid.sum(axis=2)
                 tot = np.where(valid, part, 0.0).sum(axis=2)
                 topm = np.where(cnt > 0, tot / np.maximum(cnt, 1), 0.0)
+            best1 = np.where(self.has_ex[None, :], per.max(axis=2), 0.0)
             k = self.k
             nn = np.argpartition(-S, k - 1, axis=1)[:, :k] if k < self.n_ex else np.tile(np.arange(self.n_ex), (nq, 1))
             nn_s = np.maximum(S[rows, nn], 0.0)
@@ -115,6 +118,7 @@ class DoorIndex:
             knn /= k
         else:
             S = np.zeros((nq, 0), np.float32)
+            best1 = np.zeros((nq, nd), np.float32)
             topm = np.zeros((nq, nd), np.float32)
             knn = np.zeros((nq, nd), np.float32)
         if self.n_m:
@@ -126,6 +130,8 @@ class DoorIndex:
             M = np.zeros((nq, 0), np.float32)
             mand = np.zeros((nq, nd), np.float32)
         comb = self.w[0] * knn + self.w[1] * topm + self.w[2] * mand
+        # near-duplicate of a known example (e.g. an officer-taught one): trust it directly
+        comb = np.where(best1 >= self.near_dup, np.maximum(comb, best1), comb)
         return Scores(combined=comb.astype(np.float32), knn=knn.astype(np.float32), topm=topm.astype(np.float32),
                       mandate=mand.astype(np.float32), ex_sims=S, mand_sims=M)
 

@@ -50,6 +50,7 @@ class EngineConfig:
     w_max: float = 0.3
     w_mandate: float = 0.2
     mandate_langs: tuple[str, ...] = ("en", "hi")     # which mandate translations become views
+    near_dup: float = 0.97                            # an example this similar sets the door score directly
     use_counter: bool = True                          # counter-examples vote for their belongs_to door
     use_learned: bool = True                          # officer-added examples (learning loop)
 

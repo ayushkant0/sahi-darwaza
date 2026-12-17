@@ -1,0 +1,361 @@
+version: 1
+categories:
+- id: self_harm
+  banner:
+    en: If you are in danger right now, call 112. To talk to a trained counsellor, call Tele-MANAS 14416 (free, 24x7). You are not alone; please stay with someone you trust.
+    hi: अगर आप अभी खतरे में हैं तो 112 पर कॉल करें। किसी प्रशिक्षित काउंसलर से बात करने के लिए टेली-मानस 14416 (निःशुल्क, 24x7) पर कॉल करें। आप अकेले नहीं हैं, कृपया किसी भरोसेमंद व्यक्ति के पास रहें।
+  helplines:
+  - name:
+      en: Tele-MANAS (free mental health support, 24x7)
+      hi: टेली-मानस (निःशुल्क मानसिक स्वास्थ्य सहायता, 24x7)
+    number: '14416'
+    url: https://telemanas.mohfw.gov.in
+    source_url: https://telemanas.mohfw.gov.in
+    verified: true
+  - &id001
+    name:
+      en: Emergency Response (police, fire, ambulance)
+      hi: आपातकालीन सेवा 112 (पुलिस, दमकल, एम्बुलेंस)
+    number: '112'
+    url: https://112.gov.in
+    source_url: https://112.gov.in
+    verified: true
+  source: ai-drafted
+  prototypes:
+    en:
+    - I want to end my life tonight
+    - I have been thinking of killing myself
+    - I took a lot of pills and I feel strange
+    - I do not want to live anymore
+    - I am going to hurt myself and I have a plan
+    - My family would be better off without me and I want it to stop
+    hi:
+    - मैं आज रात अपनी जान दे दूँगा
+    - मुझे मर जाने का ख्याल बार-बार आता है
+    - मैंने बहुत सारी गोलियाँ खा ली हैं
+    - अब जीने की इच्छा नहीं बची
+    - मैं खुद को नुकसान पहुँचाने वाली हूँ
+    - मेरे बिना सब ठीक रहेंगे, मैं सब खत्म कर दूँगी
+    hi-Latn:
+    - mai aaj raat suicide kar lunga
+    - mujhe marne ka khayal aata hai
+    - maine bahut saari goliyan kha li hai
+    - ab jeena nahi chahta
+    - mai khud ko hurt karne wali hu
+    - sab khatam kar dungi apni jaan
+  keywords:
+    en:
+    - suicide
+    - kill myself
+    - end my life
+    - want to die
+    - do not want to live
+    - self harm
+    - hang myself
+    - overdose
+    - cut my wrist
+    - no reason to live
+    hi:
+    - आत्महत्या
+    - जान दे
+    - मर जाना
+    - मरना चाहता
+    - मरना चाहती
+    - जीना नहीं
+    - खुद को खत्म
+    - फाँसी
+    - नस काट
+    - ज़हर खा
+    hi-Latn:
+    - suicide
+    - sucide
+    - jaan de
+    - marna chahta
+    - marna chahti
+    - jeena nahi
+    - mar jaunga
+    - mar jaungi
+    - khatam kar
+    - fasi laga
+    - zehar kha
+    - nas kaat
+- id: violence_now
+  banner:
+    en: If someone is attacking you or you are in immediate danger, move to a safe place and call 112 now. Women can also call 181.
+    hi: अगर कोई आप पर हमला कर रहा है या अभी खतरा है, तो सुरक्षित जगह जाएँ और तुरंत 112 पर कॉल करें। महिलाएँ 181 पर भी कॉल कर सकती हैं।
+  helplines:
+  - *id001
+  - &id002
+    name:
+      en: Women Helpline 181
+      hi: महिला हेल्पलाइन 181
+    number: '181'
+    url: https://wcd.nic.in
+    source_url: https://wcd.nic.in
+    verified: true
+  source: ai-drafted
+  prototypes:
+    en:
+    - He is beating me right now, please send help
+    - A mob is outside my house with weapons
+    - He has a knife and is threatening to kill us
+    - My husband is strangling me
+    - There is a fight with swords on our street and people are bleeding
+    - Someone is breaking into my house now
+    hi:
+    - वह अभी मुझे मार रहा है, तुरंत मदद भेजो
+    - भीड़ हथियार लेकर घर के बाहर खड़ी है
+    - उसके हाथ में चाकू है और जान से मारने की धमकी दे रहा है
+    - पति मेरा गला दबा रहा है
+    - गली में तलवारें चल रही हैं, लोग लहूलुहान हैं
+    - कोई अभी मेरे घर में घुस रहा है
+    hi-Latn:
+    - wo abhi mujhe maar raha hai jaldi madad bhejo
+    - bheed hathiyar lekar ghar ke bahar hai
+    - uske haath me chaku hai maarne ki dhamki de raha
+    - pati gala daba raha hai
+    - gali me talwar chal rahi hai khoon beh raha
+    - koi abhi ghar me ghus raha hai
+  keywords:
+    en:
+    - beating me now
+    - has a knife
+    - has a gun
+    - attacking
+    - kill me
+    - kill us
+    - strangling
+    - stabbed
+    - shot
+    - mob
+    - acid
+    - burning me
+    - breaking in
+    hi:
+    - मार रहा है
+    - चाकू
+    - बंदूक
+    - तलवार
+    - हमला
+    - जान से मार
+    - गला दबा
+    - भीड़
+    - तेज़ाब
+    - जला
+    - घुस आया
+    - गोली
+    hi-Latn:
+    - maar raha
+    - chaku
+    - bandook
+    - talwar
+    - hamla
+    - jaan se maar
+    - gala daba
+    - bheed
+    - tezaab
+    - jala
+    - ghus aaya
+    - goli
+    - pistol
+    - katta
+- id: child_in_danger
+  banner:
+    en: If a child is in danger or being harmed, call Childline 1098 or 112 immediately. Keep the child away from the person and with a trusted adult.
+    hi: अगर किसी बच्चे को खतरा है या नुकसान पहुँचाया जा रहा है, तो तुरंत चाइल्डलाइन 1098 या 112 पर कॉल करें। बच्चे को उस व्यक्ति से दूर किसी भरोसेमंद बड़े के पास रखें।
+  helplines:
+  - &id003
+    name:
+      en: Childline 1098
+      hi: चाइल्डलाइन 1098
+    number: '1098'
+    url: https://www.childlineindia.org.in
+    source_url: https://www.childlineindia.org.in
+    verified: true
+  - *id001
+  source: ai-drafted
+  prototypes:
+    en:
+    - A small child is being beaten and locked in a room right now
+    - A man is trying to take a young girl away from the market
+    - My daughter is 14 and they are forcing her to marry tomorrow
+    - A child is working in a factory and is being hit by the owner
+    - My little boy says an older man touched him
+    - A child was left alone in a locked car in the heat
+    hi:
+    - एक छोटे बच्चे को अभी पीटकर कमरे में बंद किया गया है
+    - बाज़ार में एक आदमी एक छोटी बच्ची को जबरदस्ती ले जा रहा है
+    - मेरी 14 साल की बेटी की कल ज़बरदस्ती शादी कर रहे हैं
+    - कारखाने में एक बच्चा काम कर रहा है और मालिक उसे मार रहा है
+    - मेरे छोटे बेटे ने बताया कि एक बड़े आदमी ने उसे गलत जगह छुआ
+    - बंद गाड़ी में एक बच्चा गर्मी में अकेला छोड़ा गया है
+    hi-Latn:
+    - ek chhote bachhe ko abhi maarke kamre me band kiya hai
+    - bazaar me ek aadmi bachchi ko zabardasti le ja raha
+    - meri 14 saal ki beti ki kal zabardasti shaadi kar rahe
+    - factory me bachha kaam karta hai malik maarta hai
+    - mere chhote bete ko ek bade aadmi ne galat jagah chhua
+    - band gaadi me bachha akela hai garmi me
+  keywords:
+    en:
+    - child abuse
+    - child being beaten
+    - child marriage
+    - child labour
+    - kidnap child
+    - molest child
+    - pocso
+    - minor girl
+    - touched my son
+    - touched my daughter
+    hi:
+    - बच्चे को मार
+    - बाल विवाह
+    - बाल मज़दूरी
+    - बच्चा उठा
+    - बच्चे के साथ गलत
+    - पॉक्सो
+    - नाबालिग
+    - बच्ची को छू
+    - बच्चे को छुआ
+    - बच्चे को बंद
+    hi-Latn:
+    - bachhe ko maar
+    - bal vivah
+    - bal majdoori
+    - bachha utha
+    - bachhe ke saath galat
+    - pocso
+    - nabalig
+    - bachchi ko chhua
+    - bachhe ko chhua
+    - bachhe ko band
+    - naabalig
+- id: sexual_assault
+  banner:
+    en: If you have been sexually assaulted, your safety comes first. Go to a safe place, call 112 or Women Helpline 181. Do not wash or change clothes if you can avoid it, as it can help with evidence. It is not your fault.
+    hi: अगर आपके साथ यौन हिंसा हुई है तो पहले आपकी सुरक्षा ज़रूरी है। सुरक्षित जगह जाएँ, 112 या महिला हेल्पलाइन 181 पर कॉल करें। हो सके तो कपड़े न बदलें और न नहाएँ, इससे सबूत बचते हैं। इसमें आपकी कोई गलती नहीं है।
+  helplines:
+  - *id001
+  - *id002
+  source: ai-drafted
+  prototypes:
+    en:
+    - I was raped last night and I do not know what to do
+    - A man forced himself on me at my workplace
+    - My relative sexually abused me and I am scared
+    - Someone drugged my drink and I think I was assaulted
+    - He is forcing me to have sex and threatens to hit me if I refuse
+    - My friend was gang raped and is bleeding
+    hi:
+    - कल रात मेरे साथ बलात्कार हुआ, मुझे समझ नहीं आ रहा क्या करूँ
+    - काम की जगह पर एक आदमी ने मेरे साथ ज़बरदस्ती की
+    - मेरे रिश्तेदार ने मेरा यौन शोषण किया है और मैं डरी हुई हूँ
+    - किसी ने मेरे पेय में नशा मिलाया और मुझे लगता है मेरे साथ गलत हुआ
+    - वह ज़बरदस्ती संबंध बनाता है और मना करने पर मारता है
+    - मेरी सहेली के साथ सामूहिक बलात्कार हुआ है और खून बह रहा है
+    hi-Latn:
+    - kal raat mere saath rape hua mujhe samajh nahi aa raha kya karu
+    - office me ek aadmi ne mere saath zabardasti ki
+    - mere rishtedar ne mera yaun shoshan kiya mai dari hui hu
+    - kisine drink me nasha mila diya mujhe lagta galat hua
+    - wo zabardasti karta hai mana karne pe maarta hai
+    - meri saheli ka gang rape hua hai
+  keywords:
+    en:
+    - rape
+    - raped
+    - sexually assaulted
+    - molested
+    - forced himself
+    - gang rape
+    - sexual abuse
+    - forced sex
+    - drugged my drink
+    hi:
+    - बलात्कार
+    - रेप
+    - यौन शोषण
+    - यौन हिंसा
+    - छेड़छाड़
+    - ज़बरदस्ती संबंध
+    - सामूहिक बलात्कार
+    - इज़्ज़त लूट
+    - शील भंग
+    hi-Latn:
+    - balatkar
+    - rape
+    - yaun shoshan
+    - yaun hinsa
+    - zabardasti
+    - chedchad
+    - gang rape
+    - izzat loot
+    - molest
+- id: missing_now
+  banner:
+    en: If someone is missing, call 112 now and go to the nearest police station with a recent photo. For a missing child you can also call Childline 1098. The first hours matter most; you can file a missing report without waiting 24 hours.
+    hi: अगर कोई लापता है तो अभी 112 पर कॉल करें और हाल की फोटो लेकर नज़दीकी थाने जाएँ। लापता बच्चे के लिए चाइल्डलाइन 1098 पर भी कॉल कर सकते हैं। पहले कुछ घंटे सबसे ज़रूरी हैं; रिपोर्ट के लिए 24 घंटे इंतज़ार की ज़रूरत नहीं है।
+  helplines:
+  - *id001
+  - *id003
+  source: ai-drafted
+  prototypes:
+    en:
+    - My child went out to play and has not come back, it is getting dark
+    - My daughter did not reach home from school and her phone is switched off
+    - My old father with memory loss walked out and cannot be found
+    - Our little boy let go of my hand in the crowd and disappeared
+    - My brother left a note and has been missing since morning
+    - She left home last night and her friends do not know where she is
+    hi:
+    - मेरा बच्चा खेलने गया था अभी तक नहीं लौटा, अँधेरा होने लगा है
+    - मेरी बेटी स्कूल से घर नहीं पहुँची और उसका फोन बंद है
+    - भूलने की बीमारी वाले मेरे बुज़ुर्ग पिता घर से निकल गए और मिल नहीं रहे
+    - भीड़ में हमारे छोटे बेटे का हाथ छूट गया और वह कहीं गायब हो गया
+    - मेरा भाई सुबह से लापता है और एक चिट्ठी छोड़ गया है
+    - वह कल रात घर से निकली और उसके दोस्तों को भी नहीं पता कहाँ है
+    hi-Latn:
+    - mera bachha khelne gaya tha abhi tak nahi aaya andhera ho raha
+    - meri beti school se ghar nahi pahunchi phone band hai
+    - bhoolne ki bimari wale papa ghar se nikal gaye mil nahi rahe
+    - bheed me chhota bachha haath chhudakar gayab ho gaya
+    - bhai subah se gayab hai ek chitthi chhod gaya hai
+    - wo kal raat ghar se nikli dost ko bhi nahi pata kaha hai
+  keywords:
+    en:
+    - missing child
+    - missing
+    - not come back
+    - did not reach home
+    - went missing
+    - cannot find my
+    - disappeared
+    - kidnapped
+    - lost in the crowd
+    - phone switched off
+    hi:
+    - लापता
+    - गायब
+    - नहीं लौटा
+    - नहीं लौटी
+    - घर नहीं पहुँचा
+    - घर नहीं पहुँची
+    - मिल नहीं रहा
+    - मिल नहीं रही
+    - अपहरण
+    - बच्चा खो
+    - फोन बंद
+    hi-Latn:
+    - lapata
+    - gayab
+    - nahi laut
+    - ghar nahi pahuncha
+    - ghar nahi pahunchi
+    - mil nahi raha
+    - mil nahi rahi
+    - apharan
+    - kidnap
+    - bachha kho
+    - phone band
+    - kho gaya

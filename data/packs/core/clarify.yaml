@@ -1,0 +1,436 @@
+version: 1
+pairs:
+- doors:
+  - cyber_financial_fraud
+  - banking_ombudsman
+  question:
+    en: Did someone trick you into paying or sharing a code, or did the bank or machine make a mistake?
+    hi: क्या किसी ने आपको बहला कर पैसे या कोड लिए, या बैंक/मशीन की गलती हुई?
+  source: ai-drafted
+  options:
+  - label:
+      en: Someone tricked me or used my OTP/PIN
+      hi: किसी ने धोखे से मेरा ओटीपी/पिन लिया
+    door: cyber_financial_fraud
+  - label:
+      en: Bank or ATM/UPI error, no one cheated me
+      hi: बैंक या एटीएम/यूपीआई की गलती, किसी ने ठगा नहीं
+    door: banking_ombudsman
+  - label: &id001
+      en: Not sure
+      hi: पता नहीं
+    door: null
+- doors:
+  - local_police
+  - domestic_violence
+  question:
+    en: Is the person who hurt or threatened you part of your own family or household?
+    hi: क्या मारने या धमकाने वाला आपके अपने परिवार या घर का सदस्य है?
+  source: ai-drafted
+  options:
+  - label:
+      en: No, a neighbour, stranger or outsider
+      hi: नहीं, पड़ोसी, अनजान या बाहरी व्यक्ति
+    door: local_police
+  - label:
+      en: Yes, husband, in-laws or family at home
+      hi: हाँ, पति, ससुराल या घर के लोग
+    door: domestic_violence
+  - label: *id001
+    door: null
+- doors:
+  - consumer
+  - cyber_financial_fraud
+  question:
+    en: Did the seller or website really exist and send something poor, or did they vanish or trick you?
+    hi: क्या विक्रेता असली था और खराब सामान/सेवा दी, या वह ठग निकला और गायब हो गया?
+  source: ai-drafted
+  options:
+  - label:
+      en: A real seller, poor product or no refund
+      hi: असली विक्रेता, खराब सामान या रिफंड नहीं
+    door: consumer
+  - label:
+      en: Fake person or site, vanished or tricked me
+      hi: फर्जी व्यक्ति या साइट, गायब या ठगी
+    door: cyber_financial_fraud
+  - label: *id001
+    door: null
+- doors:
+  - labour_wages
+  - human_trafficking_bonded_labour
+  question:
+    en: Can you leave the work place freely if you want?
+    hi: क्या आप चाहें तो काम की जगह छोड़कर जा सकते हैं?
+  source: ai-drafted
+  options:
+  - label:
+      en: Yes, but my pay or dues are not given
+      hi: हाँ, लेकिन मेरी मजदूरी या बकाया नहीं मिल रहा
+    door: labour_wages
+  - label:
+      en: No, I am held, threatened or kept to repay a debt
+      hi: नहीं, मुझे रोका, धमकाया या कर्ज़ के बदले रखा गया है
+    door: human_trafficking_bonded_labour
+  - label: *id001
+    door: null
+- doors:
+  - rent_tenancy
+  - land_revenue
+  question:
+    en: Is this about rent or a deposit with a landlord, or about who owns or measures the land?
+    hi: क्या यह मकान मालिक से किराये/डिपॉज़िट का मामला है, या ज़मीन के मालिकाना हक/नाप का?
+  source: ai-drafted
+  options:
+  - label:
+      en: Rent, deposit or eviction
+      hi: किराया, डिपॉज़िट या घर खाली कराना
+    door: rent_tenancy
+  - label:
+      en: Land ownership, records or boundary
+      hi: ज़मीन का मालिकाना हक, रिकॉर्ड या सीमा
+    door: land_revenue
+  - label: *id001
+    door: null
+- doors:
+  - family_matrimonial
+  - domestic_violence
+  question:
+    en: Is there beating, threats or abuse at home?
+    hi: क्या घर में मारपीट, धमकी या प्रताड़ना हो रही है?
+  source: ai-drafted
+  options:
+  - label:
+      en: No, it is a divorce, money or custody matter
+      hi: नहीं, यह तलाक, खर्चे या कस्टडी का मामला है
+    door: family_matrimonial
+  - label:
+      en: Yes, I am being hurt or threatened
+      hi: हाँ, मुझे मारा या धमकाया जा रहा है
+    door: domestic_violence
+  - label: *id001
+    door: null
+- doors:
+  - complaint_against_police
+  - local_police
+  question:
+    en: Is your complaint about a police officer's behaviour, or about a crime you want to report?
+    hi: क्या आपकी शिकायत किसी पुलिसवाले के व्यवहार की है, या किसी अपराध की रिपोर्ट करनी है?
+  source: ai-drafted
+  options:
+  - label:
+      en: A police officer refused, took a bribe or misbehaved
+      hi: पुलिसवाले ने मना किया, रिश्वत ली या बदसलूकी की
+    door: complaint_against_police
+  - label:
+      en: A crime happened and I want to report it
+      hi: कोई अपराध हुआ है और मुझे रिपोर्ट करनी है
+    door: local_police
+  - label: *id001
+    door: null
+- doors:
+  - corruption_officials
+  - govt_services_grievance
+  question:
+    en: Was a bribe demanded, or is the work just delayed or stuck?
+    hi: क्या रिश्वत माँगी गई है, या काम सिर्फ़ अटका या देरी में है?
+  source: ai-drafted
+  options:
+  - label:
+      en: Someone asked for a bribe
+      hi: किसी ने रिश्वत माँगी
+    door: corruption_officials
+  - label:
+      en: No bribe, just delay or rejection
+      hi: रिश्वत नहीं, सिर्फ़ देरी या अस्वीकृति
+    door: govt_services_grievance
+  - label: *id001
+    door: null
+- doors:
+  - telecom_spam
+  - cyber_financial_fraud
+  question:
+    en: Did you lose money or share a code or details?
+    hi: क्या आपने पैसे खोए या कोई कोड/जानकारी दी?
+  source: ai-drafted
+  options:
+  - label:
+      en: No, just unwanted calls or messages
+      hi: नहीं, सिर्फ़ अनचाहे कॉल या संदेश
+    door: telecom_spam
+  - label:
+      en: Yes, money was taken or I shared a code
+      hi: हाँ, पैसे गए या मैंने कोड दिया
+    door: cyber_financial_fraud
+  - label: *id001
+    door: null
+- doors:
+  - economic_offences
+  - cyber_financial_fraud
+  question:
+    en: Did the cheating happen mainly online or through an app, and to one person, or to many people offline?
+    hi: क्या ठगी मुख्य रूप से ऑनलाइन/ऐप से हुई और आपके साथ, या कई लोगों के साथ ऑफलाइन कंपनी/योजना से?
+  source: ai-drafted
+  options:
+  - label:
+      en: A company, scheme or person who collected money from many people
+      hi: कंपनी, योजना या व्यक्ति जिसने कई लोगों से पैसे लिए
+    door: economic_offences
+  - label:
+      en: Online or app fraud, money sent by UPI/card/link
+      hi: ऑनलाइन या ऐप ठगी, यूपीआई/कार्ड/लिंक से पैसे भेजे
+    door: cyber_financial_fraud
+  - label: *id001
+    door: null
+- doors:
+  - women_safety
+  - cyber_harassment_extortion
+  question:
+    en: Is the harassment happening in person, or online and by phone?
+    hi: क्या परेशानी आमने-सामने हो रही है, या ऑनलाइन/फोन पर?
+  source: ai-drafted
+  options:
+  - label:
+      en: 'In person: following, touching, comments'
+      hi: 'आमने-सामने: पीछा करना, छूना, फब्तियाँ'
+    door: women_safety
+  - label:
+      en: 'Online or phone: messages, photos, threats'
+      hi: 'ऑनलाइन/फोन: संदेश, फोटो, धमकी'
+    door: cyber_harassment_extortion
+  - label: *id001
+    door: null
+- doors:
+  - missing_person
+  - child_protection
+  question:
+    en: Is someone missing right now, or is a child being abused, made to work or married early?
+    hi: क्या कोई अभी लापता है, या किसी बच्चे के साथ दुर्व्यवहार, बाल मज़दूरी या बाल विवाह हो रहा है?
+  source: ai-drafted
+  options:
+  - label:
+      en: Someone is missing, I cannot find them
+      hi: कोई लापता है, मिल नहीं रहा
+    door: missing_person
+  - label:
+      en: A child is being harmed, made to work or married
+      hi: बच्चे को नुकसान, काम या कम उम्र में शादी
+    door: child_protection
+  - label: *id001
+    door: null
+- doors:
+  - consumer
+  - real_estate_rera
+  question:
+    en: Is it about buying a flat or plot from a builder, or about any other product or service?
+    hi: क्या यह बिल्डर से फ्लैट/प्लॉट खरीदने का मामला है, या कोई और सामान/सेवा?
+  source: ai-drafted
+  options:
+  - label:
+      en: Another product or service
+      hi: कोई और सामान या सेवा
+    door: consumer
+  - label:
+      en: Flat or plot from a builder or project
+      hi: बिल्डर या प्रोजेक्ट से फ्लैट/प्लॉट
+    door: real_estate_rera
+  - label: *id001
+    door: null
+- doors:
+  - insurance
+  - consumer
+  question:
+    en: Is it about an insurance policy or claim, or something else you bought?
+    hi: क्या यह बीमा पॉलिसी या क्लेम का मामला है, या कुछ और खरीदा था?
+  source: ai-drafted
+  options:
+  - label:
+      en: Insurance policy or claim
+      hi: बीमा पॉलिसी या क्लेम
+    door: insurance
+  - label:
+      en: Something else I bought
+      hi: कुछ और जो मैंने खरीदा
+    door: consumer
+  - label: *id001
+    door: null
+- doors:
+  - electricity
+  - consumer
+  question:
+    en: Is it about your electricity connection or bill, or about an appliance you bought?
+    hi: क्या यह बिजली कनेक्शन/बिल का मामला है, या खरीदे गए उपकरण का?
+  source: ai-drafted
+  options:
+  - label:
+      en: Electricity bill, meter or power cut
+      hi: बिजली का बिल, मीटर या कटौती
+    door: electricity
+  - label:
+      en: A bought appliance or product
+      hi: खरीदा हुआ उपकरण या सामान
+    door: consumer
+  - label: *id001
+    door: null
+- doors:
+  - senior_citizen
+  - family_matrimonial
+  question:
+    en: Is an elderly parent being neglected by their children, or is it a divorce or custody matter?
+    hi: क्या बुज़ुर्ग माता-पिता की देखभाल बच्चे नहीं कर रहे, या यह तलाक/कस्टडी का मामला है?
+  source: ai-drafted
+  options:
+  - label:
+      en: Elderly parent neglected or thrown out
+      hi: बुज़ुर्ग की उपेक्षा या घर से निकालना
+    door: senior_citizen
+  - label:
+      en: Divorce, maintenance between spouses or custody
+      hi: तलाक, पति-पत्नी का खर्चा या कस्टडी
+    door: family_matrimonial
+  - label: *id001
+    door: null
+- doors:
+  - lost_stolen_phone
+  - local_police
+  question:
+    en: Was only your phone lost or stolen, or were you also hurt, robbed or threatened?
+    hi: क्या सिर्फ़ फोन खोया/चोरी हुआ, या आपको चोट, लूट या धमकी भी मिली?
+  source: ai-drafted
+  options:
+  - label:
+      en: Only the phone is lost or stolen
+      hi: सिर्फ़ फोन खोया या चोरी हुआ
+    door: lost_stolen_phone
+  - label:
+      en: I was also attacked, robbed or threatened
+      hi: मुझ पर हमला, लूट या धमकी भी हुई
+    door: local_police
+  - label: *id001
+    door: null
+- doors:
+  - cyber_harassment_extortion
+  - cyber_financial_fraud
+  question:
+    en: Is someone threatening, shaming or copying you online, or did you simply lose money to a trick?
+    hi: क्या कोई ऑनलाइन धमका, बदनाम या आपकी नकल कर रहा है, या सिर्फ़ ठगी से पैसे गए?
+  source: ai-drafted
+  options:
+  - label:
+      en: Threats, blackmail, fake profile or leaked photos
+      hi: धमकी, ब्लैकमेल, फर्जी प्रोफ़ाइल या फोटो लीक
+    door: cyber_harassment_extortion
+  - label:
+      en: Money lost to a scam, no threats
+      hi: ठगी से पैसे गए, धमकी नहीं
+    door: cyber_financial_fraud
+  - label: *id001
+    door: null
+- doors:
+  - mental_health_crisis
+  - missing_person
+  question:
+    en: Is it you who feels like ending your life, or are you looking for someone who is missing?
+    hi: क्या आप खुद जान देने का सोच रहे हैं, या किसी लापता व्यक्ति को ढूँढ रहे हैं?
+  source: ai-drafted
+  options:
+  - label:
+      en: I feel like ending my life or I am very distressed
+      hi: मुझे जान देने का मन है या मैं बहुत परेशान हूँ
+    door: mental_health_crisis
+  - label:
+      en: I cannot find someone
+      hi: मुझे कोई व्यक्ति मिल नहीं रहा
+    door: missing_person
+  - label: *id001
+    door: null
+- doors:
+  - local_police
+  - sc_st_atrocity
+  question:
+    en: Was the abuse or violence because of caste or tribe?
+    hi: क्या हिंसा या अपमान जाति या जनजाति की वजह से हुआ?
+  source: ai-drafted
+  options:
+  - label:
+      en: No, ordinary theft, fight or threat
+      hi: नहीं, सामान्य चोरी, झगड़ा या धमकी
+    door: local_police
+  - label:
+      en: Yes, caste or tribe was used or targeted
+      hi: हाँ, जाति/जनजाति को निशाना बनाया गया
+    door: sc_st_atrocity
+  - label: *id001
+    door: null
+- doors:
+  - drugs_narcotics
+  - mental_health_crisis
+  question:
+    en: Do you want to report someone selling drugs, or do you or a loved one need help or feel in danger?
+    hi: क्या आप नशा बेचने वाले की सूचना देना चाहते हैं, या आपको/अपनों को मदद चाहिए या खतरा है?
+  source: ai-drafted
+  options:
+  - label:
+      en: Report a seller or users nearby
+      hi: आसपास नशा बेचने वाले की सूचना
+    door: drugs_narcotics
+  - label:
+      en: Help for addiction or feeling very low
+      hi: नशे की लत में मदद या बहुत उदासी
+    door: mental_health_crisis
+  - label: *id001
+    door: null
+- doors:
+  - road_accident_traffic
+  - insurance
+  question:
+    en: Do you want to report the accident or driver, or is your insurance claim the issue?
+    hi: क्या दुर्घटना/चालक की रिपोर्ट करनी है, या मुद्दा बीमा क्लेम का है?
+  source: ai-drafted
+  options:
+  - label:
+      en: Report the accident or rash driving
+      hi: दुर्घटना या लापरवाह ड्राइविंग की रिपोर्ट
+    door: road_accident_traffic
+  - label:
+      en: Insurance claim after an accident
+      hi: दुर्घटना के बाद बीमा क्लेम
+    door: insurance
+  - label: *id001
+    door: null
+- doors:
+  - municipal_civic
+  - electricity
+  question:
+    en: Is the problem with the street, water or waste, or with power and wires?
+    hi: क्या समस्या सड़क, पानी या कचरे की है, या बिजली और तारों की?
+  source: ai-drafted
+  options:
+  - label:
+      en: Road, drain, water or garbage
+      hi: सड़क, नाली, पानी या कचरा
+    door: municipal_civic
+  - label:
+      en: Power cut, wires, meter or transformer
+      hi: बिजली कटौती, तार, मीटर या ट्रांसफार्मर
+    door: electricity
+  - label: *id001
+    door: null
+- doors:
+  - legal_aid
+  - family_matrimonial
+  question:
+    en: Do you only need a free lawyer or advice, or do you have a specific family dispute?
+    hi: क्या आपको सिर्फ़ मुफ्त वकील/सलाह चाहिए, या कोई खास पारिवारिक विवाद है?
+  source: ai-drafted
+  options:
+  - label:
+      en: General free legal advice or lawyer
+      hi: सामान्य मुफ्त कानूनी सलाह या वकील
+    door: legal_aid
+  - label:
+      en: A divorce, maintenance or custody dispute
+      hi: तलाक, खर्चे या कस्टडी का विवाद
+    door: family_matrimonial
+  - label: *id001
+    door: null

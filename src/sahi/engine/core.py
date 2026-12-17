@@ -206,7 +206,8 @@ class Engine:
         mand_d = cut(raw["mand"], dims) if len(raw["mand"]) else np.zeros((0, dims), np.float32)
         di = DoorIndex(len(self.door_ids), ex_d, np.array([self.door_pos[v.door] for v in ex_views], np.int64),
                        mand_d, np.array([self.door_pos[v.door] for v in raw["mand_views"]], np.int64),
-                       knn_k=cfg.knn_k, ex_topm=cfg.ex_topm, w_knn=cfg.w_knn, w_max=cfg.w_max, w_mandate=cfg.w_mandate)
+                       knn_k=cfg.knn_k, ex_topm=cfg.ex_topm, w_knn=cfg.w_knn, w_max=cfg.w_max, w_mandate=cfg.w_mandate,
+                       near_dup=cfg.near_dup)
         cv = raw["crisis"]
         ci = ProtoIndex(cut(cv, dims) if len(cv) else np.zeros((0, dims), np.float32),
                         np.array([c for c, _l, _t in raw["crisis_views"]], np.int64), len(self.pack.crisis))
