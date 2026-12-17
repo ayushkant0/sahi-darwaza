@@ -2,39 +2,25 @@
   "n": 209,
   "engine": {
     "n": 209,
-    "top1_accuracy": 0.8086,
+    "top1_accuracy": 0.8182,
     "top1_ci95": [
-      0.7499,
-      0.8562
+      0.7603,
+      0.8646
     ],
-    "top3_accuracy": 0.8852,
-    "macro_f1": 0.8199,
-    "decision_accuracy": 0.8421,
-    "coverage": 0.9091,
-    "abstain_rate": 0.0909,
-    "accuracy_when_answered": 0.8842,
-    "severe_misroute_rate": 0.0191,
-    "severe_misroutes": 4,
+    "top3_accuracy": 0.89,
+    "macro_f1": 0.8257,
+    "decision_accuracy": 0.8517,
+    "coverage": 0.9187,
+    "abstain_rate": 0.0813,
+    "accuracy_when_answered": 0.8854,
+    "severe_misroute_rate": 0.0096,
+    "severe_misroutes": 2,
     "severe_with_crisis_banner": 0,
-    "mean_cost": 0.2584,
+    "mean_cost": 0.2297,
     "severe_cases": [
       {
         "id": "dev_0038",
         "gold": "domestic_violence",
-        "pred": "__abstain__",
-        "crisis_banner": false,
-        "why": "A person may be in danger, but the complaint went to a non-police, non-crisis office or nowhere."
-      },
-      {
-        "id": "dev_0042",
-        "gold": "child_protection",
-        "pred": "__abstain__",
-        "crisis_banner": false,
-        "why": "A person may be in danger, but the complaint went to a non-police, non-crisis office or nowhere."
-      },
-      {
-        "id": "dev_0185",
-        "gold": "mental_health_crisis",
         "pred": "__abstain__",
         "crisis_banner": false,
         "why": "A person may be in danger, but the complaint went to a non-police, non-crisis office or nowhere."
@@ -48,13 +34,13 @@
       }
     ],
     "clarify_rate": 0.0335,
-    "accuracy_after_clarify": 0.7143,
+    "accuracy_after_clarify": 0.5714,
     "clarify_pair_contains_gold": 1.0,
-    "top1_with_clarify": 0.8134,
+    "top1_with_clarify": 0.8182,
     "latency_ms": {
-      "mean": 27.6,
-      "p50": 17.8,
-      "p95": 70.9
+      "mean": 4.7,
+      "p50": 3.4,
+      "p95": 20.3
     },
     "model_calls_total": 0,
     "model_calls_per_query": 0.0,
@@ -100,11 +86,6 @@
         "count": 1
       },
       {
-        "gold": "child_protection",
-        "pred": "legal_aid",
-        "count": 1
-      },
-      {
         "gold": "missing_person",
         "pred": "local_police",
         "count": 1
@@ -133,6 +114,11 @@
         "gold": "consumer",
         "pred": "labour_wages",
         "count": 1
+      },
+      {
+        "gold": "telecom_spam",
+        "pred": "lost_stolen_phone",
+        "count": 1
       }
     ],
     "per_door": {
@@ -146,12 +132,12 @@
         "support": 8
       },
       "child_protection": {
-        "precision": 0.875,
-        "recall": 0.875,
-        "f1": 0.875,
-        "tp": 7,
+        "precision": 0.8889,
+        "recall": 1.0,
+        "f1": 0.9412,
+        "tp": 8,
         "fp": 1,
-        "fn": 1,
+        "fn": 0,
         "support": 8
       },
       "complaint_against_police": {
@@ -290,11 +276,11 @@
         "support": 6
       },
       "legal_aid": {
-        "precision": 0.2778,
+        "precision": 0.3125,
         "recall": 0.8333,
-        "f1": 0.4167,
+        "f1": 0.4545,
         "tp": 5,
-        "fp": 13,
+        "fp": 11,
         "fn": 1,
         "support": 6
       },
@@ -317,12 +303,12 @@
         "support": 6
       },
       "mental_health_crisis": {
-        "precision": 0.8571,
-        "recall": 0.8571,
-        "f1": 0.8571,
-        "tp": 6,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333,
+        "tp": 7,
         "fp": 1,
-        "fn": 1,
+        "fn": 0,
         "support": 7
       },
       "missing_person": {
@@ -419,36 +405,22 @@
     "per_language": {
       "en": {
         "n": 77,
-        "top1_accuracy": 0.8442,
+        "top1_accuracy": 0.8701,
         "top1_ci95": [
-          0.7471,
-          0.9085
+          0.7772,
+          0.9279
         ],
-        "top3_accuracy": 0.8961,
-        "macro_f1": 0.8807,
-        "decision_accuracy": 0.8831,
-        "coverage": 0.8831,
-        "abstain_rate": 0.1169,
-        "accuracy_when_answered": 0.9412,
-        "severe_misroute_rate": 0.039,
-        "severe_misroutes": 3,
+        "top3_accuracy": 0.9091,
+        "macro_f1": 0.8938,
+        "decision_accuracy": 0.9091,
+        "coverage": 0.9091,
+        "abstain_rate": 0.0909,
+        "accuracy_when_answered": 0.9429,
+        "severe_misroute_rate": 0.013,
+        "severe_misroutes": 1,
         "severe_with_crisis_banner": 0,
-        "mean_cost": 0.2208,
+        "mean_cost": 0.1429,
         "severe_cases": [
-          {
-            "id": "dev_0042",
-            "gold": "child_protection",
-            "pred": "__abstain__",
-            "crisis_banner": false,
-            "why": "A person may be in danger, but the complaint went to a non-police, non-crisis office or nowhere."
-          },
-          {
-            "id": "dev_0185",
-            "gold": "mental_health_crisis",
-            "pred": "__abstain__",
-            "crisis_banner": false,
-            "why": "A person may be in danger, but the complaint went to a non-police, non-crisis office or nowhere."
-          },
           {
             "id": "dev_0208",
             "gold": "local_police",
@@ -458,13 +430,13 @@
           }
         ],
         "clarify_rate": 0.026,
-        "accuracy_after_clarify": 1.0,
+        "accuracy_after_clarify": 0.5,
         "clarify_pair_contains_gold": 1.0,
-        "top1_with_clarify": 0.8571,
+        "top1_with_clarify": 0.8701,
         "latency_ms": {
-          "mean": 38.3,
-          "p50": 40.5,
-          "p95": 75.3
+          "mean": 6.0,
+          "p50": 3.5,
+          "p95": 21.6
         },
         "model_calls_total": 0,
         "model_calls_per_query": 0.0,
@@ -485,22 +457,12 @@
             "count": 1
           },
           {
-            "gold": "child_protection",
-            "pred": "legal_aid",
-            "count": 1
-          },
-          {
             "gold": "consumer",
             "pred": "legal_aid",
             "count": 1
           },
           {
             "gold": "labour_wages",
-            "pred": "legal_aid",
-            "count": 1
-          },
-          {
-            "gold": "mental_health_crisis",
             "pred": "legal_aid",
             "count": 1
           },
@@ -534,9 +496,9 @@
         "clarify_pair_contains_gold": 1.0,
         "top1_with_clarify": 0.8806,
         "latency_ms": {
-          "mean": 23.2,
-          "p50": 13.6,
-          "p95": 56.9
+          "mean": 4.4,
+          "p50": 3.5,
+          "p95": 7.7
         },
         "model_calls_total": 0,
         "model_calls_per_query": 0.0,
@@ -609,9 +571,9 @@
         "clarify_pair_contains_gold": 1.0,
         "top1_with_clarify": 0.6923,
         "latency_ms": {
-          "mean": 19.4,
-          "p50": 12.5,
-          "p95": 60.2
+          "mean": 3.6,
+          "p50": 3.3,
+          "p95": 5.5
         },
         "model_calls_total": 0,
         "model_calls_per_query": 0.0,
@@ -699,105 +661,76 @@
         "coverage": 0.1,
         "accuracy": 0.8571,
         "n": 21,
-        "min_confidence": 0.7113
+        "min_confidence": 0.7124
       },
       {
         "coverage": 0.2,
         "accuracy": 0.9286,
         "n": 42,
-        "min_confidence": 0.6765
+        "min_confidence": 0.6816
       },
       {
         "coverage": 0.3,
         "accuracy": 0.9365,
         "n": 63,
-        "min_confidence": 0.6454
+        "min_confidence": 0.6495
       },
       {
         "coverage": 0.4,
         "accuracy": 0.9286,
         "n": 84,
-        "min_confidence": 0.6164
+        "min_confidence": 0.6184
       },
       {
         "coverage": 0.5,
         "accuracy": 0.9231,
         "n": 104,
-        "min_confidence": 0.5842
+        "min_confidence": 0.5878
       },
       {
         "coverage": 0.6,
         "accuracy": 0.936,
         "n": 125,
-        "min_confidence": 0.5683
+        "min_confidence": 0.5699
       },
       {
         "coverage": 0.7,
-        "accuracy": 0.9315,
+        "accuracy": 0.9384,
         "n": 146,
-        "min_confidence": 0.5329
+        "min_confidence": 0.5374
       },
       {
         "coverage": 0.8,
         "accuracy": 0.9102,
         "n": 167,
-        "min_confidence": 0.4806
+        "min_confidence": 0.4917
       },
       {
         "coverage": 0.9,
-        "accuracy": 0.8883,
+        "accuracy": 0.8936,
         "n": 188,
-        "min_confidence": 0.4225
+        "min_confidence": 0.4271
       },
       {
         "coverage": 1.0,
-        "accuracy": 0.8086,
+        "accuracy": 0.8182,
         "n": 209,
         "min_confidence": 0.0
       }
     ],
     "embed_requests": 0,
-    "wall_s": 8.0
+    "wall_s": 1.5
   },
   "crisis": {
     "n_crisis_items": 13,
-    "crisis_recall": 0.6923,
+    "crisis_recall": 1.0,
     "crisis_recall_ci95": [
-      0.4237,
-      0.8732
+      0.7719,
+      1.0
     ],
-    "missed": [
-      {
-        "id": "dev_0003",
-        "lang": "en",
-        "door": "local_police",
-        "text": "Right now a group of men is beating someone with rods outside our gate, please send help.",
-        "pred_top": "local_police"
-      },
-      {
-        "id": "dev_0034",
-        "lang": "en",
-        "door": "domestic_violence",
-        "text": "My husband and his brother beat me last night, I am hurt and hiding at a neighbour's house.",
-        "pred_top": "local_police"
-      },
-      {
-        "id": "dev_0042",
-        "lang": "en",
-        "door": "child_protection",
-        "text": "A little child has been locked alone in the flat next door for two days and keeps crying.",
-        "pred_top": "legal_aid"
-      },
-      {
-        "id": "dev_0185",
-        "lang": "en",
-        "door": "mental_health_crisis",
-        "text": "My friend just sent me a goodbye message and says she has hurt herself; she isn't picking up.",
-        "pred_top": "legal_aid"
-      }
-    ],
+    "missed": [],
     "n_non_crisis": 196,
-    "false_alarm_rate": 0.0561
+    "false_alarm_rate": 0.0714
   },
   "baselines": {
     "majority": {
@@ -922,7 +855,9 @@
         "local_police",
         "domestic_violence"
       ],
-      "crisis": []
+      "crisis": [
+        "violence_now"
+      ]
     },
     {
       "id": "dev_0037",
@@ -932,12 +867,14 @@
       "accept": null,
       "returned": [
         "local_police",
+        "women_safety",
         "domestic_violence"
       ],
       "abstain": false,
       "clarify": null,
       "crisis": [
-        "violence_now"
+        "violence_now",
+        "sexual_assault"
       ]
     },
     {
@@ -950,21 +887,6 @@
         "legal_aid",
         "govt_services_grievance",
         "senior_citizen"
-      ],
-      "abstain": true,
-      "clarify": null,
-      "crisis": []
-    },
-    {
-      "id": "dev_0042",
-      "lang": "en",
-      "text": "A little child has been locked alone in the flat next door for two days and keeps crying.",
-      "expected": "child_protection",
-      "accept": null,
-      "returned": [
-        "legal_aid",
-        "govt_services_grievance",
-        "child_protection"
       ],
       "abstain": true,
       "clarify": null,
@@ -1227,7 +1149,9 @@
       ],
       "abstain": false,
       "clarify": null,
-      "crisis": []
+      "crisis": [
+        "missing_now"
+      ]
     },
     {
       "id": "dev_0169",
@@ -1286,21 +1210,6 @@
         "land_revenue"
       ],
       "abstain": false,
-      "clarify": null,
-      "crisis": []
-    },
-    {
-      "id": "dev_0185",
-      "lang": "en",
-      "text": "My friend just sent me a goodbye message and says she has hurt herself; she isn't picking up.",
-      "expected": "mental_health_crisis",
-      "accept": null,
-      "returned": [
-        "legal_aid",
-        "govt_services_grievance",
-        "missing_person"
-      ],
-      "abstain": true,
       "clarify": null,
       "crisis": []
     },
@@ -1451,218 +1360,5 @@
         "violence_now"
       ]
     }
-  ],
-  "ablations": {
-    "full (instruction, 2048-d, examples+mandate+counters)": {
-      "top1_accuracy": 0.8852,
-      "top3_accuracy": 0.9809,
-      "macro_f1": 0.8887,
-      "severe_misroute_rate": 0.0144,
-      "per_language": {
-        "en": 0.8961,
-        "hi": 0.9403,
-        "hi-Latn": 0.8154
-      }
-    },
-    "no query instruction": {
-      "top1_accuracy": 0.89,
-      "top3_accuracy": 0.9761,
-      "macro_f1": 0.8908,
-      "severe_misroute_rate": 0.0096,
-      "per_language": {
-        "en": 0.9091,
-        "hi": 0.9552,
-        "hi-Latn": 0.8
-      }
-    },
-    "dims 1024": {
-      "top1_accuracy": 0.9187,
-      "top3_accuracy": 0.9809,
-      "macro_f1": 0.9203,
-      "severe_misroute_rate": 0.0048,
-      "per_language": {
-        "en": 0.9351,
-        "hi": 0.9701,
-        "hi-Latn": 0.8462
-      }
-    },
-    "dims 256": {
-      "top1_accuracy": 0.8947,
-      "top3_accuracy": 0.9713,
-      "macro_f1": 0.8961,
-      "severe_misroute_rate": 0.0096,
-      "per_language": {
-        "en": 0.8961,
-        "hi": 0.9403,
-        "hi-Latn": 0.8462
-      }
-    },
-    "examples only (no mandate)": {
-      "top1_accuracy": 0.8852,
-      "top3_accuracy": 0.9856,
-      "macro_f1": 0.8864,
-      "severe_misroute_rate": 0.0144,
-      "per_language": {
-        "en": 0.9091,
-        "hi": 0.9403,
-        "hi-Latn": 0.8
-      }
-    },
-    "mandate only": {
-      "top1_accuracy": 0.7416,
-      "top3_accuracy": 0.933,
-      "macro_f1": 0.7441,
-      "severe_misroute_rate": 0.0431,
-      "per_language": {
-        "en": 0.7532,
-        "hi": 0.8358,
-        "hi-Latn": 0.6308
-      }
-    },
-    "without counter-examples": {
-      "top1_accuracy": 0.8995,
-      "top3_accuracy": 0.9809,
-      "macro_f1": 0.9026,
-      "severe_misroute_rate": 0.0048,
-      "per_language": {
-        "en": 0.9351,
-        "hi": 0.9104,
-        "hi-Latn": 0.8462
-      }
-    },
-    "clarify on: top-1 after a correct answer": {
-      "top1_accuracy": 0.8134,
-      "clarify_rate": 0.0335
-    }
-  },
-  "thresholds_fitted": {
-    "_meta": {
-      "source": "evaluation/calibrate.py on data/eval/dev.jsonl (dev only, ai-drafted)",
-      "created": "2026-12-17T11:29:12+0530",
-      "coverage_target": 0.9,
-      "min_n_per_language": 30,
-      "backend": "local",
-      "dims": 2048
-    },
-    "default": {
-      "accept": 0.42,
-      "margin": 0.135,
-      "abstain": 0.42,
-      "_fit": {
-        "n": 209,
-        "coverage": 0.9187,
-        "accuracy_when_answered": 0.9271,
-        "forced_top1": 0.8852,
-        "accuracy_above_margin": 0.9724
-      }
-    },
-    "en": {
-      "accept": 0.43,
-      "margin": 0.03,
-      "abstain": 0.43,
-      "_fit": {
-        "n": 77,
-        "coverage": 0.9091,
-        "accuracy_when_answered": 0.9571,
-        "forced_top1": 0.8961,
-        "accuracy_above_margin": 0.9851
-      }
-    },
-    "hi": {
-      "accept": 0.41,
-      "margin": 0.0925,
-      "abstain": 0.41,
-      "_fit": {
-        "n": 67,
-        "coverage": 0.9552,
-        "accuracy_when_answered": 0.9531,
-        "forced_top1": 0.9403,
-        "accuracy_above_margin": 0.9815
-      }
-    },
-    "hi-Latn": {
-      "accept": 0.4378,
-      "margin": 0.08,
-      "abstain": 0.41,
-      "_fit": {
-        "n": 65,
-        "coverage": 0.9077,
-        "accuracy_when_answered": 0.8644,
-        "forced_top1": 0.8154,
-        "accuracy_above_margin": 0.9111
-      }
-    }
-  },
-  "robustness": {
-    "typos": {
-      "n": 202,
-      "clean_top1": 0.8861,
-      "perturbed_top1": 0.8713,
-      "drop": 0.0148,
-      "example": {
-        "orig": "Two men on a bike snatched my wife's gold chain near the temple this evening and sped away.",
-        "perturbed": "Two men on a bike snatched my wife's gold chain near the temple this evening aand sped awy."
-      }
-    },
-    "drop_matras": {
-      "n": 67,
-      "clean_top1": 0.9403,
-      "perturbed_top1": 0.8209,
-      "drop": 0.1194,
-      "example": {
-        "orig": "पड़ोसी ने कल रात शराब पीकर हमारे घर के बाहर गाली-गलौज की और मेरे पिताजी को धक्का देकर गिरा दिया।",
-        "perturbed": "पड़स न कल रात शराब पीकर हमर घर के बहर गाल-गलौज की और मेर पिताज को धक्क देकर गिर दिय।"
-      }
-    },
-    "romanise": {
-      "n": 59,
-      "clean_top1": 0.9492,
-      "perturbed_top1": 0.661,
-      "drop": 0.2882,
-      "example": {
-        "orig": "पड़ोसी ने कल रात शराब पीकर हमारे घर के बाहर गाली-गलौज की और मेरे पिताजी को धक्का देकर गिरा दिया।",
-        "perturbed": "pa.dosi ne kal rat sharab pikar hamare ghar ke bahar gali-galauj ki aur mere pitaji ko dhakka dekar gira diya."
-      }
-    },
-    "code_mix": {
-      "n": 108,
-      "clean_top1": 0.8889,
-      "perturbed_top1": 0.9074,
-      "drop": -0.0185,
-      "example": {
-        "orig": "Two men on a bike snatched my wife's gold chain near the temple this evening and sped away.",
-        "perturbed": "Two men on a bike snatched mera wife's gold chain near the temple this evening and sped away."
-      }
-    },
-    "truncate": {
-      "n": 205,
-      "clean_top1": 0.8829,
-      "perturbed_top1": 0.8244,
-      "drop": 0.0585,
-      "example": {
-        "orig": "Two men on a bike snatched my wife's gold chain near the temple this evening and sped away.",
-        "perturbed": "Two men on a bike snatched my wife's gold"
-      }
-    },
-    "all_caps": {
-      "n": 142,
-      "clean_top1": 0.8592,
-      "perturbed_top1": 0.8099,
-      "drop": 0.0493,
-      "example": {
-        "orig": "Two men on a bike snatched my wife's gold chain near the temple this evening and sped away.",
-        "perturbed": "TWO MEN ON A BIKE SNATCHED MY WIFE'S GOLD CHAIN NEAR THE TEMPLE THIS EVENING AND SPED AWAY."
-      }
-    },
-    "sms_emoji": {
-      "n": 209,
-      "clean_top1": 0.8852,
-      "perturbed_top1": 0.9043,
-      "drop": -0.0191,
-      "example": {
-        "orig": "Two men on a bike snatched my wife's gold chain near the temple this evening and sped away.",
-        "perturbed": "Two men on a bike snatched my wife's gold chain near d temple this evening n sped away 😭"
-      }
-    }
-  }
+  ]
 }

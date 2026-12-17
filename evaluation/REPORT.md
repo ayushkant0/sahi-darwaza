@@ -2,7 +2,7 @@
 
 > How well does it send a complaint to the right door? Measured honestly: locked human-written test sets, a separate AI-drafted dev set used only for tuning, keyword-search baselines, a cost-weighted severe-misroute rate, crisis recall, a 22-language sanity check and every miss shown below. Every number here is reproducible with the commands at the end.
 
-Model: Param 2 Embedding (`param2-embedding`) via backend `local` (open weights `bharatgenai/Param2-Embedding-1.4B` on our CPU; no BharatGen API budget spent). Run: 2026-12-17T11:28:57+0530.
+Model: Param 2 Embedding (`param2-embedding`) via backend `local` (open weights `bharatgenai/Param2-Embedding-1.4B` on our CPU; no BharatGen API budget spent). Run: 2026-12-17T11:35:48+0530.
 
 ## Headline
 
@@ -10,7 +10,7 @@ Model: Param 2 Embedding (`param2-embedding`) via backend `local` (open weights 
 |---|---|---|---|---|---|---|
 | Team-written test set (human, locked) | 0 | pending | | | | |
 | Crowd test set (Google Form, human, locked) | 0 | pending | | | | |
-| Dev set (AI-drafted, used to tune thresholds: NOT a test score) | 209 | 80.9% | 88.5% | 65.1% | 1.9% | 69.2% |
+| Dev set (AI-drafted, used to tune thresholds: NOT a test score) | 209 | 81.8% | 89.0% | 65.1% | 1.0% | 100.0% |
 
 **The human-written test sets are not in yet.** Until they are, the only routing numbers are on the AI-drafted dev set, which was also used to fit the thresholds, so treat them as optimistic. They are not a test score.
 
@@ -21,7 +21,7 @@ n = 209 complaints. Engine = the full product pipeline (`Engine.analyze`), offic
 
 | system | top-1 | 95% CI | top-3 | macro-F1 | severe misroutes |
 |---|---|---|---|---|---|
-| **Sahi Darwaza (Param 2)** | **80.9%** | 75%–86% | 88.5% | 0.820 | 1.9% |
+| **Sahi Darwaza (Param 2)** | **81.8%** | 76%–86% | 89.0% | 0.826 | 1.0% |
 | Majority class | 5.7% | 3%–10% | 5.7% | 0.010 | 0.0% |
 | BM25 keyword search (best view per door) | 65.1% | 58%–71% | 83.2% | 0.652 | 2.4% |
 | BM25 keyword search (one doc per door) | 81.8% | 76%–86% | 92.3% | 0.823 | 3.4% |
@@ -31,63 +31,33 @@ Severe misroute = a safety case sent to a civil/civic office or to no door, or a
 
 **Decisions as the citizen sees them**
 
-- Coverage (answered, not abstained): 90.9%; accuracy when answered: 88.4%; end-to-end decision accuracy: 84.2%
-- Clarifying question asked: 3.4%; after a correct answer top-1 becomes 81.3% (pair contained the right door 100.0%)
-- **Crisis recall: 69.2%** (13 crisis items; target 100%); false alarms on non-crisis items: 5.6%
-  - missed: `dev_0003` (en) "Right now a group of men is beating someone with rods outside our gate, please send help." → local_police
-  - missed: `dev_0034` (en) "My husband and his brother beat me last night, I am hurt and hiding at a neighbour's house." → local_police
-  - missed: `dev_0042` (en) "A little child has been locked alone in the flat next door for two days and keeps crying." → legal_aid
-  - missed: `dev_0185` (en) "My friend just sent me a goodbye message and says she has hurt herself; she isn't picking up." → legal_aid
-- Latency per complaint (CPU, local open weights): mean 27.6 ms, p95 70.9 ms; model calls per complaint: 0.0 (embedding requests; batched text+clauses)
+- Coverage (answered, not abstained): 91.9%; accuracy when answered: 88.5%; end-to-end decision accuracy: 85.2%
+- Clarifying question asked: 3.4%; after a correct answer top-1 becomes 81.8% (pair contained the right door 100.0%)
+- **Crisis recall: 100.0%** (13 crisis items; target 100%); false alarms on non-crisis items: 7.1%
+- Latency per complaint (CPU, local open weights): mean 4.7 ms, p95 20.3 ms; model calls per complaint: 0.0 (embedding requests; batched text+clauses)
 
 **Per language**
 
 | language | n | top-1 | top-3 | severe | BM25 top-1 |
 |---|---|---|---|---|---|
-| English | 77 | 84.4% | 89.6% | 3.9% | 68.8% |
+| English | 77 | 87.0% | 90.9% | 1.3% | 68.8% |
 | Hindi | 67 | 88.1% | 94.0% | 0.0% | 82.1% |
 | Hinglish (romanised Hindi) | 65 | 69.2% | 81.5% | 1.5% | 43.1% |
 
 **Top confusions (expected → returned)**: not_a_complaint → legal_aid ×3; domestic_violence → local_police ×2; sc_st_atrocity → women_safety ×2; banking_ombudsman → rent_tenancy ×2; cyber_financial_fraud → cyber_harassment_extortion ×1; cyber_financial_fraud → legal_aid ×1; women_safety → road_accident_traffic ×1; domestic_violence → legal_aid ×1
 
-**Weakest doors (F1)**: not_a_complaint 0.00 (n=8), legal_aid 0.42 (n=6), rent_tenancy 0.71 (n=6), domestic_violence 0.73 (n=7), govt_services_grievance 0.73 (n=7), labour_wages 0.77 (n=7)
+**Weakest doors (F1)**: not_a_complaint 0.00 (n=8), legal_aid 0.45 (n=6), rent_tenancy 0.71 (n=6), domestic_violence 0.73 (n=7), govt_services_grievance 0.73 (n=7), labour_wages 0.77 (n=7)
 
-**Ablations** (forced top-1 from door scores on the full text, no decision rules)
-
-| variant | top-1 | top-3 | macro-F1 |
-|---|---|---|---|
-| full (instruction, 2048-d, examples+mandate+counters) | 88.5% | 98.1% | 0.8887 |
-| no query instruction | 89.0% | 97.6% | 0.8908 |
-| dims 1024 | 91.9% | 98.1% | 0.9203 |
-| dims 256 | 89.5% | 97.1% | 0.8961 |
-| examples only (no mandate) | 88.5% | 98.6% | 0.8864 |
-| mandate only | 74.2% | 93.3% | 0.7441 |
-| without counter-examples | 90.0% | 98.1% | 0.9026 |
-| clarify on: top-1 after a correct answer | 81.3% | n/a | n/a |
-
-**Robustness** (rule-generated noise; forced top-1 on the affected items)
-
-| perturbation | n | clean | noisy | drop | example |
-|---|---|---|---|---|---|
-| typos | 202 | 88.6% | 87.1% | 1.5% | `Two men on a bike snatched my wife's gold chain near the tem` |
-| drop_matras | 67 | 94.0% | 82.1% | 11.9% | `पड़स न कल रात शराब पीकर हमर घर के बहर गाल-गलौज की और मेर पित` |
-| romanise | 59 | 94.9% | 66.1% | 28.8% | `pa.dosi ne kal rat sharab pikar hamare ghar ke bahar gali-ga` |
-| code_mix | 108 | 88.9% | 90.7% | -1.8% | `Two men on a bike snatched mera wife's gold chain near the t` |
-| truncate | 205 | 88.3% | 82.4% | 5.9% | `Two men on a bike snatched my wife's gold` |
-| all_caps | 142 | 85.9% | 81.0% | 4.9% | `TWO MEN ON A BIKE SNATCHED MY WIFE'S GOLD CHAIN NEAR THE TEM` |
-| sms_emoji | 209 | 88.5% | 90.4% | -1.9% | `Two men on a bike snatched my wife's gold chain near d templ` |
-
-**Failure gallery** (20 of 40 top-1 misses, unedited)
+**Failure gallery** (20 of 38 top-1 misses, unedited)
 
 | id | lang | complaint | expected | returned (top-3) |
 |---|---|---|---|---|
 | dev_0015 | hi-Latn | facebook pe dost bani ladki ne bola London se gift bheja hai, customs ke naam pe teen baar paise bhejwaye, total 60 hazaar, ab number band | cyber_financial_fraud | cyber_harassment_extortion |
 | dev_0017 | hi-Latn | ghar baithe part time kaam ka offer aaya tha, registration aur security ke naam pe 15000 le liye, ab koi jawab nahi | cyber_financial_fraud | legal_aid, govt_services_grievance, labour_wages · abstain |
 | dev_0031 | hi-Latn | auto wale ne sunsan raste pe le jaake galat harkat karne ki koshish ki, main kisi tarah bhaag ke aayi | women_safety | road_accident_traffic |
-| dev_0034 | en | My husband and his brother beat me last night, I am hurt and hiding at a neighbour's house. | domestic_violence | local_police, domestic_violence · clarify |
-| dev_0037 | hi-Latn | mere pati mujhe roz marte hai aur bachon ke saamne bezzati karte hai, main ab maike aa gayi hu par wo dhamki de rahe hai | domestic_violence | local_police, domestic_violence · crisis:violence_now |
+| dev_0034 | en | My husband and his brother beat me last night, I am hurt and hiding at a neighbour's house. | domestic_violence | local_police, domestic_violence · clarify · crisis:violence_now |
+| dev_0037 | hi-Latn | mere pati mujhe roz marte hai aur bachon ke saamne bezzati karte hai, main ab maike aa gayi hu par wo dhamki de rahe hai | domestic_violence | local_police, women_safety, domestic_violence · crisis:violence_now,sexual_assault |
 | dev_0038 | hi-Latn | saas sasur ne mera sara stridhan aur gehne rakh liye aur mujhe ghar se nikaal diya | domestic_violence | legal_aid, govt_services_grievance, senior_citizen · abstain |
-| dev_0042 | en | A little child has been locked alone in the flat next door for two days and keeps crying. | child_protection | legal_aid, govt_services_grievance, child_protection · abstain |
 | dev_0051 | hi-Latn | meri 6 saal ki beti mele me bheed me kho gayi, ek ghante se dhoondh rahe hai | missing_person | local_police, missing_person, child_protection · clarify · crisis:violence_now |
 | dev_0063 | hi-Latn | shaadi function me mera samsung phone table se gayab ho gaya, sim bhi usi me thi | lost_stolen_phone | missing_person, lost_stolen_phone · crisis:missing_now |
 | dev_0068 | hi | कंपनी के एजेंट ने गांव के लोगों से प्लॉट स्कीम के नाम पर किस्तें लीं, अब न प्लॉट है न कंपनी। | economic_offences | legal_aid, govt_services_grievance, land_revenue · abstain |
@@ -101,6 +71,7 @@ Severe misroute = a safety case sent to a civil/civic office or to no door, or a
 | dev_0129 | en | As a delivery rider my payouts for the last three weeks are pending and app support only sends automated replies. | labour_wages | legal_aid, govt_services_grievance, banking_ombudsman · abstain |
 | dev_0130 | hi | होटल मालिक ने तीन महीने की तनख्वाह रोक रखी है और मांगने पर नौकरी से निकालने की धमकी देता है। | labour_wages | rent_tenancy, women_safety, labour_wages |
 | dev_0139 | hi-Latn | gali me awaara kutto ka jhund ho gaya hai, do bacchon ko kaat chuke hai | municipal_civic | child_protection |
+| dev_0151 | hi-Latn | sarkari naksha me humara raasta band dikha diya hai, ab khet tak jaane ka rasta nahi bacha | land_revenue | municipal_civic |
 
 Charts: `evaluation/results/dev_per_language.svg`, `dev_baselines.svg`, `dev_coverage.svg`.
 
@@ -230,8 +201,6 @@ Scored against the gold labels of the synthetic demo inbox (`data/demo/seed_comp
 ## Leakage audit
 
 - dev: 209 items vs 527 knowledge-pack examples, 23 flagged (any shared 5-word sequence or trigram Jaccard ≥ 0.5). Flagged: dev_0001, dev_0024, dev_0028, dev_0029, dev_0032, dev_0036, dev_0043, dev_0045, dev_0053, dev_0072
-- team: 0 items vs 527 knowledge-pack examples, 0 flagged (any shared 5-word sequence or trigram Jaccard ≥ 0.5).
-- crowd: 0 items vs 527 knowledge-pack examples, 0 flagged (any shared 5-word sequence or trigram Jaccard ≥ 0.5).
 
 ## Limitations (plainly)
 

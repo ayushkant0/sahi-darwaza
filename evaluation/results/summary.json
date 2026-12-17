@@ -1,22 +1,11 @@
 {
   "backend": "local",
   "model": "param2-embedding",
-  "started": "2026-12-17T11:28:57+0530",
+  "started": "2026-12-17T11:35:48+0530",
   "sets": {
     "dev": {
       "n": 209,
       "file": "evaluation/results/dev.json"
-    },
-    "team": {
-      "n": 0,
-      "status": "empty: data/eval/test_team.jsonl has no items yet"
-    },
-    "crowd": {
-      "n": 0,
-      "status": "empty: data/eval/test_crowd.jsonl has no items yet"
-    },
-    "linking": {
-      "file": "evaluation/results/linking.json"
     }
   },
   "engine_config": {
@@ -54,7 +43,7 @@
       "margin": 0.03,
       "abstain": 0.36
     },
-    "crisis_threshold": 0.76,
+    "crisis_threshold": 0.74,
     "crisis_door_floor": 0.0,
     "urgency_threshold": 0.72,
     "golden_hour_door": "cyber_financial_fraud",
@@ -226,25 +215,13 @@
           "max_trigram_jaccard": 0.19
         }
       ]
-    },
-    "team": {
-      "n_items": 0,
-      "n_examples": 527,
-      "n_flagged": 0,
-      "flagged": []
-    },
-    "crowd": {
-      "n_items": 0,
-      "n_examples": 527,
-      "n_flagged": 0,
-      "flagged": []
     }
   },
   "embed_client_stats": {
-    "requests": 34,
-    "inputs_sent": 975,
-    "cache_hits": 1591,
-    "cache_misses": 975
+    "requests": 0,
+    "inputs_sent": 0,
+    "cache_hits": 1156,
+    "cache_misses": 0
   },
-  "finished": "2026-12-17T11:32:41+0530"
+  "finished": "2026-12-17T11:35:51+0530"
 }

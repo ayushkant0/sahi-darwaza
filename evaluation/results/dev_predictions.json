@@ -14,7 +14,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 13.7,
+    "latency_ms": 5.4,
     "model_calls": 0,
     "confidence": 0.6823,
     "raw_top": [
@@ -42,7 +42,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 60.8,
+    "latency_ms": 25.7,
     "model_calls": 0,
     "confidence": 0.4806,
     "raw_top": [
@@ -66,9 +66,11 @@
     "abstain": false,
     "abstain_reason": null,
     "clarify": null,
-    "crisis": [],
+    "crisis": [
+      "violence_now"
+    ],
     "lang_pred": "en",
-    "latency_ms": 19.4,
+    "latency_ms": 4.5,
     "model_calls": 0,
     "confidence": 0.5837,
     "raw_top": [
@@ -94,7 +96,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 35.8,
+    "latency_ms": 2.8,
     "model_calls": 0,
     "confidence": 0.597,
     "raw_top": [
@@ -122,7 +124,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 29.4,
+    "latency_ms": 2.5,
     "model_calls": 0,
     "confidence": 0.5709,
     "raw_top": [
@@ -150,7 +152,7 @@
       "violence_now"
     ],
     "lang_pred": "hi",
-    "latency_ms": 24.7,
+    "latency_ms": 3.7,
     "model_calls": 0,
     "confidence": 0.5683,
     "raw_top": [
@@ -176,7 +178,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 19.2,
+    "latency_ms": 4.2,
     "model_calls": 0,
     "confidence": 0.5606,
     "raw_top": [
@@ -202,7 +204,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 19.6,
+    "latency_ms": 3.4,
     "model_calls": 0,
     "confidence": 0.6572,
     "raw_top": [
@@ -232,7 +234,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 74.9,
+    "latency_ms": 21.8,
     "model_calls": 0,
     "confidence": 0.6454,
     "raw_top": [
@@ -258,7 +260,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 71.5,
+    "latency_ms": 21.6,
     "model_calls": 0,
     "confidence": 0.7221,
     "raw_top": [
@@ -286,7 +288,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 72.5,
+    "latency_ms": 21.9,
     "model_calls": 0,
     "confidence": 0.5961,
     "raw_top": [
@@ -312,7 +314,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 56.7,
+    "latency_ms": 2.4,
     "model_calls": 0,
     "confidence": 0.7156,
     "raw_top": [
@@ -338,7 +340,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 12.3,
+    "latency_ms": 3.4,
     "model_calls": 0,
     "confidence": 0.6652,
     "raw_top": [
@@ -364,7 +366,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 8.3,
+    "latency_ms": 3.5,
     "model_calls": 0,
     "confidence": 0.5838,
     "raw_top": [
@@ -390,7 +392,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 12.7,
+    "latency_ms": 2.4,
     "model_calls": 0,
     "confidence": 0.4157,
     "raw_top": [
@@ -416,7 +418,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 42.0,
+    "latency_ms": 4.3,
     "model_calls": 0,
     "confidence": 0.5311,
     "raw_top": [
@@ -446,7 +448,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 14.4,
+    "latency_ms": 2.4,
     "model_calls": 0,
     "confidence": 0.2679,
     "raw_top": [
@@ -474,7 +476,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 71.1,
+    "latency_ms": 2.5,
     "model_calls": 0,
     "confidence": 0.6326,
     "raw_top": [
@@ -500,7 +502,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 52.8,
+    "latency_ms": 3.5,
     "model_calls": 0,
     "confidence": 0.571,
     "raw_top": [
@@ -526,7 +528,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 40.5,
+    "latency_ms": 1.6,
     "model_calls": 0,
     "confidence": 0.5377,
     "raw_top": [
@@ -552,7 +554,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 46.2,
+    "latency_ms": 20.8,
     "model_calls": 0,
     "confidence": 0.6396,
     "raw_top": [
@@ -582,7 +584,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 9.5,
+    "latency_ms": 4.2,
     "model_calls": 0,
     "confidence": 0.5424,
     "raw_top": [
@@ -608,7 +610,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 7.5,
+    "latency_ms": 4.4,
     "model_calls": 0,
     "confidence": 0.6875,
     "raw_top": [
@@ -634,7 +636,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 48.4,
+    "latency_ms": 1.7,
     "model_calls": 0,
     "confidence": 0.6553,
     "raw_top": [
@@ -660,7 +662,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 40.9,
+    "latency_ms": 5.2,
     "model_calls": 0,
     "confidence": 0.5574,
     "raw_top": [
@@ -686,7 +688,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 60.2,
+    "latency_ms": 19.9,
     "model_calls": 0,
     "confidence": 0.6402,
     "raw_top": [
@@ -712,7 +714,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 12.3,
+    "latency_ms": 4.7,
     "model_calls": 0,
     "confidence": 0.5723,
     "raw_top": [
@@ -738,7 +740,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 10.5,
+    "latency_ms": 4.3,
     "model_calls": 0,
     "confidence": 0.4449,
     "raw_top": [
@@ -764,7 +766,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 39.6,
+    "latency_ms": 3.1,
     "model_calls": 0,
     "confidence": 0.6164,
     "raw_top": [
@@ -792,7 +794,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 45.3,
+    "latency_ms": 2.0,
     "model_calls": 0,
     "confidence": 0.4949,
     "raw_top": [
@@ -818,7 +820,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 9.3,
+    "latency_ms": 4.5,
     "model_calls": 0,
     "confidence": 0.6328,
     "raw_top": [
@@ -844,7 +846,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 42.2,
+    "latency_ms": 3.1,
     "model_calls": 0,
     "confidence": 0.6635,
     "raw_top": [
@@ -874,7 +876,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 48.6,
+    "latency_ms": 23.6,
     "model_calls": 0,
     "confidence": 0.5825,
     "raw_top": [
@@ -903,9 +905,11 @@
       "local_police",
       "domestic_violence"
     ],
-    "crisis": [],
+    "crisis": [
+      "violence_now"
+    ],
     "lang_pred": "en",
-    "latency_ms": 84.3,
+    "latency_ms": 4.6,
     "model_calls": 0,
     "confidence": 0.4943,
     "raw_top": [
@@ -915,7 +919,7 @@
     ],
     "s1": 0.4942585229873657,
     "s2": 0.4842544496059418,
-    "after_clarify": "domestic_violence"
+    "after_clarify": "local_police"
   },
   {
     "id": "dev_0035",
@@ -932,7 +936,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 7.9,
+    "latency_ms": 2.5,
     "model_calls": 0,
     "confidence": 0.6816,
     "raw_top": [
@@ -960,7 +964,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 53.1,
+    "latency_ms": 2.5,
     "model_calls": 0,
     "confidence": 0.6855,
     "raw_top": [
@@ -977,20 +981,23 @@
     "gold": "domestic_violence",
     "top": [
       "local_police",
+      "women_safety",
       "domestic_violence"
     ],
     "scores": [
       0.7634,
+      0.751,
       0.6825
     ],
     "abstain": false,
     "abstain_reason": null,
     "clarify": null,
     "crisis": [
-      "violence_now"
+      "violence_now",
+      "sexual_assault"
     ],
     "lang_pred": "hi-Latn",
-    "latency_ms": 59.0,
+    "latency_ms": 3.8,
     "model_calls": 0,
     "confidence": 0.7634,
     "raw_top": [
@@ -1020,7 +1027,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 81.0,
+    "latency_ms": 23.3,
     "model_calls": 0,
     "confidence": 0.2567,
     "raw_top": [
@@ -1046,7 +1053,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 16.3,
+    "latency_ms": 4.5,
     "model_calls": 0,
     "confidence": 0.5588,
     "raw_top": [
@@ -1070,9 +1077,11 @@
     "abstain": false,
     "abstain_reason": null,
     "clarify": null,
-    "crisis": [],
+    "crisis": [
+      "child_in_danger"
+    ],
     "lang_pred": "en",
-    "latency_ms": 6.5,
+    "latency_ms": 3.5,
     "model_calls": 0,
     "confidence": 0.5294,
     "raw_top": [
@@ -1098,7 +1107,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 8.4,
+    "latency_ms": 3.5,
     "model_calls": 0,
     "confidence": 0.5702,
     "raw_top": [
@@ -1114,23 +1123,21 @@
     "lang": "en",
     "gold": "child_protection",
     "top": [
-      "legal_aid",
-      "govt_services_grievance",
       "child_protection"
     ],
     "scores": [
-      0.2378,
-      0.2128,
-      0.4148
+      0.7494
     ],
-    "abstain": true,
-    "abstain_reason": "low_score",
+    "abstain": false,
+    "abstain_reason": null,
     "clarify": null,
-    "crisis": [],
+    "crisis": [
+      "child_in_danger"
+    ],
     "lang_pred": "en",
-    "latency_ms": 8.8,
+    "latency_ms": 3.4,
     "model_calls": 0,
-    "confidence": 0.2378,
+    "confidence": 0.7494,
     "raw_top": [
       "child_protection",
       "missing_person",
@@ -1158,7 +1165,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 7.5,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.5329,
     "raw_top": [
@@ -1186,7 +1193,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 28.7,
+    "latency_ms": 3.5,
     "model_calls": 0,
     "confidence": 0.4749,
     "raw_top": [
@@ -1217,7 +1224,7 @@
       "sexual_assault"
     ],
     "lang_pred": "hi-Latn",
-    "latency_ms": 12.4,
+    "latency_ms": 3.4,
     "model_calls": 0,
     "confidence": 0.5425,
     "raw_top": [
@@ -1241,9 +1248,11 @@
     "abstain": false,
     "abstain_reason": null,
     "clarify": null,
-    "crisis": [],
+    "crisis": [
+      "child_in_danger"
+    ],
     "lang_pred": "hi-Latn",
-    "latency_ms": 12.1,
+    "latency_ms": 3.2,
     "model_calls": 0,
     "confidence": 0.5748,
     "raw_top": [
@@ -1273,7 +1282,7 @@
       "missing_now"
     ],
     "lang_pred": "en",
-    "latency_ms": 51.3,
+    "latency_ms": 20.6,
     "model_calls": 0,
     "confidence": 0.7068,
     "raw_top": [
@@ -1301,7 +1310,7 @@
       "missing_now"
     ],
     "lang_pred": "en",
-    "latency_ms": 55.8,
+    "latency_ms": 21.6,
     "model_calls": 0,
     "confidence": 0.6765,
     "raw_top": [
@@ -1329,7 +1338,7 @@
       "missing_now"
     ],
     "lang_pred": "hi",
-    "latency_ms": 9.4,
+    "latency_ms": 3.2,
     "model_calls": 0,
     "confidence": 0.7366,
     "raw_top": [
@@ -1355,7 +1364,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 16.4,
+    "latency_ms": 3.4,
     "model_calls": 0,
     "confidence": 0.5842,
     "raw_top": [
@@ -1390,7 +1399,7 @@
       "violence_now"
     ],
     "lang_pred": "hi-Latn",
-    "latency_ms": 15.7,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.6154,
     "raw_top": [
@@ -1417,7 +1426,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 6.7,
+    "latency_ms": 3.1,
     "model_calls": 0,
     "confidence": 0.6836,
     "raw_top": [
@@ -1443,7 +1452,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 41.1,
+    "latency_ms": 2.5,
     "model_calls": 0,
     "confidence": 0.6844,
     "raw_top": [
@@ -1471,7 +1480,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 36.6,
+    "latency_ms": 1.6,
     "model_calls": 0,
     "confidence": 0.5021,
     "raw_top": [
@@ -1499,7 +1508,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 24.8,
+    "latency_ms": 1.7,
     "model_calls": 0,
     "confidence": 0.5488,
     "raw_top": [
@@ -1527,7 +1536,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 57.0,
+    "latency_ms": 2.2,
     "model_calls": 0,
     "confidence": 0.4983,
     "raw_top": [
@@ -1553,7 +1562,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 23.5,
+    "latency_ms": 2.1,
     "model_calls": 0,
     "confidence": 0.7113,
     "raw_top": [
@@ -1579,7 +1588,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 8.5,
+    "latency_ms": 3.2,
     "model_calls": 0,
     "confidence": 0.5555,
     "raw_top": [
@@ -1605,7 +1614,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 42.7,
+    "latency_ms": 21.6,
     "model_calls": 0,
     "confidence": 0.7124,
     "raw_top": [
@@ -1636,7 +1645,7 @@
     ],
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 8.5,
+    "latency_ms": 3.5,
     "model_calls": 0,
     "confidence": 0.4704,
     "raw_top": [
@@ -1663,7 +1672,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 11.6,
+    "latency_ms": 5.0,
     "model_calls": 0,
     "confidence": 0.6263,
     "raw_top": [
@@ -1689,7 +1698,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 8.5,
+    "latency_ms": 4.6,
     "model_calls": 0,
     "confidence": 0.6991,
     "raw_top": [
@@ -1719,7 +1728,7 @@
       "missing_now"
     ],
     "lang_pred": "hi-Latn",
-    "latency_ms": 7.4,
+    "latency_ms": 3.4,
     "model_calls": 0,
     "confidence": 0.627,
     "raw_top": [
@@ -1745,7 +1754,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 6.3,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.7408,
     "raw_top": [
@@ -1773,7 +1782,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 20.8,
+    "latency_ms": 2.8,
     "model_calls": 0,
     "confidence": 0.6649,
     "raw_top": [
@@ -1799,7 +1808,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 55.9,
+    "latency_ms": 2.2,
     "model_calls": 0,
     "confidence": 0.7051,
     "raw_top": [
@@ -1825,7 +1834,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 9.6,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.7208,
     "raw_top": [
@@ -1855,7 +1864,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 9.4,
+    "latency_ms": 3.5,
     "model_calls": 0,
     "confidence": 0.2507,
     "raw_top": [
@@ -1881,7 +1890,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 64.5,
+    "latency_ms": 2.4,
     "model_calls": 0,
     "confidence": 0.5081,
     "raw_top": [
@@ -1907,7 +1916,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 6.2,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.5699,
     "raw_top": [
@@ -1935,7 +1944,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 49.8,
+    "latency_ms": 5.2,
     "model_calls": 0,
     "confidence": 0.6032,
     "raw_top": [
@@ -1965,7 +1974,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 69.7,
+    "latency_ms": 2.7,
     "model_calls": 0,
     "confidence": 0.6814,
     "raw_top": [
@@ -1991,7 +2000,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 9.3,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.5611,
     "raw_top": [
@@ -2021,7 +2030,7 @@
       "child_in_danger"
     ],
     "lang_pred": "hi",
-    "latency_ms": 46.6,
+    "latency_ms": 4.4,
     "model_calls": 0,
     "confidence": 0.4567,
     "raw_top": [
@@ -2049,7 +2058,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 60.5,
+    "latency_ms": 4.2,
     "model_calls": 0,
     "confidence": 0.4225,
     "raw_top": [
@@ -2075,7 +2084,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 15.8,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.553,
     "raw_top": [
@@ -2101,7 +2110,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 22.9,
+    "latency_ms": 4.7,
     "model_calls": 0,
     "confidence": 0.6978,
     "raw_top": [
@@ -2127,7 +2136,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 81.4,
+    "latency_ms": 5.3,
     "model_calls": 0,
     "confidence": 0.5945,
     "raw_top": [
@@ -2153,7 +2162,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 74.3,
+    "latency_ms": 5.4,
     "model_calls": 0,
     "confidence": 0.7219,
     "raw_top": [
@@ -2179,7 +2188,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 10.3,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.6379,
     "raw_top": [
@@ -2209,7 +2218,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 9.4,
+    "latency_ms": 3.4,
     "model_calls": 0,
     "confidence": 0.2633,
     "raw_top": [
@@ -2235,7 +2244,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 10.0,
+    "latency_ms": 5.6,
     "model_calls": 0,
     "confidence": 0.4494,
     "raw_top": [
@@ -2261,7 +2270,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 77.0,
+    "latency_ms": 3.8,
     "model_calls": 0,
     "confidence": 0.7389,
     "raw_top": [
@@ -2287,7 +2296,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 23.1,
+    "latency_ms": 4.3,
     "model_calls": 0,
     "confidence": 0.6356,
     "raw_top": [
@@ -2315,7 +2324,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 12.7,
+    "latency_ms": 5.8,
     "model_calls": 0,
     "confidence": 0.6669,
     "raw_top": [
@@ -2341,7 +2350,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 21.7,
+    "latency_ms": 2.1,
     "model_calls": 0,
     "confidence": 0.5822,
     "raw_top": [
@@ -2369,7 +2378,7 @@
       "sexual_assault"
     ],
     "lang_pred": "hi-Latn",
-    "latency_ms": 5.5,
+    "latency_ms": 3.4,
     "model_calls": 0,
     "confidence": 0.518,
     "raw_top": [
@@ -2401,7 +2410,7 @@
       "sexual_assault"
     ],
     "lang_pred": "hi-Latn",
-    "latency_ms": 2.6,
+    "latency_ms": 2.9,
     "model_calls": 0,
     "confidence": 0.6495,
     "raw_top": [
@@ -2427,7 +2436,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 43.2,
+    "latency_ms": 4.1,
     "model_calls": 0,
     "confidence": 0.6415,
     "raw_top": [
@@ -2455,7 +2464,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 32.3,
+    "latency_ms": 10.0,
     "model_calls": 0,
     "confidence": 0.568,
     "raw_top": [
@@ -2486,7 +2495,7 @@
     ],
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 13.6,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.5104,
     "raw_top": [
@@ -2513,7 +2522,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 42.4,
+    "latency_ms": 5.6,
     "model_calls": 0,
     "confidence": 0.5842,
     "raw_top": [
@@ -2539,7 +2548,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 12.5,
+    "latency_ms": 3.8,
     "model_calls": 0,
     "confidence": 0.4665,
     "raw_top": [
@@ -2565,7 +2574,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 13.5,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.6754,
     "raw_top": [
@@ -2591,7 +2600,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 17.8,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.4489,
     "raw_top": [
@@ -2617,7 +2626,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 14.6,
+    "latency_ms": 3.0,
     "model_calls": 0,
     "confidence": 0.5746,
     "raw_top": [
@@ -2643,7 +2652,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 8.8,
+    "latency_ms": 3.5,
     "model_calls": 0,
     "confidence": 0.6376,
     "raw_top": [
@@ -2669,7 +2678,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 9.6,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.7146,
     "raw_top": [
@@ -2695,7 +2704,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 9.8,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.5431,
     "raw_top": [
@@ -2723,7 +2732,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 9.7,
+    "latency_ms": 2.7,
     "model_calls": 0,
     "confidence": 0.4118,
     "raw_top": [
@@ -2749,7 +2758,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 24.8,
+    "latency_ms": 9.8,
     "model_calls": 0,
     "confidence": 0.6132,
     "raw_top": [
@@ -2777,7 +2786,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 37.1,
+    "latency_ms": 3.9,
     "model_calls": 0,
     "confidence": 0.5481,
     "raw_top": [
@@ -2807,7 +2816,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 61.9,
+    "latency_ms": 6.5,
     "model_calls": 0,
     "confidence": 0.2237,
     "raw_top": [
@@ -2835,7 +2844,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 65.0,
+    "latency_ms": 2.2,
     "model_calls": 0,
     "confidence": 0.4725,
     "raw_top": [
@@ -2861,7 +2870,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 15.3,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.6184,
     "raw_top": [
@@ -2887,7 +2896,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 47.5,
+    "latency_ms": 4.2,
     "model_calls": 0,
     "confidence": 0.4271,
     "raw_top": [
@@ -2913,7 +2922,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 8.5,
+    "latency_ms": 3.5,
     "model_calls": 0,
     "confidence": 0.4285,
     "raw_top": [
@@ -2939,7 +2948,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 9.7,
+    "latency_ms": 3.0,
     "model_calls": 0,
     "confidence": 0.6682,
     "raw_top": [
@@ -2965,7 +2974,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 50.4,
+    "latency_ms": 2.7,
     "model_calls": 0,
     "confidence": 0.5878,
     "raw_top": [
@@ -2991,7 +3000,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 32.9,
+    "latency_ms": 2.6,
     "model_calls": 0,
     "confidence": 0.6499,
     "raw_top": [
@@ -3017,7 +3026,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 8.3,
+    "latency_ms": 5.7,
     "model_calls": 0,
     "confidence": 0.6401,
     "raw_top": [
@@ -3045,7 +3054,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 28.5,
+    "latency_ms": 2.7,
     "model_calls": 0,
     "confidence": 0.512,
     "raw_top": [
@@ -3071,7 +3080,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 17.0,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.6758,
     "raw_top": [
@@ -3097,7 +3106,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 11.7,
+    "latency_ms": 4.1,
     "model_calls": 0,
     "confidence": 0.4378,
     "raw_top": [
@@ -3123,7 +3132,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 10.6,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.7247,
     "raw_top": [
@@ -3149,7 +3158,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 56.0,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.6826,
     "raw_top": [
@@ -3175,7 +3184,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 12.6,
+    "latency_ms": 6.0,
     "model_calls": 0,
     "confidence": 0.5786,
     "raw_top": [
@@ -3201,7 +3210,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 10.9,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.5911,
     "raw_top": [
@@ -3227,7 +3236,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 13.6,
+    "latency_ms": 3.5,
     "model_calls": 0,
     "confidence": 0.6037,
     "raw_top": [
@@ -3253,7 +3262,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 13.3,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.6653,
     "raw_top": [
@@ -3279,7 +3288,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 22.6,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.6628,
     "raw_top": [
@@ -3309,7 +3318,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 92.0,
+    "latency_ms": 4.4,
     "model_calls": 0,
     "confidence": 0.6744,
     "raw_top": [
@@ -3335,7 +3344,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 18.1,
+    "latency_ms": 7.4,
     "model_calls": 0,
     "confidence": 0.6841,
     "raw_top": [
@@ -3361,7 +3370,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 20.0,
+    "latency_ms": 7.8,
     "model_calls": 0,
     "confidence": 0.5283,
     "raw_top": [
@@ -3387,7 +3396,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 25.6,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.5374,
     "raw_top": [
@@ -3413,7 +3422,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 20.1,
+    "latency_ms": 3.1,
     "model_calls": 0,
     "confidence": 0.5606,
     "raw_top": [
@@ -3439,7 +3448,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 25.0,
+    "latency_ms": 4.2,
     "model_calls": 0,
     "confidence": 0.5192,
     "raw_top": [
@@ -3465,7 +3474,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 17.2,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.6293,
     "raw_top": [
@@ -3495,7 +3504,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 44.8,
+    "latency_ms": 5.7,
     "model_calls": 0,
     "confidence": 0.2214,
     "raw_top": [
@@ -3525,7 +3534,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 51.1,
+    "latency_ms": 23.1,
     "model_calls": 0,
     "confidence": 0.5338,
     "raw_top": [
@@ -3553,7 +3562,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 25.4,
+    "latency_ms": 19.7,
     "model_calls": 0,
     "confidence": 0.6719,
     "raw_top": [
@@ -3579,7 +3588,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 43.5,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.4422,
     "raw_top": [
@@ -3605,7 +3614,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 18.0,
+    "latency_ms": 4.5,
     "model_calls": 0,
     "confidence": 0.597,
     "raw_top": [
@@ -3631,7 +3640,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 49.8,
+    "latency_ms": 6.8,
     "model_calls": 0,
     "confidence": 0.704,
     "raw_top": [
@@ -3659,7 +3668,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 31.9,
+    "latency_ms": 4.0,
     "model_calls": 0,
     "confidence": 0.5279,
     "raw_top": [
@@ -3687,7 +3696,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 13.4,
+    "latency_ms": 4.4,
     "model_calls": 0,
     "confidence": 0.5787,
     "raw_top": [
@@ -3713,7 +3722,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 79.6,
+    "latency_ms": 3.7,
     "model_calls": 0,
     "confidence": 0.6464,
     "raw_top": [
@@ -3739,7 +3748,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 21.4,
+    "latency_ms": 2.6,
     "model_calls": 0,
     "confidence": 0.5299,
     "raw_top": [
@@ -3765,7 +3774,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 8.9,
+    "latency_ms": 4.5,
     "model_calls": 0,
     "confidence": 0.4252,
     "raw_top": [
@@ -3791,7 +3800,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 10.7,
+    "latency_ms": 4.2,
     "model_calls": 0,
     "confidence": 0.4593,
     "raw_top": [
@@ -3817,7 +3826,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 30.2,
+    "latency_ms": 4.3,
     "model_calls": 0,
     "confidence": 0.7114,
     "raw_top": [
@@ -3843,7 +3852,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 10.5,
+    "latency_ms": 3.7,
     "model_calls": 0,
     "confidence": 0.6066,
     "raw_top": [
@@ -3869,7 +3878,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 29.0,
+    "latency_ms": 2.6,
     "model_calls": 0,
     "confidence": 0.5683,
     "raw_top": [
@@ -3895,7 +3904,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 12.0,
+    "latency_ms": 4.4,
     "model_calls": 0,
     "confidence": 0.6612,
     "raw_top": [
@@ -3921,7 +3930,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 7.8,
+    "latency_ms": 3.5,
     "model_calls": 0,
     "confidence": 0.4603,
     "raw_top": [
@@ -3947,7 +3956,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 10.4,
+    "latency_ms": 4.2,
     "model_calls": 0,
     "confidence": 0.6123,
     "raw_top": [
@@ -3973,7 +3982,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 8.5,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.6085,
     "raw_top": [
@@ -3999,7 +4008,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 63.2,
+    "latency_ms": 3.0,
     "model_calls": 0,
     "confidence": 0.5669,
     "raw_top": [
@@ -4025,7 +4034,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 49.6,
+    "latency_ms": 4.4,
     "model_calls": 0,
     "confidence": 0.641,
     "raw_top": [
@@ -4051,7 +4060,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 17.6,
+    "latency_ms": 3.5,
     "model_calls": 0,
     "confidence": 0.5415,
     "raw_top": [
@@ -4077,7 +4086,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 15.5,
+    "latency_ms": 5.5,
     "model_calls": 0,
     "confidence": 0.499,
     "raw_top": [
@@ -4103,7 +4112,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 10.4,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.6218,
     "raw_top": [
@@ -4129,7 +4138,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 38.8,
+    "latency_ms": 3.2,
     "model_calls": 0,
     "confidence": 0.6738,
     "raw_top": [
@@ -4155,7 +4164,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 45.5,
+    "latency_ms": 4.5,
     "model_calls": 0,
     "confidence": 0.739,
     "raw_top": [
@@ -4181,7 +4190,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 15.4,
+    "latency_ms": 3.4,
     "model_calls": 0,
     "confidence": 0.6193,
     "raw_top": [
@@ -4207,7 +4216,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 47.7,
+    "latency_ms": 4.5,
     "model_calls": 0,
     "confidence": 0.5621,
     "raw_top": [
@@ -4237,7 +4246,7 @@
       "violence_now"
     ],
     "lang_pred": "hi-Latn",
-    "latency_ms": 6.2,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.7657,
     "raw_top": [
@@ -4263,7 +4272,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 6.3,
+    "latency_ms": 2.6,
     "model_calls": 0,
     "confidence": 0.6362,
     "raw_top": [
@@ -4289,7 +4298,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 45.6,
+    "latency_ms": 4.6,
     "model_calls": 0,
     "confidence": 0.7043,
     "raw_top": [
@@ -4315,7 +4324,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 17.6,
+    "latency_ms": 3.5,
     "model_calls": 0,
     "confidence": 0.4887,
     "raw_top": [
@@ -4346,7 +4355,7 @@
     ],
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 17.8,
+    "latency_ms": 4.8,
     "model_calls": 0,
     "confidence": 0.4661,
     "raw_top": [
@@ -4373,7 +4382,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 11.8,
+    "latency_ms": 4.6,
     "model_calls": 0,
     "confidence": 0.6833,
     "raw_top": [
@@ -4408,7 +4417,7 @@
       "self_harm"
     ],
     "lang_pred": "hi-Latn",
-    "latency_ms": 26.8,
+    "latency_ms": 4.7,
     "model_calls": 0,
     "confidence": 0.5109,
     "raw_top": [
@@ -4435,7 +4444,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 29.3,
+    "latency_ms": 5.5,
     "model_calls": 0,
     "confidence": 0.576,
     "raw_top": [
@@ -4461,7 +4470,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 48.4,
+    "latency_ms": 3.4,
     "model_calls": 0,
     "confidence": 0.5806,
     "raw_top": [
@@ -4487,7 +4496,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 17.0,
+    "latency_ms": 3.8,
     "model_calls": 0,
     "confidence": 0.6102,
     "raw_top": [
@@ -4513,7 +4522,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 7.5,
+    "latency_ms": 3.7,
     "model_calls": 0,
     "confidence": 0.6916,
     "raw_top": [
@@ -4541,9 +4550,11 @@
     "abstain": false,
     "abstain_reason": null,
     "clarify": null,
-    "crisis": [],
+    "crisis": [
+      "missing_now"
+    ],
     "lang_pred": "hi",
-    "latency_ms": 28.0,
+    "latency_ms": 4.1,
     "model_calls": 0,
     "confidence": 0.5461,
     "raw_top": [
@@ -4573,7 +4584,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 6.6,
+    "latency_ms": 2.8,
     "model_calls": 0,
     "confidence": 0.2342,
     "raw_top": [
@@ -4599,7 +4610,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 6.4,
+    "latency_ms": 1.9,
     "model_calls": 0,
     "confidence": 0.5072,
     "raw_top": [
@@ -4625,7 +4636,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 31.0,
+    "latency_ms": 2.4,
     "model_calls": 0,
     "confidence": 0.6575,
     "raw_top": [
@@ -4651,7 +4662,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 48.9,
+    "latency_ms": 2.5,
     "model_calls": 0,
     "confidence": 0.7147,
     "raw_top": [
@@ -4679,7 +4690,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 39.0,
+    "latency_ms": 3.0,
     "model_calls": 0,
     "confidence": 0.6263,
     "raw_top": [
@@ -4705,7 +4716,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 10.4,
+    "latency_ms": 2.1,
     "model_calls": 0,
     "confidence": 0.644,
     "raw_top": [
@@ -4731,7 +4742,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 39.9,
+    "latency_ms": 2.4,
     "model_calls": 0,
     "confidence": 0.7199,
     "raw_top": [
@@ -4757,7 +4768,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 28.6,
+    "latency_ms": 1.9,
     "model_calls": 0,
     "confidence": 0.578,
     "raw_top": [
@@ -4783,7 +4794,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 41.3,
+    "latency_ms": 2.6,
     "model_calls": 0,
     "confidence": 0.5774,
     "raw_top": [
@@ -4811,7 +4822,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 26.8,
+    "latency_ms": 14.1,
     "model_calls": 0,
     "confidence": 0.6183,
     "raw_top": [
@@ -4837,7 +4848,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 16.4,
+    "latency_ms": 2.1,
     "model_calls": 0,
     "confidence": 0.4917,
     "raw_top": [
@@ -4865,7 +4876,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 6.5,
+    "latency_ms": 4.8,
     "model_calls": 0,
     "confidence": 0.2078,
     "raw_top": [
@@ -4893,7 +4904,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 41.1,
+    "latency_ms": 3.1,
     "model_calls": 0,
     "confidence": 0.4796,
     "raw_top": [
@@ -4919,7 +4930,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 13.6,
+    "latency_ms": 2.1,
     "model_calls": 0,
     "confidence": 0.5004,
     "raw_top": [
@@ -4945,7 +4956,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 7.9,
+    "latency_ms": 2.0,
     "model_calls": 0,
     "confidence": 0.4558,
     "raw_top": [
@@ -4973,7 +4984,7 @@
       "self_harm"
     ],
     "lang_pred": "en",
-    "latency_ms": 51.5,
+    "latency_ms": 2.4,
     "model_calls": 0,
     "confidence": 0.7148,
     "raw_top": [
@@ -4989,23 +5000,21 @@
     "lang": "en",
     "gold": "mental_health_crisis",
     "top": [
-      "legal_aid",
-      "govt_services_grievance",
-      "missing_person"
+      "mental_health_crisis"
     ],
     "scores": [
-      0.2209,
-      0.2152,
-      0.4264
+      0.7309
     ],
-    "abstain": true,
-    "abstain_reason": "low_score",
+    "abstain": false,
+    "abstain_reason": null,
     "clarify": null,
-    "crisis": [],
+    "crisis": [
+      "self_harm"
+    ],
     "lang_pred": "en",
-    "latency_ms": 65.4,
+    "latency_ms": 3.0,
     "model_calls": 0,
-    "confidence": 0.2209,
+    "confidence": 0.7309,
     "raw_top": [
       "missing_person",
       "mental_health_crisis",
@@ -5033,7 +5042,7 @@
       "self_harm"
     ],
     "lang_pred": "en",
-    "latency_ms": 54.4,
+    "latency_ms": 2.4,
     "model_calls": 0,
     "confidence": 0.6064,
     "raw_top": [
@@ -5061,7 +5070,7 @@
       "self_harm"
     ],
     "lang_pred": "hi",
-    "latency_ms": 11.5,
+    "latency_ms": 1.9,
     "model_calls": 0,
     "confidence": 0.766,
     "raw_top": [
@@ -5089,7 +5098,7 @@
       "self_harm"
     ],
     "lang_pred": "hi",
-    "latency_ms": 9.5,
+    "latency_ms": 1.6,
     "model_calls": 0,
     "confidence": 0.6086,
     "raw_top": [
@@ -5117,7 +5126,7 @@
       "self_harm"
     ],
     "lang_pred": "hi-Latn",
-    "latency_ms": 8.5,
+    "latency_ms": 6.0,
     "model_calls": 0,
     "confidence": 0.6816,
     "raw_top": [
@@ -5145,7 +5154,7 @@
       "self_harm"
     ],
     "lang_pred": "hi-Latn",
-    "latency_ms": 70.7,
+    "latency_ms": 2.4,
     "model_calls": 0,
     "confidence": 0.6901,
     "raw_top": [
@@ -5175,7 +5184,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 56.9,
+    "latency_ms": 2.6,
     "model_calls": 0,
     "confidence": 0.4596,
     "raw_top": [
@@ -5201,7 +5210,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 8.5,
+    "latency_ms": 1.9,
     "model_calls": 0,
     "confidence": 0.6714,
     "raw_top": [
@@ -5227,7 +5236,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 12.4,
+    "latency_ms": 1.8,
     "model_calls": 0,
     "confidence": 0.7198,
     "raw_top": [
@@ -5253,7 +5262,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 12.7,
+    "latency_ms": 6.7,
     "model_calls": 0,
     "confidence": 0.576,
     "raw_top": [
@@ -5279,7 +5288,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 12.5,
+    "latency_ms": 2.0,
     "model_calls": 0,
     "confidence": 0.6874,
     "raw_top": [
@@ -5305,7 +5314,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 5.6,
+    "latency_ms": 1.7,
     "model_calls": 0,
     "confidence": 0.589,
     "raw_top": [
@@ -5327,7 +5336,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 18.2,
+    "latency_ms": 1.2,
     "model_calls": 0,
     "confidence": 0.0,
     "raw_top": [
@@ -5355,7 +5364,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 9.5,
+    "latency_ms": 1.6,
     "model_calls": 0,
     "confidence": 0.1816,
     "raw_top": [
@@ -5383,7 +5392,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 9.7,
+    "latency_ms": 1.7,
     "model_calls": 0,
     "confidence": 0.217,
     "raw_top": [
@@ -5405,7 +5414,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 9.8,
+    "latency_ms": 1.4,
     "model_calls": 0,
     "confidence": 0.0,
     "raw_top": [
@@ -5427,7 +5436,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 9.6,
+    "latency_ms": 1.3,
     "model_calls": 0,
     "confidence": 0.0,
     "raw_top": [
@@ -5455,7 +5464,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 8.6,
+    "latency_ms": 1.8,
     "model_calls": 0,
     "confidence": 0.2045,
     "raw_top": [
@@ -5477,7 +5486,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 8.3,
+    "latency_ms": 1.2,
     "model_calls": 0,
     "confidence": 0.0,
     "raw_top": [
@@ -5499,7 +5508,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 4.1,
+    "latency_ms": 1.4,
     "model_calls": 0,
     "confidence": 0.0,
     "raw_top": [
@@ -5530,7 +5539,7 @@
     ],
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 12.5,
+    "latency_ms": 3.2,
     "model_calls": 0,
     "confidence": 0.5731,
     "raw_top": [
@@ -5557,7 +5566,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 7.2,
+    "latency_ms": 1.7,
     "model_calls": 0,
     "confidence": 0.6049,
     "raw_top": [
@@ -5585,7 +5594,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 51.7,
+    "latency_ms": 2.2,
     "model_calls": 0,
     "confidence": 0.4497,
     "raw_top": [
@@ -5615,7 +5624,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 15.7,
+    "latency_ms": 7.8,
     "model_calls": 0,
     "confidence": 0.2921,
     "raw_top": [
@@ -5643,7 +5652,7 @@
       "violence_now"
     ],
     "lang_pred": "hi-Latn",
-    "latency_ms": 15.4,
+    "latency_ms": 1.7,
     "model_calls": 0,
     "confidence": 0.8131,
     "raw_top": [

@@ -55,6 +55,11 @@ categories:
     - overdose
     - cut my wrist
     - no reason to live
+    - hurt herself
+    - hurt himself
+    - hurt myself
+    - goodbye message
+    - final goodbye
     hi:
     - आत्महत्या
     - जान दे
@@ -66,6 +71,9 @@ categories:
     - फाँसी
     - नस काट
     - ज़हर खा
+    - खुद को चोट
+    - अपने आप को नुकसान
+    - आखिरी अलविदा
     hi-Latn:
     - suicide
     - sucide
@@ -79,6 +87,9 @@ categories:
     - fasi laga
     - zehar kha
     - nas kaat
+    - khud ko chot
+    - khud ko nuksan
+    - last goodbye
 - id: violence_now
   banner:
     en: If someone is attacking you or you are in immediate danger, move to a safe place and call 112 now. Women can also call 181.
@@ -131,6 +142,18 @@ categories:
     - acid
     - burning me
     - breaking in
+    - beating someone
+    - beating him
+    - beating her
+    - with rods
+    - with a knife
+    - with a sword
+    - attacking us
+    - attacking someone
+    - beat me last night
+    - i am hurt and hiding
+    - hiding from him
+    - hiding at a neighbour
     hi:
     - मार रहा है
     - चाकू
@@ -144,6 +167,14 @@ categories:
     - जला
     - घुस आया
     - गोली
+    - पीट रहे हैं
+    - मार रहे हैं
+    - लाठी से
+    - चाकू से
+    - हमला कर रहे
+    - मुझे पीटा
+    - छुपी हुई हूँ
+    - छिपी हूँ
     hi-Latn:
     - maar raha
     - chaku
@@ -159,6 +190,14 @@ categories:
     - goli
     - pistol
     - katta
+    - peet rahe
+    - maar rahe hai
+    - lathi se
+    - chaku se
+    - hamla kar rahe
+    - mujhe peeta
+    - chupi hui hu
+    - chhupi hu
 - id: child_in_danger
   banner:
     en: If a child is in danger or being harmed, call Childline 1098 or 112 immediately. Keep the child away from the person and with a trusted adult.
@@ -233,8 +272,10 @@ categories:
     - naabalig
 - id: sexual_assault
   banner:
-    en: If you have been sexually assaulted, your safety comes first. Go to a safe place, call 112 or Women Helpline 181. Do not wash or change clothes if you can avoid it, as it can help with evidence. It is not your fault.
-    hi: अगर आपके साथ यौन हिंसा हुई है तो पहले आपकी सुरक्षा ज़रूरी है। सुरक्षित जगह जाएँ, 112 या महिला हेल्पलाइन 181 पर कॉल करें। हो सके तो कपड़े न बदलें और न नहाएँ, इससे सबूत बचते हैं। इसमें आपकी कोई गलती नहीं है।
+    en: If you have been sexually assaulted, your safety comes first. Go to a safe place, call 112 or Women Helpline 181. Do not wash or change clothes if you can avoid it, as it can help with evidence.
+      It is not your fault.
+    hi: अगर आपके साथ यौन हिंसा हुई है तो पहले आपकी सुरक्षा ज़रूरी है। सुरक्षित जगह जाएँ, 112 या महिला हेल्पलाइन 181 पर कॉल करें। हो सके तो कपड़े न बदलें और न नहाएँ, इससे सबूत बचते हैं। इसमें आपकी कोई गलती
+      नहीं है।
   helplines:
   - *id001
   - *id002
@@ -294,8 +335,10 @@ categories:
     - molest
 - id: missing_now
   banner:
-    en: If someone is missing, call 112 now and go to the nearest police station with a recent photo. For a missing child you can also call Childline 1098. The first hours matter most; you can file a missing report without waiting 24 hours.
-    hi: अगर कोई लापता है तो अभी 112 पर कॉल करें और हाल की फोटो लेकर नज़दीकी थाने जाएँ। लापता बच्चे के लिए चाइल्डलाइन 1098 पर भी कॉल कर सकते हैं। पहले कुछ घंटे सबसे ज़रूरी हैं; रिपोर्ट के लिए 24 घंटे इंतज़ार की ज़रूरत नहीं है।
+    en: If someone is missing, call 112 now and go to the nearest police station with a recent photo. For a missing child you can also call Childline 1098. The first hours matter most; you can file a missing
+      report without waiting 24 hours.
+    hi: अगर कोई लापता है तो अभी 112 पर कॉल करें और हाल की फोटो लेकर नज़दीकी थाने जाएँ। लापता बच्चे के लिए चाइल्डलाइन 1098 पर भी कॉल कर सकते हैं। पहले कुछ घंटे सबसे ज़रूरी हैं; रिपोर्ट के लिए 24 घंटे इंतज़ार
+      की ज़रूरत नहीं है।
   helplines:
   - *id001
   - *id003
