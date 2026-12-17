@@ -293,7 +293,7 @@ extra/             slides (PPTX + PDF), screenshots, demo video
 
 ## How we used AI tools (honest disclosure)
 
-- **Code** was written with an AI coding assistant (Claude Code), which the rules allow. None of it runs inside the product.
+- **Code** was written with an AI coding assistant, which the rules allow. None of it runs inside the product.
 - **Knowledge-pack content** (door descriptions, example complaints, cards) was drafted with AI help and then spot-checked by the team. Each example is marked with its source; all 527 example complaints are `ai-drafted`. Helpline numbers come from official pages.
 - **The human test sets are never AI-written.** The team and native-speaker sets come from plain WhatsApp/SMS replies ([the messages we sent](docs/HELP_US_TEST.md), [the 18 situations and answer key](docs/google_form.md)). The dev set and the stress sets are AI-drafted and marked so.
 - **Inside the running product: Param 2 Embedding only.**

@@ -20,14 +20,14 @@ weights of the same model** (`bharatgenai/Param2-Embedding-1.4B`, Apache-2.0) in
 
 1. Build the indexes locally with the real model (the local server must be running):
    ```bash
-   source /home/netlab/Data/sahi-darwaza/env.sh
+   source .venv/bin/activate && export PYTHONPATH=src
    python scripts/build_index.py engine     # exactly what Engine.load embeds (preferred, once sahi.engine exists)
    python scripts/build_index.py pack       # or the generic pack preset
    python scripts/build_index.py demo       # synthetic demo inbox
    ```
 2. Stage the Space folder:
    ```bash
-   bash deploy/assemble_space.sh            # -> /home/netlab/Data/space_build/sahi-darwaza-space
+   bash deploy/assemble_space.sh            # -> build/space
    ```
    - The script copies `src/`, `scripts/`, `data/{packs,index,demo}`, the `Dockerfile` and `start.sh`.
    - It generates `requirements.txt` from the venv (torch is installed separately from the CPU wheel index).
@@ -50,10 +50,10 @@ weights of the same model** (`bharatgenai/Param2-Embedding-1.4B`, Apache-2.0) in
 - To choose, set `SAHI_EMBED_DTYPE=bfloat16` as a Space variable.
 - Torch threads default to `nproc`, which is 2 on CPU basic. Override with `SAHI_TORCH_THREADS`.
 
-## Local Docker test (optional; needs about 10 GB of free disk under /home/netlab/Data and Docker)
+## Local Docker test (optional; needs about 10 GB of free disk and Docker)
 
 ```bash
-cd /home/netlab/Data/space_build/sahi-darwaza-space
+cd build/space
 DOCKER_BUILDKIT=1 docker build --secret id=HF_TOKEN,env=HF_TOKEN -t sahi-space .
 docker run --rm -p 7860:7860 -e HF_TOKEN sahi-space
 ```

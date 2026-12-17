@@ -12,3 +12,7 @@ data/cache/*.sqlite*
 *.sw?
 .*.sw?
 *~
+
+# local build output and machine-specific shell helper
+build/
+env.sh

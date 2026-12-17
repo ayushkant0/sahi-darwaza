@@ -372,7 +372,7 @@ Scored against the gold labels of the synthetic demo inbox (`data/demo/seed_comp
 ## Reproduce
 
 ```bash
-source env.sh
+source .venv/bin/activate && export PYTHONPATH=src
 python scripts/local_embed_server.py --port 8811 &              # open Param 2 weights on CPU
 python -m evaluation.in22 download                               # IN22-Conv sample (CC-BY-4.0)
 python -m evaluation.convert_whatsapp                           # WhatsApp/SMS replies (+ any CSVs) -> test_team.jsonl, test_crowd.jsonl

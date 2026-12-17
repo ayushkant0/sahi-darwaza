@@ -39,7 +39,7 @@ Additions beyond the contract:
 ## Running the local server
 
 ```bash
-source /home/netlab/Data/sahi-darwaza/env.sh
+source .venv/bin/activate && export PYTHONPATH=src
 nohup python scripts/local_embed_server.py --port 8811 --dtype float32 --threads 20 \
   > data/runtime/local_embed_server.log 2>&1 &
 python -m sahi.embed health

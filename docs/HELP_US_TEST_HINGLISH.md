@@ -87,4 +87,4 @@
 ## Team lead ke liye
 - Dosto ke replies (with the `Language:` lines) go in `data/eval/raw/friends_replies.txt`.
 - Teammate's list goes in `data/eval/raw/team_replies.txt`.
-- Then tell Claude: "test data is in".
+- Then tell the team: "test data is in".

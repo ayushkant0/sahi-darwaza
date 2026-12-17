@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Local Param 2 Embedding server (open weights, CPU), OpenAI/BharatGen-compatible.
 
-    source env.sh && python scripts/local_embed_server.py --port 8811 [--dtype float32|bfloat16] [--threads N]
+    python scripts/local_embed_server.py --port 8811 [--dtype float32|bfloat16] [--threads N]
 
 * Binds 127.0.0.1 ONLY (it is a private sidecar for the app; never exposed).
 * Serves ``POST /v1/embeddings`` (same request/response shape as the event API) and ``GET /health``.

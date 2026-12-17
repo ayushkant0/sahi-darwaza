@@ -1,10 +1,10 @@
 #!/usr/bin/env python
 """Download the open Param 2 Embedding weights (bharatgenai/Param2-Embedding-1.4B, Apache-2.0, gated on HF).
 
-    source env.sh && python scripts/download_model.py [--revision SHA] [--audit]
+    python scripts/download_model.py [--revision SHA] [--audit]
 
 * Reads HF_TOKEN from the environment or the repo's .env (never printed).
-* Downloads into HF_HOME (env.sh points it at /home/netlab/Data/.cache/hf).
+* Downloads into HF_HOME (the Hugging Face cache; set HF_HOME to put it on a disk with ~6 GB free).
 * Prints the resolved commit sha, the file list and sizes, and (with --audit) a static scan of every
   .py file in the snapshot for network / subprocess / eval / file-write patterns. The scan is a
   helper for the mandatory human/agent read-through; it does not replace reading the code.
@@ -69,14 +69,11 @@ def main() -> int:
     ap.add_argument("--audit-only", action="store_true", help="no download; audit the cached snapshot")
     args = ap.parse_args()
 
-    hf_home = os.environ.get("HF_HOME", "")
-    if not hf_home.startswith("/home/netlab/Data"):
-        print(f"WARNING: HF_HOME={hf_home!r} is not under /home/netlab/Data (/home is full). source env.sh first.")
     from huggingface_hub import HfApi, snapshot_download
 
     token = config.hf_token()
     if not token and not args.audit_only:
-        print("BLOCKED: HF_TOKEN missing (set it in /home/netlab/Data/sahi-darwaza/.env). "
+        print("BLOCKED: HF_TOKEN missing (set it in the repo's .env). "
               "Also accept the model terms at https://huggingface.co/" + args.repo)
         return 2
 

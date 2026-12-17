@@ -11,7 +11,7 @@ Read `docs/DESIGN.md` for the why. This file is the **what**: module ownership, 
    - The BharatGen API has a **budget of 100 units per key**. Nobody except the coordinator spends it. Default backend is `local` (open weights) or `fake` (tests only).
    - Open-source libraries and public datasets are fine **with credit**: add every library/dataset you use to `deps/<your-agent>.txt` (one line: `package==version  # licence  # why`), and data sources to `docs/CREDITS.md` (append-only; create the section for your area).
    - Content drafted with AI assistance must be marked `"source": "ai-drafted"` (or `source: ai-drafted` in YAML) so the team can review it and the README can disclose it honestly. Test data must never be AI-drafted.
-2. **Shell:** start every Bash command with `source /home/netlab/Data/sahi-darwaza/env.sh`. It sets caches and PYTHONPATH, activates `.venv`, and cds to the repo. `/home` is FULL; never write big files outside `/home/netlab/Data`.
+2. **Shell:** activate `.venv` and set `PYTHONPATH=src` before running anything. Keep big files (model cache, builds) on a disk with enough space.
 3. **Ownership:** only edit files in the paths you own (section 1). Read anything.
 4. **No git commits, no pushes, no network uploads.** The coordinator commits. Do not create GitHub repos, HF repos or Spaces.
 5. **Dependencies:** base deps are installed (numpy, fastapi, uvicorn, pydantic, pyyaml, httpx, rank-bm25, scikit-learn, indic-transliteration, pytest, regex, python-dotenv). To add a small pure-Python dep: `uv pip install <pkg>` and record it in `deps/<agent>.txt`. Ask (in your report) before anything heavy (>50 MB).

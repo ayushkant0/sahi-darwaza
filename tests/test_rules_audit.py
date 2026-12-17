@@ -1,7 +1,7 @@
 """Tests for scripts/audit_rules.py (the rules-compliance scanner).
 
 * Runs the scanner on the real repo in --report mode (never fails the suite on findings;
-  the findings are reviewed in reviews/rules-auditor.md).
+  the findings are reviewed by the team).
 * Checks on throw-away fixture repos that planted violations are caught and a clean repo passes.
 No network, no model, no API budget.
 """

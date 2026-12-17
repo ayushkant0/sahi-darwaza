@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Compare the open-weights vectors (local server) with the event-API vectors saved by probe_api.py.
 
-    source env.sh && python scripts/parity_check.py [--probe data/runtime/probe_api.npz] [--json out.json]
+    python scripts/parity_check.py [--probe data/runtime/probe_api.npz] [--json out.json]
 
 Embeds the same 16 parity sentences with the LOCAL backend (one uncached request, no instruction) and
 reports per-sentence cosine(local, api), plus whether the two similarity matrices rank pairs the same way.

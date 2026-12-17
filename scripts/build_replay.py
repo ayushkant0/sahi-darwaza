@@ -1,14 +1,14 @@
 #!/usr/bin/env python
 """Build the static REPLAY demo: the real app's pages + recorded answers of the real engine.
 
-    source env.sh && SAHI_EMBED_BACKEND=local python scripts/build_replay.py [OUT_DIR]
+    SAHI_EMBED_BACKEND=local python scripts/build_replay.py [OUT_DIR]
 
 * Starts the app in-process (TestClient) with the real engine (Param 2 Embedding via the local open-weight
   server) on a COPY of data/runtime, so nothing in the team's runtime changes.
 * Renders every page in English and Hindi, records every GET the pages make (doors, cards, IVR, places,
   model-call counts, desk inbox and complaint details, radar) and POST /api/analyze for each example in
   deploy/replay/examples.jsonl (and each clarify answer it offers).
-* Writes OUT_DIR (default /home/netlab/Data/space_build/sahi-replay) with index.html, <page>.html,
+* Writes OUT_DIR (default build/replay in the repo) with index.html, <page>.html,
   <page>.hi.html, static/, replay/replay.js, replay/data.json and a Hugging Face static-Space README.
 No model is called by the output: it is plain HTML/JS/JSON.
 """
@@ -45,9 +45,9 @@ def rewrite(html: str, ui: str) -> str:
 
 
 def main() -> int:
-    out = Path(sys.argv[1] if len(sys.argv) > 1 else "/home/netlab/Data/space_build/sahi-replay")
+    out = Path(sys.argv[1] if len(sys.argv) > 1 else str(ROOT / "build" / "replay"))
     examples = [json.loads(l) for l in (ROOT / "deploy/replay/examples.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
-    with tempfile.TemporaryDirectory(dir="/home/netlab/Data") as td:
+    with tempfile.TemporaryDirectory() as td:
         rt = Path(td) / "runtime"
         shutil.copytree(ROOT / "data/runtime", rt, ignore=shutil.ignore_patterns("*.log", "uploads", "*.lock"))
         app = create_app(runtime_dir=rt, rate_limits={k: BIG for k in ("analyze", "upload", "login", "write", "static", "default")},

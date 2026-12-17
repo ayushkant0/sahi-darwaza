@@ -1,10 +1,9 @@
 #!/usr/bin/env bash
 # Stage a ready-to-push Hugging Face Space folder (Docker SDK). Does NOT create or push the Space.
-#   source /home/netlab/Data/sahi-darwaza/env.sh && bash deploy/assemble_space.sh [OUT_DIR]
+#   source .venv/bin/activate && bash deploy/assemble_space.sh [OUT_DIR]
 set -euo pipefail
-ROOT="${SAHI_ROOT:-/home/netlab/Data/sahi-darwaza}"
-OUT="${1:-/home/netlab/Data/space_build/sahi-darwaza-space}"
-case "$OUT" in /home/netlab/Data/*) ;; *) echo "OUT must be under /home/netlab/Data (/home is full)"; exit 1;; esac
+ROOT="${SAHI_ROOT:-$(cd "$(dirname "$0")/.." && pwd)}"
+OUT="${1:-$ROOT/build/space}"
 
 rm -rf "$OUT"; mkdir -p "$OUT/deploy" "$OUT/data"
 cd "$ROOT"
@@ -35,11 +34,12 @@ REV="$(python -c 'from sahi.embed import config; print(config.REVIEWED_REVISION 
 [ -n "$REV" ] && sed -i "s/^ARG MODEL_REVISION=\"\"/ARG MODEL_REVISION=\"$REV\"/" "$OUT/Dockerfile"
 
 # Secret scan: abort if any secret value from .env appears anywhere in the staged tree (values never printed).
-python - "$OUT" <<'EOF'
-import sys, pathlib
+SAHI_ROOT="$ROOT" python - "$OUT" <<'EOF'
+import os, sys, pathlib
 from dotenv import dotenv_values
 out = pathlib.Path(sys.argv[1])
-env = dotenv_values("/home/netlab/Data/sahi-darwaza/.env") if pathlib.Path("/home/netlab/Data/sahi-darwaza/.env").exists() else {}
+envf = pathlib.Path(os.environ["SAHI_ROOT"]) / ".env"
+env = dotenv_values(envf) if envf.exists() else {}
 secrets = [v for k, v in env.items() if v and len(v) >= 8 and any(s in k for s in ("KEY", "TOKEN", "SECRET"))]
 bad = []
 for p in out.rglob("*"):

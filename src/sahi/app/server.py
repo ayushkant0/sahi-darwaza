@@ -1,6 +1,6 @@
 """Sahi Darwaza web app: FastAPI server.
 
-Run:  source env.sh && uvicorn sahi.app.server:app --host 127.0.0.1 --port 8000
+Run:  uvicorn sahi.app.server:app --host 127.0.0.1 --port 8000
 Build in tests:  create_app(engine=MockEngine(), store=MockStore())
 
 The app makes NO model calls itself. Each citizen/desk analysis calls Engine.analyze once (inside it,

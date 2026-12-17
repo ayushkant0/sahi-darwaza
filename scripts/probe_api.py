@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """ONE request to the BharatGen event API, to learn the cost unit and to check parity with the open weights.
 
-    source env.sh && SAHI_ALLOW_API=1 python scripts/probe_api.py --yes
+    SAHI_ALLOW_API=1 python scripts/probe_api.py --yes
 
 * Sends the 16 fixed parity sentences (src/sahi/embed/parity.py) in ONE POST /v1/embeddings, no instruction.
 * Goes through the sahi.embed budget guard (counts 1 unit before sending; no retries) and the call log.

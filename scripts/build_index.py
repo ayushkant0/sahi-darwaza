@@ -5,7 +5,7 @@ The deployed app then needs only ONE query embedding per request: everything els
 All embedding goes through sahi.embed (default backend: local open weights), so every call is logged
 and cached. Fake vectors are refused (indexes are deployment artefacts) unless --allow-fake.
 
-    source env.sh
+    source .venv/bin/activate && export PYTHONPATH=src
     python scripts/build_index.py pack                      # data/packs/core -> data/index/pack_core.npz
     python scripts/build_index.py engine                    # record exactly what Engine.load embeds -> engine.npz
     python scripts/build_index.py demo                      # data/demo/seed_complaints.jsonl -> demo_seed.npz
