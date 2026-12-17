@@ -236,7 +236,7 @@ extra/             screenshots, demo video
   - Door mandates, helplines and cards cite official sources: cybercrime.gov.in, NALSA, National Consumer Helpline, RBI CMS, Sanchar Saathi, state police and others. The full list is in [`docs/CREDITS.md`](docs/CREDITS.md) (TODO).
   - IN22-Conv (AI4Bharat, CC-BY-4.0), used for the 22-language cross-lingual check and the language-ID rule accuracy.
 - **Libraries:** FastAPI, Uvicorn, Pydantic, NumPy, PyYAML, httpx, regex, indic-transliteration, rank-bm25 and scikit-learn (evaluation baselines), Transformers and PyTorch (local model server only), pytest. Versions and licences are in `requirements.txt` and [`docs/CREDITS.md`](docs/CREDITS.md).
-- **Code licence:** TODO (Apache-2.0 suggested).
+- **Code licence:** Apache-2.0 ([`LICENSE`](LICENSE)). The Param 2 Embedding model weights are not in this repo; they are Apache-2.0 from BharatGen on Hugging Face. Helpline names and numbers are public information from the government sources listed in `data/packs/core/doors.yaml`.
 
 ## How we used AI tools (honest disclosure)
 

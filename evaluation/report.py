@@ -6,7 +6,7 @@ import json
 from . import svg
 from .common import EVAL_DIR, LANG_NAMES, RESULTS_DIR
 
-SET_TITLES = {"team": "Team-written test set (human, locked)", "crowd": "Crowd test set (Google Form, human, locked)",
+SET_TITLES = {"team": "Team-written test set (human, locked)", "crowd": "Crowd test set (friends' replies, human, locked)",
               "dev": "Dev set (AI-drafted, used to tune thresholds: NOT a test score)"}
 
 
@@ -177,8 +177,7 @@ def write_report() -> None:
 source env.sh
 python scripts/local_embed_server.py --port 8811 &              # open Param 2 weights on CPU
 python -m evaluation.in22 download                               # IN22-Conv sample (CC-BY-4.0)
-python -m evaluation.convert_team                                # data/eval/team_test.csv -> test_team.jsonl
-python -m evaluation.convert_crowd                               # Google Form CSV -> test_crowd.jsonl
+python -m evaluation.convert_whatsapp                           # WhatsApp/SMS replies (+ any CSVs) -> test_team.jsonl, test_crowd.jsonl
 python -m evaluation.run --backend local --ablations --robust    # all sets; refits thresholds from dev only
 ```
 """)
