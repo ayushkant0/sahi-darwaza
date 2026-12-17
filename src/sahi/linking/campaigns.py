@@ -23,7 +23,7 @@ from typing import Any
 import numpy as np
 
 from .config import MO_DOORS, LinkConfig
-from .keys import mask_key, stop_reason
+from .keys import mask_key, phone_series, stop_reason
 from .simutil import UnionFind, topk_neighbours
 from .store import Complaint, ComplaintStore, to_utc
 
@@ -113,7 +113,8 @@ def detect_hubs(store: ComplaintStore, *, config: LinkConfig | None = None) -> d
                       f"{cfg.hub_min_distinct_doors}:{cfg.hub_max_top_door_share}", compute)
 
 
-def _corroboration(a: Complaint, b: Complaint, brand_df: dict, amount_df: dict, cfg: LinkConfig) -> list[str]:
+def _corroboration(a: Complaint, b: Complaint, brand_df: dict, amount_df: dict, cfg: LinkConfig,
+                   hubs: dict) -> list[str]:
     out = []
     fa, fb = a.features or {}, b.features or {}
     for br in sorted(set(fa.get("brands", [])) & set(fb.get("brands", []))):
@@ -122,11 +123,12 @@ def _corroboration(a: Complaint, b: Complaint, brand_df: dict, amount_df: dict, 
     for am in sorted(set(fa.get("amounts", [])) & set(fb.get("amounts", []))):
         if amount_df.get(am, 0) <= cfg.amount_max_df:
             out.append(f"amount:{am}")
-    pa, pb = set(fa.get("phone_series", [])), set(fb.get("phone_series", []))
-    if pa & pb:
-        # same 8-digit SIM series but not (only) the very same number
-        if set(k for k in a.keys if k.startswith("phone:")) != set(k for k in b.keys if k.startswith("phone:")):
-            out.extend(f"phone_series:{s}xx" for s in sorted(pa & pb))
+    # same 8-digit SIM series (hub numbers excluded) but not the very same number set
+    pha = {k for k in a.keys if k.startswith("phone:") and k not in hubs}
+    phb = {k for k in b.keys if k.startswith("phone:") and k not in hubs}
+    common = phone_series(pha) & phone_series(phb)
+    if common and pha != phb:
+        out.extend(f"phone_series:{s}xx" for s in sorted(common))
     return out
 
 
@@ -178,7 +180,7 @@ def link_campaigns(store: ComplaintStore, *, config: LinkConfig | None = None, n
                     if j <= i or s < cfg.tau_mo or i not in nn_sets[j]:
                         continue
                     a, b = cmap[vids[i]], cmap[vids[j]]
-                    corr = _corroboration(a, b, brand_df, amount_df, cfg)
+                    corr = _corroboration(a, b, brand_df, amount_df, cfg, hubs)
                     if not corr:
                         continue
                     if uf.union(a.id, b.id):

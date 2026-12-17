@@ -397,6 +397,8 @@ def create_app(engine=None, store=None, *, pack_dir: str | Path | None = None, r
                 "engine_mock": bool(eng and eng.is_mock), "store_mock": bool(getattr(st, "is_mock", False)),
                 "engine_error": bool(S.engine_error), "desk_locked": bool(S.desk_pin) and not desk_ok(request),
                 "input_langs": [{"code": c, "autonym": a, "en": e} for c, a, e in INPUT_LANGS]}
+        alt = S.packs.strings("hi" if ui == "en" else "en")
+        boot["strings_alt"] = {k: v for k, v in alt.items() if k.startswith(("slip.", "common.not_legal"))}
         boot.update(extra_boot or {})
         ctx = {"ui_lang": ui, "other_lang": "hi" if ui == "en" else "en", "v": S.asset_v, "page": page_id,
                "title": strings.get(title_key, title_key), "boot_json": json_for_html(boot),

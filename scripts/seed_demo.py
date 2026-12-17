@@ -360,7 +360,7 @@ def build(rng: random.Random) -> list[dict]:
         langs = list(c["t"])
         for i in range(c["n"]):
             lang = langs[i % len(langs)]
-            age = rng.uniform(0, 14 * 24) if rng.random() < c["recent"] else rng.uniform(14 * 24, 56 * 24)
+            age = rng.uniform(0, (8 if c["recent"] > 0.5 else 14) * 24) if rng.random() < c["recent"] else rng.uniform(14 * 24, 56 * 24)
             mention_ph = c["phones"] and rng.random() < 0.7
             ph = fmt_phone(rng, rng.choice(c["phones"])) if mention_ph else UNKNOWN_NUM.get(lang, "different numbers")
             text = c["t"][lang].format(ph=ph, amt=amt(3000, 400000, 50) if "Nivesh" in c["t"]["en"] else amt(2000, 90000, 10),

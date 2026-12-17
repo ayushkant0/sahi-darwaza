@@ -1,0 +1,532 @@
+{
+  "dataset": "IN22-Conv (general-domain conversation, CC-BY-4.0)",
+  "n_sentences": 34569,
+  "overall_accuracy": 0.9520090254274061,
+  "accuracy_on_supported_labels": 0.9670833771054382,
+  "macro_accuracy": 0.9520090254274062,
+  "per_language": {
+    "as": {
+      "in22_col": "asm_Beng",
+      "name": "Assamese",
+      "n": 1503,
+      "accuracy": 0.9447771124417831,
+      "script_accuracy": 1.0,
+      "in_label_space": true,
+      "top_predictions": [
+        [
+          "as",
+          1420
+        ],
+        [
+          "bn",
+          74
+        ],
+        [
+          "mni",
+          9
+        ]
+      ]
+    },
+    "bn": {
+      "in22_col": "ben_Beng",
+      "name": "Bengali",
+      "n": 1503,
+      "accuracy": 0.9614105123087159,
+      "script_accuracy": 1.0,
+      "in_label_space": true,
+      "top_predictions": [
+        [
+          "bn",
+          1445
+        ],
+        [
+          "as",
+          47
+        ],
+        [
+          "mni",
+          11
+        ]
+      ]
+    },
+    "brx": {
+      "in22_col": "brx_Deva",
+      "name": "Bodo",
+      "n": 1503,
+      "accuracy": 0.9254823685961411,
+      "script_accuracy": 1.0,
+      "in_label_space": false,
+      "top_predictions": [
+        [
+          "brx",
+          1391
+        ],
+        [
+          "hi",
+          85
+        ],
+        [
+          "ne",
+          14
+        ],
+        [
+          "doi",
+          8
+        ]
+      ]
+    },
+    "doi": {
+      "in22_col": "doi_Deva",
+      "name": "Dogri",
+      "n": 1503,
+      "accuracy": 0.8962075848303394,
+      "script_accuracy": 1.0,
+      "in_label_space": false,
+      "top_predictions": [
+        [
+          "doi",
+          1347
+        ],
+        [
+          "hi",
+          138
+        ],
+        [
+          "brx",
+          6
+        ],
+        [
+          "sd",
+          6
+        ]
+      ]
+    },
+    "en": {
+      "in22_col": "eng_Latn",
+      "name": "English",
+      "n": 1503,
+      "accuracy": 1.0,
+      "script_accuracy": 1.0,
+      "in_label_space": true,
+      "top_predictions": [
+        [
+          "en",
+          1503
+        ]
+      ]
+    },
+    "kok": {
+      "in22_col": "gom_Deva",
+      "name": "Konkani",
+      "n": 1503,
+      "accuracy": 0.780439121756487,
+      "script_accuracy": 1.0,
+      "in_label_space": false,
+      "top_predictions": [
+        [
+          "kok",
+          1173
+        ],
+        [
+          "hi",
+          168
+        ],
+        [
+          "mr",
+          137
+        ],
+        [
+          "ne",
+          7
+        ]
+      ]
+    },
+    "gu": {
+      "in22_col": "guj_Gujr",
+      "name": "Gujarati",
+      "n": 1503,
+      "accuracy": 1.0,
+      "script_accuracy": 1.0,
+      "in_label_space": true,
+      "top_predictions": [
+        [
+          "gu",
+          1503
+        ]
+      ]
+    },
+    "hi": {
+      "in22_col": "hin_Deva",
+      "name": "Hindi",
+      "n": 1503,
+      "accuracy": 0.998003992015968,
+      "script_accuracy": 1.0,
+      "in_label_space": true,
+      "top_predictions": [
+        [
+          "hi",
+          1500
+        ],
+        [
+          "mr",
+          2
+        ],
+        [
+          "mai",
+          1
+        ]
+      ]
+    },
+    "kn": {
+      "in22_col": "kan_Knda",
+      "name": "Kannada",
+      "n": 1503,
+      "accuracy": 1.0,
+      "script_accuracy": 1.0,
+      "in_label_space": true,
+      "top_predictions": [
+        [
+          "kn",
+          1503
+        ]
+      ]
+    },
+    "ks": {
+      "in22_col": "kas_Arab",
+      "name": "Kashmiri",
+      "n": 1503,
+      "accuracy": 0.9234863606121091,
+      "script_accuracy": 1.0,
+      "in_label_space": true,
+      "top_predictions": [
+        [
+          "ks",
+          1388
+        ],
+        [
+          "ur",
+          115
+        ]
+      ]
+    },
+    "mai": {
+      "in22_col": "mai_Deva",
+      "name": "Maithili",
+      "n": 1503,
+      "accuracy": 0.9181636726546906,
+      "script_accuracy": 1.0,
+      "in_label_space": true,
+      "top_predictions": [
+        [
+          "mai",
+          1380
+        ],
+        [
+          "hi",
+          113
+        ],
+        [
+          "brx",
+          3
+        ],
+        [
+          "mr",
+          3
+        ]
+      ]
+    },
+    "ml": {
+      "in22_col": "mal_Mlym",
+      "name": "Malayalam",
+      "n": 1503,
+      "accuracy": 1.0,
+      "script_accuracy": 1.0,
+      "in_label_space": true,
+      "top_predictions": [
+        [
+          "ml",
+          1503
+        ]
+      ]
+    },
+    "mr": {
+      "in22_col": "mar_Deva",
+      "name": "Marathi",
+      "n": 1503,
+      "accuracy": 0.8928809048569527,
+      "script_accuracy": 1.0,
+      "in_label_space": true,
+      "top_predictions": [
+        [
+          "mr",
+          1342
+        ],
+        [
+          "hi",
+          136
+        ],
+        [
+          "kok",
+          8
+        ],
+        [
+          "doi",
+          8
+        ]
+      ]
+    },
+    "mni": {
+      "in22_col": "mni_Mtei",
+      "name": "Manipuri (Meitei)",
+      "n": 1503,
+      "accuracy": 1.0,
+      "script_accuracy": 1.0,
+      "in_label_space": true,
+      "top_predictions": [
+        [
+          "mni",
+          1503
+        ]
+      ]
+    },
+    "ne": {
+      "in22_col": "npi_Deva",
+      "name": "Nepali",
+      "n": 1503,
+      "accuracy": 0.9115103127079175,
+      "script_accuracy": 1.0,
+      "in_label_space": true,
+      "top_predictions": [
+        [
+          "ne",
+          1370
+        ],
+        [
+          "hi",
+          114
+        ],
+        [
+          "brx",
+          7
+        ],
+        [
+          "sd",
+          6
+        ]
+      ]
+    },
+    "or": {
+      "in22_col": "ory_Orya",
+      "name": "Odia",
+      "n": 1503,
+      "accuracy": 1.0,
+      "script_accuracy": 1.0,
+      "in_label_space": true,
+      "top_predictions": [
+        [
+          "or",
+          1503
+        ]
+      ]
+    },
+    "pa": {
+      "in22_col": "pan_Guru",
+      "name": "Punjabi",
+      "n": 1503,
+      "accuracy": 1.0,
+      "script_accuracy": 1.0,
+      "in_label_space": true,
+      "top_predictions": [
+        [
+          "pa",
+          1503
+        ]
+      ]
+    },
+    "sa": {
+      "in22_col": "san_Deva",
+      "name": "Sanskrit",
+      "n": 1503,
+      "accuracy": 0.9194943446440452,
+      "script_accuracy": 1.0,
+      "in_label_space": false,
+      "top_predictions": [
+        [
+          "sa",
+          1382
+        ],
+        [
+          "hi",
+          73
+        ],
+        [
+          "sd",
+          23
+        ],
+        [
+          "brx",
+          10
+        ]
+      ]
+    },
+    "sat": {
+      "in22_col": "sat_Olck",
+      "name": "Santali",
+      "n": 1503,
+      "accuracy": 1.0,
+      "script_accuracy": 1.0,
+      "in_label_space": true,
+      "top_predictions": [
+        [
+          "sat",
+          1503
+        ]
+      ]
+    },
+    "sd": {
+      "in22_col": "snd_Deva",
+      "name": "Sindhi",
+      "n": 1503,
+      "accuracy": 0.8243512974051896,
+      "script_accuracy": 1.0,
+      "in_label_space": true,
+      "top_predictions": [
+        [
+          "sd",
+          1239
+        ],
+        [
+          "hi",
+          144
+        ],
+        [
+          "mr",
+          81
+        ],
+        [
+          "doi",
+          25
+        ]
+      ]
+    },
+    "ta": {
+      "in22_col": "tam_Taml",
+      "name": "Tamil",
+      "n": 1503,
+      "accuracy": 1.0,
+      "script_accuracy": 1.0,
+      "in_label_space": true,
+      "top_predictions": [
+        [
+          "ta",
+          1503
+        ]
+      ]
+    },
+    "te": {
+      "in22_col": "tel_Telu",
+      "name": "Telugu",
+      "n": 1503,
+      "accuracy": 1.0,
+      "script_accuracy": 1.0,
+      "in_label_space": true,
+      "top_predictions": [
+        [
+          "te",
+          1503
+        ]
+      ]
+    },
+    "ur": {
+      "in22_col": "urd_Arab",
+      "name": "Urdu",
+      "n": 1503,
+      "accuracy": 1.0,
+      "script_accuracy": 1.0,
+      "in_label_space": true,
+      "top_predictions": [
+        [
+          "ur",
+          1503
+        ]
+      ]
+    }
+  },
+  "top_confusions": [
+    {
+      "gold": "kok",
+      "pred": "hi",
+      "count": 168
+    },
+    {
+      "gold": "sd",
+      "pred": "hi",
+      "count": 144
+    },
+    {
+      "gold": "doi",
+      "pred": "hi",
+      "count": 138
+    },
+    {
+      "gold": "kok",
+      "pred": "mr",
+      "count": 137
+    },
+    {
+      "gold": "mr",
+      "pred": "hi",
+      "count": 136
+    },
+    {
+      "gold": "ks",
+      "pred": "ur",
+      "count": 115
+    },
+    {
+      "gold": "ne",
+      "pred": "hi",
+      "count": 114
+    },
+    {
+      "gold": "mai",
+      "pred": "hi",
+      "count": 113
+    },
+    {
+      "gold": "brx",
+      "pred": "hi",
+      "count": 85
+    },
+    {
+      "gold": "sd",
+      "pred": "mr",
+      "count": 81
+    },
+    {
+      "gold": "as",
+      "pred": "bn",
+      "count": 74
+    },
+    {
+      "gold": "sa",
+      "pred": "hi",
+      "count": 73
+    },
+    {
+      "gold": "bn",
+      "pred": "as",
+      "count": 47
+    },
+    {
+      "gold": "sd",
+      "pred": "doi",
+      "count": 25
+    },
+    {
+      "gold": "sa",
+      "pred": "sd",
+      "count": 23
+    }
+  ]
+}

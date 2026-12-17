@@ -60,6 +60,7 @@ class LinkConfig:
     # --- duplicates / incidents (F9) ---
     tau_dup: float = 0.60
     dup_window_hours: float = 48.0
+    dup_city_margin: float = 0.12     # same city only (no locality/pincode) needs this much extra similarity
     # --- campaigns (F8) ---
     tau_mo: float = 0.62              # semantic modus-operandi edge
     mo_mutual_k: int = 8              # MO edge needs mutual top-k neighbourhood
@@ -69,7 +70,7 @@ class LinkConfig:
     hub_check_min_df: int = 8         # keys this common get the door-spread test
     hub_max_top_door_share: float = 0.5   # hub if the most common door holds less than this share
     hub_min_distinct_doors: int = 4       # ... and the key spans at least this many doors
-    amount_max_df: int = 6            # an exact amount shared by more complaints is not evidence
+    amount_max_df: int = 40           # an exact amount shared by more complaints is not evidence
     brand_max_df: int = 60            # a brand token in more complaints than this is generic
     # --- discovery (F12) ---
     tau_cluster: float = 0.55         # average-linkage cosine to join a cluster

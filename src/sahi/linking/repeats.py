@@ -13,7 +13,7 @@ from typing import Any
 
 import numpy as np
 
-from .config import LinkConfig, doors_related, load_doors
+from .config import MO_DOORS, LinkConfig, doors_related, load_doors
 from .geo import place_tokens
 from .keys import mask_key, stop_reason
 from .simutil import UnionFind
@@ -246,9 +246,17 @@ def _dup_evidence(a: Complaint, b: Complaint, sim: float, cfg: LinkConfig, hub_k
     hours = abs((a.ts - b.ts).total_seconds()) / 3600.0
     if hours > cfg.dup_window_hours:
         return False, [], []
-    loc = sorted(place_tokens(a.location) & place_tokens(b.location))
+    ta, tb = place_tokens(a.location), place_tokens(b.location)
+    loc = sorted(ta & tb)
+    districts = {t for t in loc if t.startswith("district:")}
+    city_words = {t.split(":", 1)[1] for t in districts}
+    precise = [t for t in loc if not t.startswith("district:") and t not in city_words]
     shared = sorted(k for k in set(a.keys) & set(b.keys) if not stop_reason(k) and k not in hub_keys)
-    return bool(loc or shared), loc, shared
+    # Scam victims sharing a number are a campaign (F8), not one incident.
+    if a.door in MO_DOORS or b.door in MO_DOORS:
+        shared = []
+    ok = bool(precise or shared) or (bool(districts) and sim >= cfg.tau_dup + cfg.dup_city_margin)
+    return ok, loc, shared
 
 
 def find_duplicates(store: ComplaintStore, cid: str, *, config: LinkConfig | None = None) -> list[DupHit]:
