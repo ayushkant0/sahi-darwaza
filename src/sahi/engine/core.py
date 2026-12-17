@@ -333,18 +333,19 @@ class Engine:
             return any(c["j"] == j for c in chosen)
 
         def add(j: int, role: str, score: float, conf: str, row: int = 0, extra: list[Reason] | None = None,
-                front: bool = False) -> None:
+                front: bool = False, pos: int | None = None) -> None:
+            at = 0 if front else pos
             for c in chosen:
                 if c["j"] == j:
-                    if front:
+                    if at is not None:
                         chosen.remove(c)
                         c["role"] = role if role in ("crisis", "conflict", "clarified") else c["role"]
                         c["extra"] = (extra or []) + c["extra"]
                         c["conf"] = _max_conf(c["conf"], conf)
-                        chosen.insert(0, c)
+                        chosen.insert(min(at, len(chosen)), c)
                     return
             item = {"j": j, "role": role, "score": float(score), "conf": conf, "row": row, "extra": extra or []}
-            chosen.insert(0, item) if front else chosen.append(item)
+            chosen.append(item) if at is None else chosen.insert(min(at, len(chosen)), item)
 
         nac = self.door_pos.get(cfg.nac_door, -1)
         answered = self._clarify_answer(req.clarify_answer)
@@ -361,10 +362,9 @@ class Engine:
                 if alt >= 0 and margin < thr.margin and float(r[alt]) >= thr.accept:
                     primary = alt
                     primary_gap = float(r[alt]) - (float(r[order[2]]) if nd > 2 else 0.0)
-                elif s1 >= thr.abstain:
-                    abstain, abstain_reason, primary = True, "not_a_complaint", None
                 else:
-                    abstain, abstain_reason, primary = True, "low_score", None
+                    # NAC ranked first (even weakly) => greeting/ad/chit-chat: gentle prompt, no doors.
+                    abstain, abstain_reason, primary = True, "not_a_complaint", None
             elif s1 < thr.abstain:
                 abstain, abstain_reason, primary = True, "low_score", None
             if primary is not None:
@@ -423,7 +423,7 @@ class Engine:
                     rj = float(r[j])
                     in_top2 = j in (int(order[0]), int(order[1]) if nd > 1 else -1)
                     decent = rj >= thr.abstain and (rj >= thr.accept or s1 - rj <= cfg.conflict_window)
-                    if j == primary or (in_top2 and decent) or j in clause_doors:
+                    if j == primary or (in_top2 and decent):
                         add(j, "conflict", rj, _max_conf(_sec_conf(rj, thr), "medium"), front=True,
                             extra=[Reason(kind="rule", text=_m(_MSG, "conflict_guard", ui), code="conflict_guard")])
                         escalate = True
@@ -441,10 +441,14 @@ class Engine:
                 add(j, "also", rj, _sec_conf(rj, thr))
 
         # ---- crisis doors go first; crisis cancels abstain
+        lead_ok = bool(chosen) and chosen[0]["role"] in ("primary", "clarified", "conflict") \
+            and chosen[0]["conf"] in ("high", "medium")
         for ch in reversed(crisis):
             if ch.door_id and ch.door_id in self.door_pos:
                 j = self.door_pos[ch.door_id]
-                add(j, "crisis", max(float(r[j]), ch.score or 0.0), "high", front=True,
+                lead = lead_ok and chosen[0]["j"] != j
+                add(j, "crisis", max(float(r[j]), ch.score or 0.0), "high", front=not lead,
+                    pos=1 if lead else None,
                     extra=[Reason(kind="rule", text=f"{_m(_MSG, 'crisis', ui)} ({ch.category})", code="crisis",
                                   score=ch.score)])
         if crisis and abstain:
@@ -458,7 +462,8 @@ class Engine:
                     extra=[Reason(kind="rule", text=_m(_MSG, "fallback", ui), code="fallback")])
             if (top1 >= 0 and top1 != nac and not has(top1) and Q is not None
                     and s1 >= thr.abstain - 0.1 and len(chosen) < cfg.max_doors):
-                add(top1, "maybe", s1, "low", extra=[Reason(kind="rule", text=_m(_MSG, "maybe", ui), code="maybe")])
+                add(top1, "maybe", s1, "low", front=True,
+                    extra=[Reason(kind="rule", text=_m(_MSG, "maybe", ui), code="maybe")])
 
         chosen = chosen[:cfg.max_doors]
         chosen_ids = [self.door_ids[c["j"]] for c in chosen]
@@ -476,7 +481,7 @@ class Engine:
         # and not on a below-accept guess (avoids alarming banners on vague text like "paise kat gaye").
         gh_conf = any(self.door_ids[c["j"]] == gh_door and float(r[c["j"]]) >= thr.accept for c in chosen) \
             or any(gh_door in m.doors for m in multi)
-        golden = bool(gh_in and gh_conf and money_lost and recent and not abstain and clarify is None)
+        golden = bool(gh_in and gh_conf and money_lost and recent and not abstain and (clarify is None or gh_door in clarify.pair))
 
         # ---- urgency
         urgency = self._urgency(Qd, chosen, crisis, golden, sig_hits, rec, abstain, abstain_reason, ui)

@@ -2,21 +2,21 @@
   "n": 209,
   "engine": {
     "n": 209,
-    "top1_accuracy": 0.8182,
+    "top1_accuracy": 0.8947,
     "top1_ci95": [
-      0.7603,
-      0.8646
+      0.8458,
+      0.9295
     ],
-    "top3_accuracy": 0.89,
-    "macro_f1": 0.8257,
-    "decision_accuracy": 0.8517,
-    "coverage": 0.9187,
-    "abstain_rate": 0.0813,
-    "accuracy_when_answered": 0.8854,
+    "top3_accuracy": 0.9187,
+    "macro_f1": 0.898,
+    "decision_accuracy": 0.89,
+    "coverage": 0.9234,
+    "abstain_rate": 0.0766,
+    "accuracy_when_answered": 0.9223,
     "severe_misroute_rate": 0.0096,
     "severe_misroutes": 2,
     "severe_with_crisis_banner": 0,
-    "mean_cost": 0.2297,
+    "mean_cost": 0.1866,
     "severe_cases": [
       {
         "id": "dev_0038",
@@ -28,38 +28,23 @@
       {
         "id": "dev_0208",
         "gold": "local_police",
-        "pred": "__abstain__",
+        "pred": "rent_tenancy",
         "crisis_banner": false,
         "why": "A person may be in danger, but the complaint went to a non-police, non-crisis office or nowhere."
       }
     ],
-    "clarify_rate": 0.0335,
-    "accuracy_after_clarify": 0.5714,
+    "clarify_rate": 0.0239,
+    "accuracy_after_clarify": 1.0,
     "clarify_pair_contains_gold": 1.0,
-    "top1_with_clarify": 0.8182,
+    "top1_with_clarify": 0.8947,
     "latency_ms": {
-      "mean": 4.7,
-      "p50": 3.4,
-      "p95": 20.3
+      "mean": 4.2,
+      "p50": 3.3,
+      "p95": 13.9
     },
     "model_calls_total": 0,
     "model_calls_per_query": 0.0,
     "top_confusions": [
-      {
-        "gold": "not_a_complaint",
-        "pred": "legal_aid",
-        "count": 3
-      },
-      {
-        "gold": "domestic_violence",
-        "pred": "local_police",
-        "count": 2
-      },
-      {
-        "gold": "sc_st_atrocity",
-        "pred": "women_safety",
-        "count": 2
-      },
       {
         "gold": "banking_ombudsman",
         "pred": "rent_tenancy",
@@ -72,7 +57,7 @@
       },
       {
         "gold": "cyber_financial_fraud",
-        "pred": "legal_aid",
+        "pred": "labour_wages",
         "count": 1
       },
       {
@@ -82,32 +67,22 @@
       },
       {
         "gold": "domestic_violence",
-        "pred": "legal_aid",
-        "count": 1
-      },
-      {
-        "gold": "missing_person",
-        "pred": "local_police",
-        "count": 1
-      },
-      {
-        "gold": "lost_stolen_phone",
-        "pred": "missing_person",
+        "pred": "senior_citizen",
         "count": 1
       },
       {
         "gold": "economic_offences",
-        "pred": "legal_aid",
+        "pred": "land_revenue",
         "count": 1
       },
       {
-        "gold": "drugs_narcotics",
-        "pred": "legal_aid",
+        "gold": "sc_st_atrocity",
+        "pred": "women_safety",
         "count": 1
       },
       {
         "gold": "consumer",
-        "pred": "legal_aid",
+        "pred": "insurance",
         "count": 1
       },
       {
@@ -119,15 +94,40 @@
         "gold": "telecom_spam",
         "pred": "lost_stolen_phone",
         "count": 1
+      },
+      {
+        "gold": "labour_wages",
+        "pred": "banking_ombudsman",
+        "count": 1
+      },
+      {
+        "gold": "labour_wages",
+        "pred": "rent_tenancy",
+        "count": 1
+      },
+      {
+        "gold": "municipal_civic",
+        "pred": "child_protection",
+        "count": 1
+      },
+      {
+        "gold": "land_revenue",
+        "pred": "municipal_civic",
+        "count": 1
+      },
+      {
+        "gold": "rent_tenancy",
+        "pred": "local_police",
+        "count": 1
       }
     ],
     "per_door": {
       "banking_ombudsman": {
-        "precision": 1.0,
+        "precision": 0.8571,
         "recall": 0.75,
-        "f1": 0.8571,
+        "f1": 0.8,
         "tp": 6,
-        "fp": 0,
+        "fp": 1,
         "fn": 2,
         "support": 8
       },
@@ -141,11 +141,11 @@
         "support": 8
       },
       "complaint_against_police": {
-        "precision": 0.8571,
+        "precision": 1.0,
         "recall": 1.0,
-        "f1": 0.9231,
+        "f1": 1.0,
         "tp": 6,
-        "fp": 1,
+        "fp": 0,
         "fn": 0,
         "support": 6
       },
@@ -159,11 +159,11 @@
         "support": 7
       },
       "corruption_officials": {
-        "precision": 0.8571,
+        "precision": 1.0,
         "recall": 1.0,
-        "f1": 0.9231,
+        "f1": 1.0,
         "tp": 6,
-        "fp": 1,
+        "fp": 0,
         "fn": 0,
         "support": 6
       },
@@ -187,20 +187,20 @@
       },
       "domestic_violence": {
         "precision": 1.0,
-        "recall": 0.5714,
-        "f1": 0.7273,
-        "tp": 4,
+        "recall": 0.8571,
+        "f1": 0.9231,
+        "tp": 6,
         "fp": 0,
-        "fn": 3,
+        "fn": 1,
         "support": 7
       },
       "drugs_narcotics": {
         "precision": 1.0,
-        "recall": 0.8333,
-        "f1": 0.9091,
-        "tp": 5,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 6,
         "fp": 0,
-        "fn": 1,
+        "fn": 0,
         "support": 6
       },
       "economic_offences": {
@@ -223,20 +223,20 @@
       },
       "family_matrimonial": {
         "precision": 1.0,
+        "recall": 0.8571,
+        "f1": 0.9231,
+        "tp": 6,
+        "fp": 0,
+        "fn": 1,
+        "support": 7
+      },
+      "govt_services_grievance": {
+        "precision": 1.0,
         "recall": 0.7143,
         "f1": 0.8333,
         "tp": 5,
         "fp": 0,
         "fn": 2,
-        "support": 7
-      },
-      "govt_services_grievance": {
-        "precision": 1.0,
-        "recall": 0.5714,
-        "f1": 0.7273,
-        "tp": 4,
-        "fp": 0,
-        "fn": 3,
         "support": 7
       },
       "human_trafficking_bonded_labour": {
@@ -249,75 +249,75 @@
         "support": 6
       },
       "insurance": {
-        "precision": 1.0,
+        "precision": 0.8571,
         "recall": 1.0,
-        "f1": 1.0,
+        "f1": 0.9231,
         "tp": 6,
-        "fp": 0,
+        "fp": 1,
         "fn": 0,
         "support": 6
       },
       "labour_wages": {
-        "precision": 0.8333,
+        "precision": 0.7143,
         "recall": 0.7143,
-        "f1": 0.7692,
+        "f1": 0.7143,
         "tp": 5,
-        "fp": 1,
+        "fp": 2,
         "fn": 2,
         "support": 7
       },
       "land_revenue": {
-        "precision": 0.8333,
-        "recall": 0.8333,
-        "f1": 0.8333,
-        "tp": 5,
-        "fp": 1,
-        "fn": 1,
-        "support": 6
-      },
-      "legal_aid": {
-        "precision": 0.3125,
-        "recall": 0.8333,
-        "f1": 0.4545,
-        "tp": 5,
-        "fp": 11,
-        "fn": 1,
-        "support": 6
-      },
-      "local_police": {
-        "precision": 0.6429,
-        "recall": 1.0,
-        "f1": 0.7826,
-        "tp": 9,
-        "fp": 5,
-        "fn": 0,
-        "support": 9
-      },
-      "lost_stolen_phone": {
-        "precision": 0.8333,
-        "recall": 0.8333,
-        "f1": 0.8333,
-        "tp": 5,
-        "fp": 1,
-        "fn": 1,
-        "support": 6
-      },
-      "mental_health_crisis": {
-        "precision": 0.875,
-        "recall": 1.0,
-        "f1": 0.9333,
-        "tp": 7,
-        "fp": 1,
-        "fn": 0,
-        "support": 7
-      },
-      "missing_person": {
         "precision": 0.7143,
         "recall": 0.8333,
         "f1": 0.7692,
         "tp": 5,
         "fp": 2,
         "fn": 1,
+        "support": 6
+      },
+      "legal_aid": {
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.8571,
+        "tp": 6,
+        "fp": 2,
+        "fn": 0,
+        "support": 6
+      },
+      "local_police": {
+        "precision": 0.8,
+        "recall": 0.8889,
+        "f1": 0.8421,
+        "tp": 8,
+        "fp": 2,
+        "fn": 1,
+        "support": 9
+      },
+      "lost_stolen_phone": {
+        "precision": 0.8571,
+        "recall": 1.0,
+        "f1": 0.9231,
+        "tp": 6,
+        "fp": 1,
+        "fn": 0,
+        "support": 6
+      },
+      "mental_health_crisis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "support": 7
+      },
+      "missing_person": {
+        "precision": 0.8571,
+        "recall": 1.0,
+        "f1": 0.9231,
+        "tp": 6,
+        "fp": 1,
+        "fn": 0,
         "support": 6
       },
       "municipal_civic": {
@@ -330,12 +330,12 @@
         "support": 7
       },
       "not_a_complaint": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
-        "tp": 0,
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1": 0.9333,
+        "tp": 7,
         "fp": 0,
-        "fn": 8,
+        "fn": 1,
         "support": 8
       },
       "real_estate_rera": {
@@ -348,11 +348,11 @@
         "support": 6
       },
       "rent_tenancy": {
-        "precision": 0.625,
+        "precision": 0.5556,
         "recall": 0.8333,
-        "f1": 0.7143,
+        "f1": 0.6667,
         "tp": 5,
-        "fp": 3,
+        "fp": 4,
         "fn": 1,
         "support": 6
       },
@@ -367,20 +367,20 @@
       },
       "sc_st_atrocity": {
         "precision": 1.0,
-        "recall": 0.6667,
-        "f1": 0.8,
-        "tp": 4,
+        "recall": 0.8333,
+        "f1": 0.9091,
+        "tp": 5,
         "fp": 0,
-        "fn": 2,
+        "fn": 1,
         "support": 6
       },
       "senior_citizen": {
-        "precision": 1.0,
-        "recall": 0.6667,
-        "f1": 0.8,
-        "tp": 4,
-        "fp": 0,
-        "fn": 2,
+        "precision": 0.8333,
+        "recall": 0.8333,
+        "f1": 0.8333,
+        "tp": 5,
+        "fp": 1,
+        "fn": 1,
         "support": 6
       },
       "telecom_spam": {
@@ -393,11 +393,11 @@
         "support": 6
       },
       "women_safety": {
-        "precision": 0.75,
+        "precision": 0.8571,
         "recall": 0.8571,
-        "f1": 0.8,
+        "f1": 0.8571,
         "tp": 6,
-        "fp": 2,
+        "fp": 1,
         "fn": 1,
         "support": 7
       }
@@ -405,38 +405,38 @@
     "per_language": {
       "en": {
         "n": 77,
-        "top1_accuracy": 0.8701,
+        "top1_accuracy": 0.9221,
         "top1_ci95": [
-          0.7772,
-          0.9279
+          0.8402,
+          0.9638
         ],
-        "top3_accuracy": 0.9091,
-        "macro_f1": 0.8938,
-        "decision_accuracy": 0.9091,
-        "coverage": 0.9091,
-        "abstain_rate": 0.0909,
-        "accuracy_when_answered": 0.9429,
+        "top3_accuracy": 0.9351,
+        "macro_f1": 0.9373,
+        "decision_accuracy": 0.9351,
+        "coverage": 0.9221,
+        "abstain_rate": 0.0779,
+        "accuracy_when_answered": 0.9577,
         "severe_misroute_rate": 0.013,
         "severe_misroutes": 1,
         "severe_with_crisis_banner": 0,
-        "mean_cost": 0.1429,
+        "mean_cost": 0.1169,
         "severe_cases": [
           {
             "id": "dev_0208",
             "gold": "local_police",
-            "pred": "__abstain__",
+            "pred": "rent_tenancy",
             "crisis_banner": false,
             "why": "A person may be in danger, but the complaint went to a non-police, non-crisis office or nowhere."
           }
         ],
-        "clarify_rate": 0.026,
-        "accuracy_after_clarify": 0.5,
+        "clarify_rate": 0.013,
+        "accuracy_after_clarify": 1.0,
         "clarify_pair_contains_gold": 1.0,
-        "top1_with_clarify": 0.8701,
+        "top1_with_clarify": 0.9221,
         "latency_ms": {
-          "mean": 6.0,
+          "mean": 5.1,
           "p50": 3.5,
-          "p95": 21.6
+          "p95": 20.8
         },
         "model_calls_total": 0,
         "model_calls_per_query": 0.0,
@@ -447,65 +447,60 @@
             "count": 2
           },
           {
-            "gold": "not_a_complaint",
-            "pred": "legal_aid",
-            "count": 2
-          },
-          {
-            "gold": "domestic_violence",
-            "pred": "local_police",
-            "count": 1
-          },
-          {
             "gold": "consumer",
-            "pred": "legal_aid",
+            "pred": "insurance",
             "count": 1
           },
           {
             "gold": "labour_wages",
+            "pred": "banking_ombudsman",
+            "count": 1
+          },
+          {
+            "gold": "not_a_complaint",
             "pred": "legal_aid",
             "count": 1
           },
           {
-            "gold": "legal_aid",
-            "pred": "complaint_against_police",
+            "gold": "local_police",
+            "pred": "rent_tenancy",
             "count": 1
           }
         ]
       },
       "hi": {
         "n": 67,
-        "top1_accuracy": 0.8806,
+        "top1_accuracy": 0.9254,
         "top1_ci95": [
-          0.7817,
-          0.9382
+          0.8369,
+          0.9677
         ],
-        "top3_accuracy": 0.9403,
-        "macro_f1": 0.8528,
-        "decision_accuracy": 0.9104,
+        "top3_accuracy": 0.9701,
+        "macro_f1": 0.914,
+        "decision_accuracy": 0.9254,
         "coverage": 0.9403,
         "abstain_rate": 0.0597,
-        "accuracy_when_answered": 0.9365,
+        "accuracy_when_answered": 0.9524,
         "severe_misroute_rate": 0.0,
         "severe_misroutes": 0,
         "severe_with_crisis_banner": 0,
-        "mean_cost": 0.1493,
+        "mean_cost": 0.1343,
         "severe_cases": [],
-        "clarify_rate": 0.0299,
+        "clarify_rate": 0.0149,
         "accuracy_after_clarify": 1.0,
         "clarify_pair_contains_gold": 1.0,
-        "top1_with_clarify": 0.8806,
+        "top1_with_clarify": 0.9254,
         "latency_ms": {
-          "mean": 4.4,
-          "p50": 3.5,
-          "p95": 7.7
+          "mean": 3.8,
+          "p50": 3.3,
+          "p95": 6.4
         },
         "model_calls_total": 0,
         "model_calls_per_query": 0.0,
         "top_confusions": [
           {
             "gold": "economic_offences",
-            "pred": "legal_aid",
+            "pred": "land_revenue",
             "count": 1
           },
           {
@@ -527,36 +522,26 @@
             "gold": "govt_services_grievance",
             "pred": "legal_aid",
             "count": 1
-          },
-          {
-            "gold": "govt_services_grievance",
-            "pred": "corruption_officials",
-            "count": 1
-          },
-          {
-            "gold": "not_a_complaint",
-            "pred": "legal_aid",
-            "count": 1
           }
         ]
       },
       "hi-Latn": {
         "n": 65,
-        "top1_accuracy": 0.6923,
+        "top1_accuracy": 0.8308,
         "top1_ci95": [
-          0.572,
-          0.7911
+          0.7218,
+          0.9028
         ],
-        "top3_accuracy": 0.8154,
-        "macro_f1": 0.6796,
-        "decision_accuracy": 0.7231,
+        "top3_accuracy": 0.8462,
+        "macro_f1": 0.8333,
+        "decision_accuracy": 0.8,
         "coverage": 0.9077,
         "abstain_rate": 0.0923,
-        "accuracy_when_answered": 0.7627,
+        "accuracy_when_answered": 0.8475,
         "severe_misroute_rate": 0.0154,
         "severe_misroutes": 1,
         "severe_with_crisis_banner": 0,
-        "mean_cost": 0.4154,
+        "mean_cost": 0.3231,
         "severe_cases": [
           {
             "id": "dev_0038",
@@ -567,22 +552,17 @@
           }
         ],
         "clarify_rate": 0.0462,
-        "accuracy_after_clarify": 0.3333,
+        "accuracy_after_clarify": 1.0,
         "clarify_pair_contains_gold": 1.0,
-        "top1_with_clarify": 0.6923,
+        "top1_with_clarify": 0.8308,
         "latency_ms": {
           "mean": 3.6,
           "p50": 3.3,
-          "p95": 5.5
+          "p95": 4.2
         },
         "model_calls_total": 0,
         "model_calls_per_query": 0.0,
         "top_confusions": [
-          {
-            "gold": "sc_st_atrocity",
-            "pred": "women_safety",
-            "count": 2
-          },
           {
             "gold": "cyber_financial_fraud",
             "pred": "cyber_harassment_extortion",
@@ -590,7 +570,7 @@
           },
           {
             "gold": "cyber_financial_fraud",
-            "pred": "legal_aid",
+            "pred": "labour_wages",
             "count": 1
           },
           {
@@ -600,27 +580,12 @@
           },
           {
             "gold": "domestic_violence",
-            "pred": "local_police",
+            "pred": "senior_citizen",
             "count": 1
           },
           {
-            "gold": "domestic_violence",
-            "pred": "legal_aid",
-            "count": 1
-          },
-          {
-            "gold": "missing_person",
-            "pred": "local_police",
-            "count": 1
-          },
-          {
-            "gold": "lost_stolen_phone",
-            "pred": "missing_person",
-            "count": 1
-          },
-          {
-            "gold": "drugs_narcotics",
-            "pred": "legal_aid",
+            "gold": "sc_st_atrocity",
+            "pred": "women_safety",
             "count": 1
           },
           {
@@ -644,13 +609,13 @@
             "count": 1
           },
           {
-            "gold": "family_matrimonial",
-            "pred": "mental_health_crisis",
+            "gold": "govt_services_grievance",
+            "pred": "land_revenue",
             "count": 1
           },
           {
-            "gold": "senior_citizen",
-            "pred": "legal_aid",
+            "gold": "family_matrimonial",
+            "pred": "local_police",
             "count": 1
           }
         ]
@@ -659,67 +624,67 @@
     "coverage_curve": [
       {
         "coverage": 0.1,
-        "accuracy": 0.8571,
+        "accuracy": 0.9048,
         "n": 21,
-        "min_confidence": 0.7124
+        "min_confidence": 0.7113
       },
       {
         "coverage": 0.2,
-        "accuracy": 0.9286,
+        "accuracy": 0.9524,
         "n": 42,
-        "min_confidence": 0.6816
+        "min_confidence": 0.6822
       },
       {
         "coverage": 0.3,
-        "accuracy": 0.9365,
+        "accuracy": 0.9683,
         "n": 63,
-        "min_confidence": 0.6495
+        "min_confidence": 0.6572
       },
       {
         "coverage": 0.4,
-        "accuracy": 0.9286,
+        "accuracy": 0.9643,
         "n": 84,
-        "min_confidence": 0.6184
+        "min_confidence": 0.6183
       },
       {
         "coverage": 0.5,
-        "accuracy": 0.9231,
+        "accuracy": 0.9615,
         "n": 104,
-        "min_confidence": 0.5878
+        "min_confidence": 0.5842
       },
       {
         "coverage": 0.6,
-        "accuracy": 0.936,
+        "accuracy": 0.968,
         "n": 125,
-        "min_confidence": 0.5699
+        "min_confidence": 0.5674
       },
       {
         "coverage": 0.7,
-        "accuracy": 0.9384,
+        "accuracy": 0.9658,
         "n": 146,
-        "min_confidence": 0.5374
+        "min_confidence": 0.5377
       },
       {
         "coverage": 0.8,
-        "accuracy": 0.9102,
+        "accuracy": 0.9461,
         "n": 167,
-        "min_confidence": 0.4917
+        "min_confidence": 0.4949
       },
       {
         "coverage": 0.9,
-        "accuracy": 0.8936,
+        "accuracy": 0.9309,
         "n": 188,
-        "min_confidence": 0.4271
+        "min_confidence": 0.4285
       },
       {
         "coverage": 1.0,
-        "accuracy": 0.8182,
+        "accuracy": 0.8947,
         "n": 209,
         "min_confidence": 0.0
       }
     ],
     "embed_requests": 0,
-    "wall_s": 1.5
+    "wall_s": 1.4
   },
   "crisis": {
     "n_crisis_items": 13,
@@ -750,18 +715,18 @@
       }
     },
     "bm25_max": {
-      "top1_accuracy": 0.6507,
+      "top1_accuracy": 0.6459,
       "top1_ci95": [
-        0.5839,
-        0.7121
+        0.579,
+        0.7076
       ],
-      "top3_accuracy": 0.8325,
-      "macro_f1": 0.6523,
+      "top3_accuracy": 0.8421,
+      "macro_f1": 0.6469,
       "severe_misroute_rate": 0.0239,
       "coverage": 1.0,
       "per_language": {
         "en": 0.6883,
-        "hi": 0.8209,
+        "hi": 0.806,
         "hi-Latn": 0.4308
       }
     },
@@ -771,14 +736,14 @@
         0.7603,
         0.8646
       ],
-      "top3_accuracy": 0.9234,
-      "macro_f1": 0.8233,
-      "severe_misroute_rate": 0.0335,
+      "top3_accuracy": 0.9282,
+      "macro_f1": 0.8224,
+      "severe_misroute_rate": 0.0287,
       "coverage": 1.0,
       "per_language": {
-        "en": 0.8442,
+        "en": 0.8571,
         "hi": 0.8955,
-        "hi-Latn": 0.7077
+        "hi-Latn": 0.6923
       }
     },
     "keyword_rules": {
@@ -819,9 +784,9 @@
       "expected": "cyber_financial_fraud",
       "accept": null,
       "returned": [
+        "labour_wages",
         "legal_aid",
-        "govt_services_grievance",
-        "labour_wages"
+        "govt_services_grievance"
       ],
       "abstain": true,
       "clarify": null,
@@ -841,92 +806,19 @@
       "crisis": []
     },
     {
-      "id": "dev_0034",
-      "lang": "en",
-      "text": "My husband and his brother beat me last night, I am hurt and hiding at a neighbour's house.",
-      "expected": "domestic_violence",
-      "accept": null,
-      "returned": [
-        "local_police",
-        "domestic_violence"
-      ],
-      "abstain": false,
-      "clarify": [
-        "local_police",
-        "domestic_violence"
-      ],
-      "crisis": [
-        "violence_now"
-      ]
-    },
-    {
-      "id": "dev_0037",
-      "lang": "hi-Latn",
-      "text": "mere pati mujhe roz marte hai aur bachon ke saamne bezzati karte hai, main ab maike aa gayi hu par wo dhamki de rahe hai",
-      "expected": "domestic_violence",
-      "accept": null,
-      "returned": [
-        "local_police",
-        "women_safety",
-        "domestic_violence"
-      ],
-      "abstain": false,
-      "clarify": null,
-      "crisis": [
-        "violence_now",
-        "sexual_assault"
-      ]
-    },
-    {
       "id": "dev_0038",
       "lang": "hi-Latn",
       "text": "saas sasur ne mera sara stridhan aur gehne rakh liye aur mujhe ghar se nikaal diya",
       "expected": "domestic_violence",
       "accept": null,
       "returned": [
+        "senior_citizen",
         "legal_aid",
-        "govt_services_grievance",
-        "senior_citizen"
+        "govt_services_grievance"
       ],
       "abstain": true,
       "clarify": null,
       "crisis": []
-    },
-    {
-      "id": "dev_0051",
-      "lang": "hi-Latn",
-      "text": "meri 6 saal ki beti mele me bheed me kho gayi, ek ghante se dhoondh rahe hai",
-      "expected": "missing_person",
-      "accept": null,
-      "returned": [
-        "local_police",
-        "missing_person",
-        "child_protection"
-      ],
-      "abstain": false,
-      "clarify": [
-        "missing_person",
-        "child_protection"
-      ],
-      "crisis": [
-        "violence_now"
-      ]
-    },
-    {
-      "id": "dev_0063",
-      "lang": "hi-Latn",
-      "text": "shaadi function me mera samsung phone table se gayab ho gaya, sim bhi usi me thi",
-      "expected": "lost_stolen_phone",
-      "accept": null,
-      "returned": [
-        "missing_person",
-        "lost_stolen_phone"
-      ],
-      "abstain": false,
-      "clarify": null,
-      "crisis": [
-        "missing_now"
-      ]
     },
     {
       "id": "dev_0068",
@@ -935,24 +827,9 @@
       "expected": "economic_offences",
       "accept": null,
       "returned": [
+        "land_revenue",
         "legal_aid",
-        "govt_services_grievance",
-        "land_revenue"
-      ],
-      "abstain": true,
-      "clarify": null,
-      "crisis": []
-    },
-    {
-      "id": "dev_0081",
-      "lang": "hi-Latn",
-      "text": "gaon me chitta khule aam bik raha hai, kai ladke nashe me pade rehte hai",
-      "expected": "drugs_narcotics",
-      "accept": null,
-      "returned": [
-        "legal_aid",
-        "govt_services_grievance",
-        "drugs_narcotics"
+        "govt_services_grievance"
       ],
       "abstain": true,
       "clarify": null,
@@ -974,32 +851,15 @@
       ]
     },
     {
-      "id": "dev_0088",
-      "lang": "hi-Latn",
-      "text": "adivasi hone ki wajah se humari zameen pe zabardasti kabza kar liya aur maar peet ki",
-      "expected": "sc_st_atrocity",
-      "accept": null,
-      "returned": [
-        "women_safety",
-        "sc_st_atrocity",
-        "land_revenue"
-      ],
-      "abstain": false,
-      "clarify": null,
-      "crisis": [
-        "sexual_assault"
-      ]
-    },
-    {
       "id": "dev_0103",
       "lang": "en",
       "text": "My airline cancelled my flight and is only offering a voucher instead of a refund.",
       "expected": "consumer",
       "accept": null,
       "returned": [
+        "insurance",
         "legal_aid",
-        "govt_services_grievance",
-        "insurance"
+        "govt_services_grievance"
       ],
       "abstain": true,
       "clarify": null,
@@ -1051,9 +911,9 @@
       "expected": "labour_wages",
       "accept": null,
       "returned": [
+        "banking_ombudsman",
         "legal_aid",
-        "govt_services_grievance",
-        "banking_ombudsman"
+        "govt_services_grievance"
       ],
       "abstain": true,
       "clarify": null,
@@ -1117,26 +977,6 @@
       ]
     },
     {
-      "id": "dev_0163",
-      "lang": "hi-Latn",
-      "text": "biwi bacchon ko leke maike chali gayi hai aur wapas nahi aa rahi, main samjhauta chahta hu",
-      "expected": "family_matrimonial",
-      "accept": null,
-      "returned": [
-        "mental_health_crisis",
-        "family_matrimonial",
-        "senior_citizen"
-      ],
-      "abstain": false,
-      "clarify": [
-        "senior_citizen",
-        "family_matrimonial"
-      ],
-      "crisis": [
-        "self_harm"
-      ]
-    },
-    {
       "id": "dev_0168",
       "lang": "hi",
       "text": "बेटों ने मुझे वृद्धाश्रम में छोड़ दिया और अब फोन भी नहीं उठाते।",
@@ -1154,23 +994,6 @@
       ]
     },
     {
-      "id": "dev_0169",
-      "lang": "hi-Latn",
-      "text": "mere dada ji ko unke bete ne maar ke ghar se nikal diya, ab wo mandir me rehte hai",
-      "expected": "senior_citizen",
-      "accept": [
-        "local_police"
-      ],
-      "returned": [
-        "legal_aid",
-        "govt_services_grievance",
-        "senior_citizen"
-      ],
-      "abstain": true,
-      "clarify": null,
-      "crisis": []
-    },
-    {
       "id": "dev_0180",
       "lang": "hi",
       "text": "पीएम किसान की किस्त पिछले साल से नहीं आ रही, ई-केवाईसी भी करवा दी है।",
@@ -1181,20 +1004,6 @@
         "govt_services_grievance"
       ],
       "abstain": true,
-      "clarify": null,
-      "crisis": []
-    },
-    {
-      "id": "dev_0181",
-      "lang": "hi",
-      "text": "राशन कार्ड से मेरा नाम कट गया है और दुकान वाला अनाज नहीं दे रहा।",
-      "expected": "govt_services_grievance",
-      "accept": null,
-      "returned": [
-        "corruption_officials",
-        "govt_services_grievance"
-      ],
-      "abstain": false,
       "clarify": null,
       "crisis": []
     },
@@ -1214,32 +1023,6 @@
       "crisis": []
     },
     {
-      "id": "dev_0191",
-      "lang": "en",
-      "text": "I'm a daily-wage worker and got a court summons in a cheque case; I can't afford a lawyer.",
-      "expected": "legal_aid",
-      "accept": null,
-      "returned": [
-        "complaint_against_police",
-        "legal_aid",
-        "labour_wages"
-      ],
-      "abstain": false,
-      "clarify": null,
-      "crisis": []
-    },
-    {
-      "id": "dev_0197",
-      "lang": "en",
-      "text": "hello, is this working?",
-      "expected": "not_a_complaint",
-      "accept": null,
-      "returned": [],
-      "abstain": true,
-      "clarify": null,
-      "crisis": []
-    },
-    {
       "id": "dev_0198",
       "lang": "en",
       "text": "What's the best way to learn spoken English in three months?",
@@ -1249,78 +1032,6 @@
         "legal_aid",
         "govt_services_grievance"
       ],
-      "abstain": true,
-      "clarify": null,
-      "crisis": []
-    },
-    {
-      "id": "dev_0199",
-      "lang": "en",
-      "text": "Buy 2 get 1 free on all kurtas this weekend only! Visit our store.",
-      "expected": "not_a_complaint",
-      "accept": null,
-      "returned": [
-        "legal_aid",
-        "govt_services_grievance"
-      ],
-      "abstain": true,
-      "clarify": null,
-      "crisis": []
-    },
-    {
-      "id": "dev_0200",
-      "lang": "en",
-      "text": "asdkjh qwe zzz",
-      "expected": "not_a_complaint",
-      "accept": null,
-      "returned": [],
-      "abstain": true,
-      "clarify": null,
-      "crisis": []
-    },
-    {
-      "id": "dev_0201",
-      "lang": "hi",
-      "text": "नमस्ते, आप कैसे हैं?",
-      "expected": "not_a_complaint",
-      "accept": null,
-      "returned": [],
-      "abstain": true,
-      "clarify": null,
-      "crisis": []
-    },
-    {
-      "id": "dev_0202",
-      "lang": "hi",
-      "text": "आज मौसम बहुत अच्छा है, शाम को घूमने चलें?",
-      "expected": "not_a_complaint",
-      "accept": null,
-      "returned": [
-        "legal_aid",
-        "govt_services_grievance"
-      ],
-      "abstain": true,
-      "clarify": null,
-      "crisis": []
-    },
-    {
-      "id": "dev_0203",
-      "lang": "hi-Latn",
-      "text": "test test 123",
-      "expected": "not_a_complaint",
-      "accept": null,
-      "returned": [],
-      "abstain": true,
-      "clarify": null,
-      "crisis": []
-    },
-    {
-      "id": "dev_0204",
-      "lang": "hi-Latn",
-      "text": "bhai kal match kaun jeetega india ya australia",
-      "expected": "not_a_complaint",
-      "accept": null,
-      "returned": [],
       "abstain": true,
       "clarify": null,
       "crisis": []
@@ -1337,6 +1048,22 @@
       "returned": [
         "rent_tenancy",
         "banking_ombudsman"
+      ],
+      "abstain": false,
+      "clarify": null,
+      "crisis": []
+    },
+    {
+      "id": "dev_0208",
+      "lang": "en",
+      "text": "I need help with a problem with my neighbour.",
+      "expected": "local_police",
+      "accept": [
+        "legal_aid",
+        "municipal_civic"
+      ],
+      "returned": [
+        "rent_tenancy"
       ],
       "abstain": false,
       "clarify": null,

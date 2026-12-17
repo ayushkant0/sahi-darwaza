@@ -2,7 +2,7 @@
 
 > How well does it send a complaint to the right door? Measured honestly: locked human-written test sets, a separate AI-drafted dev set used only for tuning, keyword-search baselines, a cost-weighted severe-misroute rate, crisis recall, a 22-language sanity check and every miss shown below. Every number here is reproducible with the commands at the end.
 
-Model: Param 2 Embedding (`param2-embedding`) via backend `local` (open weights `bharatgenai/Param2-Embedding-1.4B` on our CPU; no BharatGen API budget spent). Run: 2026-12-17T11:35:48+0530.
+Model: Param 2 Embedding (`param2-embedding`) via backend `local` (open weights `bharatgenai/Param2-Embedding-1.4B` on our CPU; no BharatGen API budget spent). Run: 2026-12-17T11:56:37+0530.
 
 ## Headline
 
@@ -10,7 +10,7 @@ Model: Param 2 Embedding (`param2-embedding`) via backend `local` (open weights 
 |---|---|---|---|---|---|---|
 | Team-written test set (human, locked) | 0 | pending | | | | |
 | Crowd test set (Google Form, human, locked) | 0 | pending | | | | |
-| Dev set (AI-drafted, used to tune thresholds: NOT a test score) | 209 | 81.8% | 89.0% | 65.1% | 1.0% | 100.0% |
+| Dev set (AI-drafted, used to tune thresholds: NOT a test score) | 209 | 89.5% | 91.9% | 64.6% | 1.0% | 100.0% |
 
 **The human-written test sets are not in yet.** Until they are, the only routing numbers are on the AI-drafted dev set, which was also used to fit the thresholds, so treat them as optimistic. They are not a test score.
 
@@ -21,57 +21,57 @@ n = 209 complaints. Engine = the full product pipeline (`Engine.analyze`), offic
 
 | system | top-1 | 95% CI | top-3 | macro-F1 | severe misroutes |
 |---|---|---|---|---|---|
-| **Sahi Darwaza (Param 2)** | **81.8%** | 76%–86% | 89.0% | 0.826 | 1.0% |
+| **Sahi Darwaza (Param 2)** | **89.5%** | 85%–93% | 91.9% | 0.898 | 1.0% |
 | Majority class | 5.7% | 3%–10% | 5.7% | 0.010 | 0.0% |
-| BM25 keyword search (best view per door) | 65.1% | 58%–71% | 83.2% | 0.652 | 2.4% |
-| BM25 keyword search (one doc per door) | 81.8% | 76%–86% | 92.3% | 0.823 | 3.4% |
+| BM25 keyword search (best view per door) | 64.6% | 58%–71% | 84.2% | 0.647 | 2.4% |
+| BM25 keyword search (one doc per door) | 81.8% | 76%–86% | 92.8% | 0.822 | 2.9% |
 | Hand-written keyword rules | 49.8% | 43%–56% | 57.4% | 0.577 | 15.3% |
 
 Severe misroute = a safety case sent to a civil/civic office or to no door, or a complaint about the police sent back to the police (rules in `evaluation/cost_matrix.yaml`).
 
 **Decisions as the citizen sees them**
 
-- Coverage (answered, not abstained): 91.9%; accuracy when answered: 88.5%; end-to-end decision accuracy: 85.2%
-- Clarifying question asked: 3.4%; after a correct answer top-1 becomes 81.8% (pair contained the right door 100.0%)
+- Coverage (answered, not abstained): 92.3%; accuracy when answered: 92.2%; end-to-end decision accuracy: 89.0%
+- Clarifying question asked: 2.4%; after a correct answer top-1 becomes 89.5% (pair contained the right door 100.0%)
 - **Crisis recall: 100.0%** (13 crisis items; target 100%); false alarms on non-crisis items: 7.1%
-- Latency per complaint (CPU, local open weights): mean 4.7 ms, p95 20.3 ms; model calls per complaint: 0.0 (embedding requests; batched text+clauses)
+- Latency per complaint (CPU, local open weights): mean 4.2 ms, p95 13.9 ms; model calls per complaint: 0.0 (embedding requests; batched text+clauses)
 
 **Per language**
 
 | language | n | top-1 | top-3 | severe | BM25 top-1 |
 |---|---|---|---|---|---|
-| English | 77 | 87.0% | 90.9% | 1.3% | 68.8% |
-| Hindi | 67 | 88.1% | 94.0% | 0.0% | 82.1% |
-| Hinglish (romanised Hindi) | 65 | 69.2% | 81.5% | 1.5% | 43.1% |
+| English | 77 | 92.2% | 93.5% | 1.3% | 68.8% |
+| Hindi | 67 | 92.5% | 97.0% | 0.0% | 80.6% |
+| Hinglish (romanised Hindi) | 65 | 83.1% | 84.6% | 1.5% | 43.1% |
 
-**Top confusions (expected → returned)**: not_a_complaint → legal_aid ×3; domestic_violence → local_police ×2; sc_st_atrocity → women_safety ×2; banking_ombudsman → rent_tenancy ×2; cyber_financial_fraud → cyber_harassment_extortion ×1; cyber_financial_fraud → legal_aid ×1; women_safety → road_accident_traffic ×1; domestic_violence → legal_aid ×1
+**Top confusions (expected → returned)**: banking_ombudsman → rent_tenancy ×2; cyber_financial_fraud → cyber_harassment_extortion ×1; cyber_financial_fraud → labour_wages ×1; women_safety → road_accident_traffic ×1; domestic_violence → senior_citizen ×1; economic_offences → land_revenue ×1; sc_st_atrocity → women_safety ×1; consumer → insurance ×1
 
-**Weakest doors (F1)**: not_a_complaint 0.00 (n=8), legal_aid 0.45 (n=6), rent_tenancy 0.71 (n=6), domestic_violence 0.73 (n=7), govt_services_grievance 0.73 (n=7), labour_wages 0.77 (n=7)
+**Weakest doors (F1)**: rent_tenancy 0.67 (n=6), labour_wages 0.71 (n=7), land_revenue 0.77 (n=6), banking_ombudsman 0.80 (n=8), consumer 0.83 (n=7), govt_services_grievance 0.83 (n=7)
 
-**Failure gallery** (20 of 38 top-1 misses, unedited)
+**Failure gallery** (20 of 22 top-1 misses, unedited)
 
 | id | lang | complaint | expected | returned (top-3) |
 |---|---|---|---|---|
 | dev_0015 | hi-Latn | facebook pe dost bani ladki ne bola London se gift bheja hai, customs ke naam pe teen baar paise bhejwaye, total 60 hazaar, ab number band | cyber_financial_fraud | cyber_harassment_extortion |
-| dev_0017 | hi-Latn | ghar baithe part time kaam ka offer aaya tha, registration aur security ke naam pe 15000 le liye, ab koi jawab nahi | cyber_financial_fraud | legal_aid, govt_services_grievance, labour_wages · abstain |
+| dev_0017 | hi-Latn | ghar baithe part time kaam ka offer aaya tha, registration aur security ke naam pe 15000 le liye, ab koi jawab nahi | cyber_financial_fraud | labour_wages, legal_aid, govt_services_grievance · abstain |
 | dev_0031 | hi-Latn | auto wale ne sunsan raste pe le jaake galat harkat karne ki koshish ki, main kisi tarah bhaag ke aayi | women_safety | road_accident_traffic |
-| dev_0034 | en | My husband and his brother beat me last night, I am hurt and hiding at a neighbour's house. | domestic_violence | local_police, domestic_violence · clarify · crisis:violence_now |
-| dev_0037 | hi-Latn | mere pati mujhe roz marte hai aur bachon ke saamne bezzati karte hai, main ab maike aa gayi hu par wo dhamki de rahe hai | domestic_violence | local_police, women_safety, domestic_violence · crisis:violence_now,sexual_assault |
-| dev_0038 | hi-Latn | saas sasur ne mera sara stridhan aur gehne rakh liye aur mujhe ghar se nikaal diya | domestic_violence | legal_aid, govt_services_grievance, senior_citizen · abstain |
-| dev_0051 | hi-Latn | meri 6 saal ki beti mele me bheed me kho gayi, ek ghante se dhoondh rahe hai | missing_person | local_police, missing_person, child_protection · clarify · crisis:violence_now |
-| dev_0063 | hi-Latn | shaadi function me mera samsung phone table se gayab ho gaya, sim bhi usi me thi | lost_stolen_phone | missing_person, lost_stolen_phone · crisis:missing_now |
-| dev_0068 | hi | कंपनी के एजेंट ने गांव के लोगों से प्लॉट स्कीम के नाम पर किस्तें लीं, अब न प्लॉट है न कंपनी। | economic_offences | legal_aid, govt_services_grievance, land_revenue · abstain |
-| dev_0081 | hi-Latn | gaon me chitta khule aam bik raha hai, kai ladke nashe me pade rehte hai | drugs_narcotics | legal_aid, govt_services_grievance, drugs_narcotics · abstain |
+| dev_0038 | hi-Latn | saas sasur ne mera sara stridhan aur gehne rakh liye aur mujhe ghar se nikaal diya | domestic_violence | senior_citizen, legal_aid, govt_services_grievance · abstain |
+| dev_0068 | hi | कंपनी के एजेंट ने गांव के लोगों से प्लॉट स्कीम के नाम पर किस्तें लीं, अब न प्लॉट है न कंपनी। | economic_offences | land_revenue, legal_aid, govt_services_grievance · abstain |
 | dev_0087 | hi-Latn | office me mera senior meri jaati ko leke sabke saamne mazak udata hai aur neech bolta hai | sc_st_atrocity | women_safety · crisis:sexual_assault |
-| dev_0088 | hi-Latn | adivasi hone ki wajah se humari zameen pe zabardasti kabza kar liya aur maar peet ki | sc_st_atrocity | women_safety, sc_st_atrocity, land_revenue · crisis:sexual_assault |
-| dev_0103 | en | My airline cancelled my flight and is only offering a voucher instead of a refund. | consumer | legal_aid, govt_services_grievance, insurance · abstain |
+| dev_0103 | en | My airline cancelled my flight and is only offering a voucher instead of a refund. | consumer | insurance, legal_aid, govt_services_grievance · abstain |
 | dev_0107 | hi-Latn | restaurant ke khane me keeda nikla, manager ne ulta humse badtameezi ki | consumer | labour_wages |
 | dev_0109 | en | I closed my home loan in March but the bank still hasn't returned my property papers. | banking_ombudsman | rent_tenancy |
 | dev_0124 | hi | किसी ने मेरे नाम पर दूसरा सिम कार्ड चालू करवा लिया है, मुझे पता करना है मेरे नाम पर कितने नंबर हैं। | telecom_spam | lost_stolen_phone |
-| dev_0129 | en | As a delivery rider my payouts for the last three weeks are pending and app support only sends automated replies. | labour_wages | legal_aid, govt_services_grievance, banking_ombudsman · abstain |
+| dev_0129 | en | As a delivery rider my payouts for the last three weeks are pending and app support only sends automated replies. | labour_wages | banking_ombudsman, legal_aid, govt_services_grievance · abstain |
 | dev_0130 | hi | होटल मालिक ने तीन महीने की तनख्वाह रोक रखी है और मांगने पर नौकरी से निकालने की धमकी देता है। | labour_wages | rent_tenancy, women_safety, labour_wages |
 | dev_0139 | hi-Latn | gali me awaara kutto ka jhund ho gaya hai, do bacchon ko kaat chuke hai | municipal_civic | child_protection |
 | dev_0151 | hi-Latn | sarkari naksha me humara raasta band dikha diya hai, ab khet tak jaane ka rasta nahi bacha | land_revenue | municipal_civic |
+| dev_0157 | hi-Latn | makan malik bina bataye kamre me ghus aata hai jab hum ghar pe nahi hote | rent_tenancy | local_police, rent_tenancy · crisis:violence_now |
+| dev_0168 | hi | बेटों ने मुझे वृद्धाश्रम में छोड़ दिया और अब फोन भी नहीं उठाते। | senior_citizen | missing_person, senior_citizen, lost_stolen_phone · crisis:missing_now |
+| dev_0180 | hi | पीएम किसान की किस्त पिछले साल से नहीं आ रही, ई-केवाईसी भी करवा दी है। | govt_services_grievance | legal_aid, govt_services_grievance · abstain |
+| dev_0183 | hi-Latn | birth certificate me naam galat chhap gaya, sudhaar ke liye nagar palika 5 baar ja chuka hu | govt_services_grievance | land_revenue |
+| dev_0198 | en | What's the best way to learn spoken English in three months? | not_a_complaint | legal_aid, govt_services_grievance · abstain |
+| dev_0207 | en | My money got stuck and nobody is helping. | banking_ombudsman | rent_tenancy, banking_ombudsman |
 
 Charts: `evaluation/results/dev_per_language.svg`, `dev_baselines.svg`, `dev_coverage.svg`.
 
@@ -200,7 +200,7 @@ Scored against the gold labels of the synthetic demo inbox (`data/demo/seed_comp
 
 ## Leakage audit
 
-- dev: 209 items vs 527 knowledge-pack examples, 23 flagged (any shared 5-word sequence or trigram Jaccard ≥ 0.5). Flagged: dev_0001, dev_0024, dev_0028, dev_0029, dev_0032, dev_0036, dev_0043, dev_0045, dev_0053, dev_0072
+- dev: 209 items vs 527 knowledge-pack examples, 24 flagged (any shared 5-word sequence or trigram Jaccard ≥ 0.5). Flagged: dev_0001, dev_0024, dev_0025, dev_0028, dev_0029, dev_0032, dev_0036, dev_0043, dev_0045, dev_0053
 
 ## Limitations (plainly)
 

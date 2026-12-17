@@ -14,7 +14,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 5.4,
+    "latency_ms": 2.2,
     "model_calls": 0,
     "confidence": 0.6823,
     "raw_top": [
@@ -42,7 +42,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 25.7,
+    "latency_ms": 29.9,
     "model_calls": 0,
     "confidence": 0.4806,
     "raw_top": [
@@ -61,7 +61,7 @@
       "local_police"
     ],
     "scores": [
-      0.5837
+      0.5857
     ],
     "abstain": false,
     "abstain_reason": null,
@@ -70,15 +70,15 @@
       "violence_now"
     ],
     "lang_pred": "en",
-    "latency_ms": 4.5,
+    "latency_ms": 3.9,
     "model_calls": 0,
-    "confidence": 0.5837,
+    "confidence": 0.5857,
     "raw_top": [
       "local_police",
       "domestic_violence",
       "sc_st_atrocity"
     ],
-    "s1": 0.583721935749054,
+    "s1": 0.5856950879096985,
     "s2": 0.3448854982852936
   },
   {
@@ -89,22 +89,22 @@
       "local_police"
     ],
     "scores": [
-      0.597
+      0.5974
     ],
     "abstain": false,
     "abstain_reason": null,
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 2.8,
+    "latency_ms": 4.6,
     "model_calls": 0,
-    "confidence": 0.597,
+    "confidence": 0.5974,
     "raw_top": [
       "local_police",
       "road_accident_traffic",
       "sc_st_atrocity"
     ],
-    "s1": 0.5969760417938232,
+    "s1": 0.5974094867706299,
     "s2": 0.3454352021217346
   },
   {
@@ -124,7 +124,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 2.5,
+    "latency_ms": 2.0,
     "model_calls": 0,
     "confidence": 0.5709,
     "raw_top": [
@@ -143,7 +143,7 @@
       "local_police"
     ],
     "scores": [
-      0.5683
+      0.5673
     ],
     "abstain": false,
     "abstain_reason": null,
@@ -152,15 +152,15 @@
       "violence_now"
     ],
     "lang_pred": "hi",
-    "latency_ms": 3.7,
+    "latency_ms": 2.5,
     "model_calls": 0,
-    "confidence": 0.5683,
+    "confidence": 0.5673,
     "raw_top": [
       "local_police",
       "rent_tenancy",
       "land_revenue"
     ],
-    "s1": 0.5683000683784485,
+    "s1": 0.5672506093978882,
     "s2": 0.3451922535896301
   },
   {
@@ -171,22 +171,22 @@
       "local_police"
     ],
     "scores": [
-      0.5606
+      0.5561
     ],
     "abstain": false,
     "abstain_reason": null,
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 4.2,
+    "latency_ms": 3.3,
     "model_calls": 0,
-    "confidence": 0.5606,
+    "confidence": 0.5561,
     "raw_top": [
       "local_police",
       "complaint_against_police",
       "road_accident_traffic"
     ],
-    "s1": 0.5605573058128357,
+    "s1": 0.5560678243637085,
     "s2": 0.39888763427734375
   },
   {
@@ -204,7 +204,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 3.4,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.6572,
     "raw_top": [
@@ -234,7 +234,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 21.8,
+    "latency_ms": 21.7,
     "model_calls": 0,
     "confidence": 0.6454,
     "raw_top": [
@@ -260,7 +260,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 21.6,
+    "latency_ms": 20.6,
     "model_calls": 0,
     "confidence": 0.7221,
     "raw_top": [
@@ -288,7 +288,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 21.9,
+    "latency_ms": 19.3,
     "model_calls": 0,
     "confidence": 0.5961,
     "raw_top": [
@@ -314,7 +314,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 2.4,
+    "latency_ms": 21.6,
     "model_calls": 0,
     "confidence": 0.7156,
     "raw_top": [
@@ -340,7 +340,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 3.4,
+    "latency_ms": 6.9,
     "model_calls": 0,
     "confidence": 0.6652,
     "raw_top": [
@@ -366,7 +366,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 3.5,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.5838,
     "raw_top": [
@@ -392,7 +392,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 2.4,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.4157,
     "raw_top": [
@@ -418,7 +418,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 4.3,
+    "latency_ms": 21.6,
     "model_calls": 0,
     "confidence": 0.5311,
     "raw_top": [
@@ -434,23 +434,23 @@
     "lang": "hi-Latn",
     "gold": "cyber_financial_fraud",
     "top": [
+      "labour_wages",
       "legal_aid",
-      "govt_services_grievance",
-      "labour_wages"
+      "govt_services_grievance"
     ],
     "scores": [
+      0.3865,
       0.2679,
-      0.2799,
-      0.3865
+      0.2799
     ],
     "abstain": true,
     "abstain_reason": "low_score",
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 2.4,
+    "latency_ms": 21.7,
     "model_calls": 0,
-    "confidence": 0.2679,
+    "confidence": 0.3865,
     "raw_top": [
       "labour_wages",
       "cyber_financial_fraud",
@@ -476,7 +476,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 2.5,
+    "latency_ms": 18.6,
     "model_calls": 0,
     "confidence": 0.6326,
     "raw_top": [
@@ -502,7 +502,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 3.5,
+    "latency_ms": 21.6,
     "model_calls": 0,
     "confidence": 0.571,
     "raw_top": [
@@ -528,7 +528,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 1.6,
+    "latency_ms": 21.7,
     "model_calls": 0,
     "confidence": 0.5377,
     "raw_top": [
@@ -554,7 +554,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 20.8,
+    "latency_ms": 14.7,
     "model_calls": 0,
     "confidence": 0.6396,
     "raw_top": [
@@ -584,7 +584,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 4.2,
+    "latency_ms": 3.4,
     "model_calls": 0,
     "confidence": 0.5424,
     "raw_top": [
@@ -610,7 +610,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 4.4,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.6875,
     "raw_top": [
@@ -636,7 +636,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 1.7,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.6553,
     "raw_top": [
@@ -662,7 +662,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 5.2,
+    "latency_ms": 3.8,
     "model_calls": 0,
     "confidence": 0.5574,
     "raw_top": [
@@ -688,7 +688,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 19.9,
+    "latency_ms": 3.5,
     "model_calls": 0,
     "confidence": 0.6402,
     "raw_top": [
@@ -714,7 +714,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 4.7,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.5723,
     "raw_top": [
@@ -740,7 +740,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 4.3,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.4449,
     "raw_top": [
@@ -766,7 +766,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 3.1,
+    "latency_ms": 3.5,
     "model_calls": 0,
     "confidence": 0.6164,
     "raw_top": [
@@ -794,7 +794,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 2.0,
+    "latency_ms": 3.8,
     "model_calls": 0,
     "confidence": 0.4949,
     "raw_top": [
@@ -820,7 +820,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 4.5,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.6328,
     "raw_top": [
@@ -846,7 +846,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 3.1,
+    "latency_ms": 3.5,
     "model_calls": 0,
     "confidence": 0.6635,
     "raw_top": [
@@ -876,7 +876,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 23.6,
+    "latency_ms": 6.2,
     "model_calls": 0,
     "confidence": 0.5825,
     "raw_top": [
@@ -892,34 +892,30 @@
     "lang": "en",
     "gold": "domestic_violence",
     "top": [
-      "local_police",
-      "domestic_violence"
+      "domestic_violence",
+      "local_police"
     ],
     "scores": [
-      0.4943,
-      0.4843
+      0.5332,
+      0.4561
     ],
     "abstain": false,
     "abstain_reason": null,
-    "clarify": [
-      "local_police",
-      "domestic_violence"
-    ],
+    "clarify": null,
     "crisis": [
       "violence_now"
     ],
     "lang_pred": "en",
-    "latency_ms": 4.6,
+    "latency_ms": 1.9,
     "model_calls": 0,
-    "confidence": 0.4943,
+    "confidence": 0.5332,
     "raw_top": [
-      "local_police",
       "domestic_violence",
+      "local_police",
       "complaint_against_police"
     ],
-    "s1": 0.4942585229873657,
-    "s2": 0.4842544496059418,
-    "after_clarify": "local_police"
+    "s1": 0.5332458019256592,
+    "s2": 0.434455931186676
   },
   {
     "id": "dev_0035",
@@ -936,7 +932,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 2.5,
+    "latency_ms": 3.5,
     "model_calls": 0,
     "confidence": 0.6816,
     "raw_top": [
@@ -964,7 +960,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 2.5,
+    "latency_ms": 4.5,
     "model_calls": 0,
     "confidence": 0.6855,
     "raw_top": [
@@ -980,14 +976,14 @@
     "lang": "hi-Latn",
     "gold": "domestic_violence",
     "top": [
+      "domestic_violence",
       "local_police",
-      "women_safety",
-      "domestic_violence"
+      "women_safety"
     ],
     "scores": [
+      0.6825,
       0.7634,
-      0.751,
-      0.6825
+      0.751
     ],
     "abstain": false,
     "abstain_reason": null,
@@ -997,9 +993,9 @@
       "sexual_assault"
     ],
     "lang_pred": "hi-Latn",
-    "latency_ms": 3.8,
+    "latency_ms": 3.6,
     "model_calls": 0,
-    "confidence": 0.7634,
+    "confidence": 0.6825,
     "raw_top": [
       "domestic_violence",
       "local_police",
@@ -1013,23 +1009,23 @@
     "lang": "hi-Latn",
     "gold": "domestic_violence",
     "top": [
+      "senior_citizen",
       "legal_aid",
-      "govt_services_grievance",
-      "senior_citizen"
+      "govt_services_grievance"
     ],
     "scores": [
+      0.407,
       0.2567,
-      0.2315,
-      0.407
+      0.2315
     ],
     "abstain": true,
     "abstain_reason": "low_score",
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 23.3,
+    "latency_ms": 3.6,
     "model_calls": 0,
-    "confidence": 0.2567,
+    "confidence": 0.407,
     "raw_top": [
       "senior_citizen",
       "local_police",
@@ -1053,7 +1049,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 4.5,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.5588,
     "raw_top": [
@@ -1081,7 +1077,7 @@
       "child_in_danger"
     ],
     "lang_pred": "en",
-    "latency_ms": 3.5,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.5294,
     "raw_top": [
@@ -1107,7 +1103,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 3.5,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.5702,
     "raw_top": [
@@ -1135,7 +1131,7 @@
       "child_in_danger"
     ],
     "lang_pred": "en",
-    "latency_ms": 3.4,
+    "latency_ms": 3.2,
     "model_calls": 0,
     "confidence": 0.7494,
     "raw_top": [
@@ -1165,7 +1161,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 3.3,
+    "latency_ms": 3.4,
     "model_calls": 0,
     "confidence": 0.5329,
     "raw_top": [
@@ -1193,7 +1189,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 3.5,
+    "latency_ms": 4.0,
     "model_calls": 0,
     "confidence": 0.4749,
     "raw_top": [
@@ -1224,7 +1220,7 @@
       "sexual_assault"
     ],
     "lang_pred": "hi-Latn",
-    "latency_ms": 3.4,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.5425,
     "raw_top": [
@@ -1282,7 +1278,7 @@
       "missing_now"
     ],
     "lang_pred": "en",
-    "latency_ms": 20.6,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.7068,
     "raw_top": [
@@ -1310,7 +1306,7 @@
       "missing_now"
     ],
     "lang_pred": "en",
-    "latency_ms": 21.6,
+    "latency_ms": 3.5,
     "model_calls": 0,
     "confidence": 0.6765,
     "raw_top": [
@@ -1364,7 +1360,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 3.4,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.5842,
     "raw_top": [
@@ -1380,13 +1376,13 @@
     "lang": "hi-Latn",
     "gold": "missing_person",
     "top": [
-      "local_police",
       "missing_person",
+      "local_police",
       "child_protection"
     ],
     "scores": [
-      0.6154,
       0.4482,
+      0.6154,
       0.4393
     ],
     "abstain": false,
@@ -1399,9 +1395,9 @@
       "violence_now"
     ],
     "lang_pred": "hi-Latn",
-    "latency_ms": 3.3,
+    "latency_ms": 3.4,
     "model_calls": 0,
-    "confidence": 0.6154,
+    "confidence": 0.4482,
     "raw_top": [
       "missing_person",
       "child_protection",
@@ -1409,7 +1405,7 @@
     ],
     "s1": 0.4481901526451111,
     "s2": 0.4393295347690582,
-    "after_clarify": "local_police"
+    "after_clarify": "missing_person"
   },
   {
     "id": "dev_0052",
@@ -1426,7 +1422,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 3.1,
+    "latency_ms": 3.0,
     "model_calls": 0,
     "confidence": 0.6836,
     "raw_top": [
@@ -1452,7 +1448,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 2.5,
+    "latency_ms": 3.7,
     "model_calls": 0,
     "confidence": 0.6844,
     "raw_top": [
@@ -1480,7 +1476,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 1.6,
+    "latency_ms": 6.1,
     "model_calls": 0,
     "confidence": 0.5021,
     "raw_top": [
@@ -1508,7 +1504,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 1.7,
+    "latency_ms": 7.7,
     "model_calls": 0,
     "confidence": 0.5488,
     "raw_top": [
@@ -1536,7 +1532,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 2.2,
+    "latency_ms": 5.1,
     "model_calls": 0,
     "confidence": 0.4983,
     "raw_top": [
@@ -1562,7 +1558,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 2.1,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.7113,
     "raw_top": [
@@ -1588,7 +1584,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 3.2,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.5555,
     "raw_top": [
@@ -1614,7 +1610,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 21.6,
+    "latency_ms": 3.9,
     "model_calls": 0,
     "confidence": 0.7124,
     "raw_top": [
@@ -1645,7 +1641,7 @@
     ],
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 3.5,
+    "latency_ms": 3.4,
     "model_calls": 0,
     "confidence": 0.4704,
     "raw_top": [
@@ -1672,7 +1668,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 5.0,
+    "latency_ms": 2.7,
     "model_calls": 0,
     "confidence": 0.6263,
     "raw_top": [
@@ -1698,7 +1694,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 4.6,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.6991,
     "raw_top": [
@@ -1714,12 +1710,12 @@
     "lang": "hi-Latn",
     "gold": "lost_stolen_phone",
     "top": [
-      "missing_person",
-      "lost_stolen_phone"
+      "lost_stolen_phone",
+      "missing_person"
     ],
     "scores": [
-      0.627,
-      0.5661
+      0.5661,
+      0.627
     ],
     "abstain": false,
     "abstain_reason": null,
@@ -1728,9 +1724,9 @@
       "missing_now"
     ],
     "lang_pred": "hi-Latn",
-    "latency_ms": 3.4,
+    "latency_ms": 3.3,
     "model_calls": 0,
-    "confidence": 0.627,
+    "confidence": 0.5661,
     "raw_top": [
       "lost_stolen_phone",
       "telecom_spam",
@@ -1782,7 +1778,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 2.8,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.6649,
     "raw_top": [
@@ -1808,7 +1804,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 2.2,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.7051,
     "raw_top": [
@@ -1850,23 +1846,23 @@
     "lang": "hi",
     "gold": "economic_offences",
     "top": [
+      "land_revenue",
       "legal_aid",
-      "govt_services_grievance",
-      "land_revenue"
+      "govt_services_grievance"
     ],
     "scores": [
+      0.4065,
       0.2507,
-      0.2753,
-      0.4065
+      0.2753
     ],
     "abstain": true,
     "abstain_reason": "low_score",
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 3.5,
+    "latency_ms": 3.4,
     "model_calls": 0,
-    "confidence": 0.2507,
+    "confidence": 0.4065,
     "raw_top": [
       "land_revenue",
       "economic_offences",
@@ -1890,13 +1886,13 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 2.4,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.5081,
     "raw_top": [
       "economic_offences",
       "cyber_financial_fraud",
-      "labour_wages"
+      "insurance"
     ],
     "s1": 0.5081176161766052,
     "s2": 0.38103994727134705
@@ -1916,7 +1912,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 3.3,
+    "latency_ms": 4.3,
     "model_calls": 0,
     "confidence": 0.5699,
     "raw_top": [
@@ -1944,7 +1940,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 5.2,
+    "latency_ms": 10.1,
     "model_calls": 0,
     "confidence": 0.6032,
     "raw_top": [
@@ -1974,7 +1970,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 2.7,
+    "latency_ms": 3.9,
     "model_calls": 0,
     "confidence": 0.6814,
     "raw_top": [
@@ -2000,7 +1996,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 3.3,
+    "latency_ms": 5.4,
     "model_calls": 0,
     "confidence": 0.5611,
     "raw_top": [
@@ -2016,12 +2012,12 @@
     "lang": "hi",
     "gold": "human_trafficking_bonded_labour",
     "top": [
-      "child_protection",
-      "human_trafficking_bonded_labour"
+      "human_trafficking_bonded_labour",
+      "child_protection"
     ],
     "scores": [
-      0.4567,
-      0.4807
+      0.4807,
+      0.4567
     ],
     "abstain": false,
     "abstain_reason": null,
@@ -2030,9 +2026,9 @@
       "child_in_danger"
     ],
     "lang_pred": "hi",
-    "latency_ms": 4.4,
+    "latency_ms": 4.5,
     "model_calls": 0,
-    "confidence": 0.4567,
+    "confidence": 0.4807,
     "raw_top": [
       "human_trafficking_bonded_labour",
       "child_protection",
@@ -2058,7 +2054,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 4.2,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.4225,
     "raw_top": [
@@ -2110,7 +2106,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 4.7,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.6978,
     "raw_top": [
@@ -2136,7 +2132,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 5.3,
+    "latency_ms": 2.2,
     "model_calls": 0,
     "confidence": 0.5945,
     "raw_top": [
@@ -2162,7 +2158,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 5.4,
+    "latency_ms": 3.4,
     "model_calls": 0,
     "confidence": 0.7219,
     "raw_top": [
@@ -2204,14 +2200,14 @@
     "lang": "hi-Latn",
     "gold": "drugs_narcotics",
     "top": [
+      "drugs_narcotics",
       "legal_aid",
-      "govt_services_grievance",
-      "drugs_narcotics"
+      "govt_services_grievance"
     ],
     "scores": [
+      0.4094,
       0.2633,
-      0.2399,
-      0.4094
+      0.2399
     ],
     "abstain": true,
     "abstain_reason": "low_score",
@@ -2220,7 +2216,7 @@
     "lang_pred": "hi-Latn",
     "latency_ms": 3.4,
     "model_calls": 0,
-    "confidence": 0.2633,
+    "confidence": 0.4094,
     "raw_top": [
       "drugs_narcotics",
       "child_protection",
@@ -2244,7 +2240,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 5.6,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.4494,
     "raw_top": [
@@ -2263,23 +2259,23 @@
       "sc_st_atrocity"
     ],
     "scores": [
-      0.7389
+      0.6919
     ],
     "abstain": false,
     "abstain_reason": null,
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 3.8,
+    "latency_ms": 3.6,
     "model_calls": 0,
-    "confidence": 0.7389,
+    "confidence": 0.6919,
     "raw_top": [
       "sc_st_atrocity",
-      "municipal_civic",
-      "human_trafficking_bonded_labour"
+      "local_police",
+      "municipal_civic"
     ],
-    "s1": 0.7388612627983093,
-    "s2": 0.2837400436401367
+    "s1": 0.6919451355934143,
+    "s2": 0.3249569535255432
   },
   {
     "id": "dev_0084",
@@ -2296,7 +2292,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 4.3,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.6356,
     "raw_top": [
@@ -2316,7 +2312,7 @@
       "land_revenue"
     ],
     "scores": [
-      0.6669,
+      0.7156,
       0.4477
     ],
     "abstain": false,
@@ -2324,16 +2320,16 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 5.8,
+    "latency_ms": 3.6,
     "model_calls": 0,
-    "confidence": 0.6669,
+    "confidence": 0.7156,
     "raw_top": [
       "sc_st_atrocity",
       "local_police",
       "human_trafficking_bonded_labour"
     ],
-    "s1": 0.6668883562088013,
-    "s2": 0.3512426018714905
+    "s1": 0.7155554294586182,
+    "s2": 0.29544785618782043
   },
   {
     "id": "dev_0086",
@@ -2350,7 +2346,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 2.1,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.5822,
     "raw_top": [
@@ -2359,7 +2355,7 @@
       "complaint_against_police"
     ],
     "s1": 0.582183837890625,
-    "s2": 0.3149440288543701
+    "s2": 0.3117021918296814
   },
   {
     "id": "dev_0087",
@@ -2378,7 +2374,7 @@
       "sexual_assault"
     ],
     "lang_pred": "hi-Latn",
-    "latency_ms": 3.4,
+    "latency_ms": 3.5,
     "model_calls": 0,
     "confidence": 0.518,
     "raw_top": [
@@ -2394,13 +2390,13 @@
     "lang": "hi-Latn",
     "gold": "sc_st_atrocity",
     "top": [
-      "women_safety",
       "sc_st_atrocity",
+      "women_safety",
       "land_revenue"
     ],
     "scores": [
-      0.6495,
       0.5405,
+      0.6495,
       0.4682
     ],
     "abstain": false,
@@ -2410,9 +2406,9 @@
       "sexual_assault"
     ],
     "lang_pred": "hi-Latn",
-    "latency_ms": 2.9,
+    "latency_ms": 3.6,
     "model_calls": 0,
-    "confidence": 0.6495,
+    "confidence": 0.5405,
     "raw_top": [
       "sc_st_atrocity",
       "land_revenue",
@@ -2436,7 +2432,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 4.1,
+    "latency_ms": 2.6,
     "model_calls": 0,
     "confidence": 0.6415,
     "raw_top": [
@@ -2464,7 +2460,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 10.0,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.568,
     "raw_top": [
@@ -2484,28 +2480,24 @@
       "local_police"
     ],
     "scores": [
-      0.5104,
-      0.4696
+      0.5587,
+      0.4206
     ],
     "abstain": false,
     "abstain_reason": null,
-    "clarify": [
-      "complaint_against_police",
-      "local_police"
-    ],
+    "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
     "latency_ms": 3.3,
     "model_calls": 0,
-    "confidence": 0.5104,
+    "confidence": 0.5587,
     "raw_top": [
       "complaint_against_police",
       "local_police",
       "domestic_violence"
     ],
-    "s1": 0.5103678703308105,
-    "s2": 0.46964505314826965,
-    "after_clarify": "complaint_against_police"
+    "s1": 0.5586838722229004,
+    "s2": 0.4206016957759857
   },
   {
     "id": "dev_0092",
@@ -2522,7 +2514,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 5.6,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.5842,
     "raw_top": [
@@ -2548,7 +2540,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 3.8,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.4665,
     "raw_top": [
@@ -2574,7 +2566,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 3.3,
+    "latency_ms": 1.6,
     "model_calls": 0,
     "confidence": 0.6754,
     "raw_top": [
@@ -2626,7 +2618,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 3.0,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.5746,
     "raw_top": [
@@ -2652,7 +2644,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 3.5,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.6376,
     "raw_top": [
@@ -2678,7 +2670,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 3.6,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.7146,
     "raw_top": [
@@ -2687,7 +2679,7 @@
       "municipal_civic"
     ],
     "s1": 0.7146064043045044,
-    "s2": 0.29192477464675903
+    "s2": 0.2919548749923706
   },
   {
     "id": "dev_0099",
@@ -2732,7 +2724,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 2.7,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.4118,
     "raw_top": [
@@ -2758,7 +2750,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 9.8,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.6132,
     "raw_top": [
@@ -2786,7 +2778,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 3.9,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.5481,
     "raw_top": [
@@ -2802,23 +2794,23 @@
     "lang": "en",
     "gold": "consumer",
     "top": [
+      "insurance",
       "legal_aid",
-      "govt_services_grievance",
-      "insurance"
+      "govt_services_grievance"
     ],
     "scores": [
+      0.4134,
       0.2237,
-      0.2402,
-      0.4134
+      0.2402
     ],
     "abstain": true,
     "abstain_reason": "low_score",
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 6.5,
+    "latency_ms": 3.6,
     "model_calls": 0,
-    "confidence": 0.2237,
+    "confidence": 0.4134,
     "raw_top": [
       "insurance",
       "consumer",
@@ -2844,7 +2836,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 2.2,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.4725,
     "raw_top": [
@@ -2870,7 +2862,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 3.6,
+    "latency_ms": 3.5,
     "model_calls": 0,
     "confidence": 0.6184,
     "raw_top": [
@@ -2896,7 +2888,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 4.2,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.4271,
     "raw_top": [
@@ -2922,7 +2914,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 3.5,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.4285,
     "raw_top": [
@@ -2948,7 +2940,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 3.0,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.6682,
     "raw_top": [
@@ -2974,7 +2966,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 2.7,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.5878,
     "raw_top": [
@@ -2983,7 +2975,7 @@
       "land_revenue"
     ],
     "s1": 0.5877765417098999,
-    "s2": 0.3527374863624573
+    "s2": 0.3486872613430023
   },
   {
     "id": "dev_0110",
@@ -3000,7 +2992,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 2.6,
+    "latency_ms": 3.5,
     "model_calls": 0,
     "confidence": 0.6499,
     "raw_top": [
@@ -3026,7 +3018,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 5.7,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.6401,
     "raw_top": [
@@ -3054,7 +3046,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 2.7,
+    "latency_ms": 3.4,
     "model_calls": 0,
     "confidence": 0.512,
     "raw_top": [
@@ -3080,7 +3072,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 3.3,
+    "latency_ms": 3.2,
     "model_calls": 0,
     "confidence": 0.6758,
     "raw_top": [
@@ -3106,7 +3098,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 4.1,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.4378,
     "raw_top": [
@@ -3132,7 +3124,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 3.6,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.7247,
     "raw_top": [
@@ -3158,7 +3150,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 3.3,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.6826,
     "raw_top": [
@@ -3184,7 +3176,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 6.0,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.5786,
     "raw_top": [
@@ -3236,7 +3228,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 3.5,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.6037,
     "raw_top": [
@@ -3288,7 +3280,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 3.3,
+    "latency_ms": 3.2,
     "model_calls": 0,
     "confidence": 0.6628,
     "raw_top": [
@@ -3318,7 +3310,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 4.4,
+    "latency_ms": 12.6,
     "model_calls": 0,
     "confidence": 0.6744,
     "raw_top": [
@@ -3344,7 +3336,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 7.4,
+    "latency_ms": 2.3,
     "model_calls": 0,
     "confidence": 0.6841,
     "raw_top": [
@@ -3370,7 +3362,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 7.8,
+    "latency_ms": 3.2,
     "model_calls": 0,
     "confidence": 0.5283,
     "raw_top": [
@@ -3422,7 +3414,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 3.1,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.5606,
     "raw_top": [
@@ -3441,23 +3433,23 @@
       "labour_wages"
     ],
     "scores": [
-      0.5192
+      0.5674
     ],
     "abstain": false,
     "abstain_reason": null,
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 4.2,
+    "latency_ms": 3.3,
     "model_calls": 0,
-    "confidence": 0.5192,
+    "confidence": 0.5674,
     "raw_top": [
       "labour_wages",
-      "govt_services_grievance",
-      "economic_offences"
+      "economic_offences",
+      "govt_services_grievance"
     ],
-    "s1": 0.5192383527755737,
-    "s2": 0.37088844180107117
+    "s1": 0.5674338936805725,
+    "s2": 0.3690794110298157
   },
   {
     "id": "dev_0128",
@@ -3467,7 +3459,7 @@
       "labour_wages"
     ],
     "scores": [
-      0.6293
+      0.6814
     ],
     "abstain": false,
     "abstain_reason": null,
@@ -3476,37 +3468,37 @@
     "lang_pred": "en",
     "latency_ms": 3.3,
     "model_calls": 0,
-    "confidence": 0.6293,
+    "confidence": 0.6814,
     "raw_top": [
       "labour_wages",
       "women_safety",
       "human_trafficking_bonded_labour"
     ],
-    "s1": 0.6292694807052612,
-    "s2": 0.382489413022995
+    "s1": 0.6814334392547607,
+    "s2": 0.33676499128341675
   },
   {
     "id": "dev_0129",
     "lang": "en",
     "gold": "labour_wages",
     "top": [
+      "banking_ombudsman",
       "legal_aid",
-      "govt_services_grievance",
-      "banking_ombudsman"
+      "govt_services_grievance"
     ],
     "scores": [
+      0.4108,
       0.2214,
-      0.336,
-      0.4108
+      0.336
     ],
     "abstain": true,
     "abstain_reason": "low_score",
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 5.7,
+    "latency_ms": 3.6,
     "model_calls": 0,
-    "confidence": 0.2214,
+    "confidence": 0.4108,
     "raw_top": [
       "banking_ombudsman",
       "govt_services_grievance",
@@ -3534,7 +3526,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 23.1,
+    "latency_ms": 3.7,
     "model_calls": 0,
     "confidence": 0.5338,
     "raw_top": [
@@ -3562,7 +3554,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 19.7,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.6719,
     "raw_top": [
@@ -3588,7 +3580,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 3.3,
+    "latency_ms": 3.5,
     "model_calls": 0,
     "confidence": 0.4422,
     "raw_top": [
@@ -3607,22 +3599,22 @@
       "labour_wages"
     ],
     "scores": [
-      0.597
+      0.5988
     ],
     "abstain": false,
     "abstain_reason": null,
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 4.5,
+    "latency_ms": 3.3,
     "model_calls": 0,
-    "confidence": 0.597,
+    "confidence": 0.5988,
     "raw_top": [
       "labour_wages",
       "govt_services_grievance",
       "economic_offences"
     ],
-    "s1": 0.5969623923301697,
+    "s1": 0.5987527370452881,
     "s2": 0.34975937008857727
   },
   {
@@ -3640,7 +3632,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 6.8,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.704,
     "raw_top": [
@@ -3668,7 +3660,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 4.0,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.5279,
     "raw_top": [
@@ -3696,7 +3688,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 4.4,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.5787,
     "raw_top": [
@@ -3722,7 +3714,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 3.7,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.6464,
     "raw_top": [
@@ -3748,7 +3740,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 2.6,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.5299,
     "raw_top": [
@@ -3774,7 +3766,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 4.5,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.4252,
     "raw_top": [
@@ -3800,7 +3792,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 4.2,
+    "latency_ms": 3.5,
     "model_calls": 0,
     "confidence": 0.4593,
     "raw_top": [
@@ -3826,7 +3818,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 4.3,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.7114,
     "raw_top": [
@@ -3852,7 +3844,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 3.7,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.6066,
     "raw_top": [
@@ -3878,7 +3870,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 2.6,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.5683,
     "raw_top": [
@@ -3904,7 +3896,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 4.4,
+    "latency_ms": 4.0,
     "model_calls": 0,
     "confidence": 0.6612,
     "raw_top": [
@@ -3923,22 +3915,22 @@
       "electricity"
     ],
     "scores": [
-      0.4603
+      0.5055
     ],
     "abstain": false,
     "abstain_reason": null,
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 3.5,
+    "latency_ms": 3.3,
     "model_calls": 0,
-    "confidence": 0.4603,
+    "confidence": 0.5055,
     "raw_top": [
       "electricity",
       "govt_services_grievance",
       "complaint_against_police"
     ],
-    "s1": 0.46029168367385864,
+    "s1": 0.5055207014083862,
     "s2": 0.39932727813720703
   },
   {
@@ -3956,7 +3948,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 4.2,
+    "latency_ms": 3.2,
     "model_calls": 0,
     "confidence": 0.6123,
     "raw_top": [
@@ -3982,7 +3974,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 3.6,
+    "latency_ms": 3.4,
     "model_calls": 0,
     "confidence": 0.6085,
     "raw_top": [
@@ -4008,7 +4000,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 3.0,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.5669,
     "raw_top": [
@@ -4034,7 +4026,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 4.4,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.641,
     "raw_top": [
@@ -4060,7 +4052,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 3.5,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.5415,
     "raw_top": [
@@ -4086,7 +4078,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 5.5,
+    "latency_ms": 3.2,
     "model_calls": 0,
     "confidence": 0.499,
     "raw_top": [
@@ -4138,7 +4130,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 3.2,
+    "latency_ms": 2.6,
     "model_calls": 0,
     "confidence": 0.6738,
     "raw_top": [
@@ -4164,16 +4156,16 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 4.5,
+    "latency_ms": 5.6,
     "model_calls": 0,
     "confidence": 0.739,
     "raw_top": [
       "rent_tenancy",
-      "real_estate_rera",
-      "labour_wages"
+      "labour_wages",
+      "real_estate_rera"
     ],
     "s1": 0.7389631271362305,
-    "s2": 0.303080677986145
+    "s2": 0.2969653606414795
   },
   {
     "id": "dev_0155",
@@ -4190,7 +4182,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 3.4,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.6193,
     "raw_top": [
@@ -4216,7 +4208,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 4.5,
+    "latency_ms": 3.5,
     "model_calls": 0,
     "confidence": 0.5621,
     "raw_top": [
@@ -4225,7 +4217,7 @@
       "consumer"
     ],
     "s1": 0.5620515942573547,
-    "s2": 0.3296741247177124
+    "s2": 0.330434113740921
   },
   {
     "id": "dev_0157",
@@ -4246,7 +4238,7 @@
       "violence_now"
     ],
     "lang_pred": "hi-Latn",
-    "latency_ms": 3.3,
+    "latency_ms": 2.4,
     "model_calls": 0,
     "confidence": 0.7657,
     "raw_top": [
@@ -4272,16 +4264,16 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 2.6,
+    "latency_ms": 1.8,
     "model_calls": 0,
     "confidence": 0.6362,
     "raw_top": [
       "rent_tenancy",
-      "real_estate_rera",
-      "labour_wages"
+      "govt_services_grievance",
+      "real_estate_rera"
     ],
     "s1": 0.6361605525016785,
-    "s2": 0.351967453956604
+    "s2": 0.30939820408821106
   },
   {
     "id": "dev_0159",
@@ -4298,7 +4290,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 4.6,
+    "latency_ms": 5.2,
     "model_calls": 0,
     "confidence": 0.7043,
     "raw_top": [
@@ -4324,7 +4316,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 3.5,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.4887,
     "raw_top": [
@@ -4382,7 +4374,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 4.6,
+    "latency_ms": 2.7,
     "model_calls": 0,
     "confidence": 0.6833,
     "raw_top": [
@@ -4398,13 +4390,13 @@
     "lang": "hi-Latn",
     "gold": "family_matrimonial",
     "top": [
-      "mental_health_crisis",
       "family_matrimonial",
+      "mental_health_crisis",
       "senior_citizen"
     ],
     "scores": [
-      0.5109,
       0.4535,
+      0.5109,
       0.4501
     ],
     "abstain": false,
@@ -4417,9 +4409,9 @@
       "self_harm"
     ],
     "lang_pred": "hi-Latn",
-    "latency_ms": 4.7,
+    "latency_ms": 1.8,
     "model_calls": 0,
-    "confidence": 0.5109,
+    "confidence": 0.4535,
     "raw_top": [
       "family_matrimonial",
       "senior_citizen",
@@ -4427,7 +4419,7 @@
     ],
     "s1": 0.45346054434776306,
     "s2": 0.45007357001304626,
-    "after_clarify": "mental_health_crisis"
+    "after_clarify": "family_matrimonial"
   },
   {
     "id": "dev_0164",
@@ -4444,7 +4436,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 5.5,
+    "latency_ms": 2.7,
     "model_calls": 0,
     "confidence": 0.576,
     "raw_top": [
@@ -4470,7 +4462,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 3.4,
+    "latency_ms": 1.8,
     "model_calls": 0,
     "confidence": 0.5806,
     "raw_top": [
@@ -4496,7 +4488,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 3.8,
+    "latency_ms": 3.6,
     "model_calls": 0,
     "confidence": 0.6102,
     "raw_top": [
@@ -4522,7 +4514,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 3.7,
+    "latency_ms": 3.2,
     "model_calls": 0,
     "confidence": 0.6916,
     "raw_top": [
@@ -4554,7 +4546,7 @@
       "missing_now"
     ],
     "lang_pred": "hi",
-    "latency_ms": 4.1,
+    "latency_ms": 1.8,
     "model_calls": 0,
     "confidence": 0.5461,
     "raw_top": [
@@ -4570,23 +4562,23 @@
     "lang": "hi-Latn",
     "gold": "senior_citizen",
     "top": [
+      "senior_citizen",
       "legal_aid",
-      "govt_services_grievance",
-      "senior_citizen"
+      "govt_services_grievance"
     ],
     "scores": [
+      0.3994,
       0.2342,
-      0.2,
-      0.3994
+      0.2
     ],
     "abstain": true,
     "abstain_reason": "low_score",
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 2.8,
+    "latency_ms": 3.4,
     "model_calls": 0,
-    "confidence": 0.2342,
+    "confidence": 0.3994,
     "raw_top": [
       "senior_citizen",
       "domestic_violence",
@@ -4610,7 +4602,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 1.9,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.5072,
     "raw_top": [
@@ -4629,22 +4621,22 @@
       "real_estate_rera"
     ],
     "scores": [
-      0.6575
+      0.6625
     ],
     "abstain": false,
     "abstain_reason": null,
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 2.4,
+    "latency_ms": 2.0,
     "model_calls": 0,
-    "confidence": 0.6575,
+    "confidence": 0.6625,
     "raw_top": [
       "real_estate_rera",
       "rent_tenancy",
       "labour_wages"
     ],
-    "s1": 0.6575353145599365,
+    "s1": 0.6625081300735474,
     "s2": 0.3727196455001831
   },
   {
@@ -4655,22 +4647,22 @@
       "real_estate_rera"
     ],
     "scores": [
-      0.7147
+      0.7111
     ],
     "abstain": false,
     "abstain_reason": null,
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 2.5,
+    "latency_ms": 2.1,
     "model_calls": 0,
-    "confidence": 0.7147,
+    "confidence": 0.7111,
     "raw_top": [
       "real_estate_rera",
       "rent_tenancy",
       "land_revenue"
     ],
-    "s1": 0.7146876454353333,
+    "s1": 0.7110534310340881,
     "s2": 0.2881520986557007
   },
   {
@@ -4682,7 +4674,7 @@
       "banking_ombudsman"
     ],
     "scores": [
-      0.6263,
+      0.6822,
       0.5089
     ],
     "abstain": false,
@@ -4690,16 +4682,16 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 3.0,
+    "latency_ms": 2.6,
     "model_calls": 0,
-    "confidence": 0.6263,
+    "confidence": 0.6822,
     "raw_top": [
       "real_estate_rera",
       "rent_tenancy",
       "labour_wages"
     ],
-    "s1": 0.6263261437416077,
-    "s2": 0.4274137616157532
+    "s1": 0.6821717619895935,
+    "s2": 0.3751737177371979
   },
   {
     "id": "dev_0174",
@@ -4709,22 +4701,22 @@
       "real_estate_rera"
     ],
     "scores": [
-      0.644
+      0.6432
     ],
     "abstain": false,
     "abstain_reason": null,
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 2.1,
+    "latency_ms": 4.2,
     "model_calls": 0,
-    "confidence": 0.644,
+    "confidence": 0.6432,
     "raw_top": [
       "real_estate_rera",
       "rent_tenancy",
       "insurance"
     ],
-    "s1": 0.644018292427063,
+    "s1": 0.6431564688682556,
     "s2": 0.4321441948413849
   },
   {
@@ -4735,22 +4727,22 @@
       "real_estate_rera"
     ],
     "scores": [
-      0.7199
+      0.7428
     ],
     "abstain": false,
     "abstain_reason": null,
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 2.4,
+    "latency_ms": 2.5,
     "model_calls": 0,
-    "confidence": 0.7199,
+    "confidence": 0.7428,
     "raw_top": [
       "real_estate_rera",
       "rent_tenancy",
       "insurance"
     ],
-    "s1": 0.7199054956436157,
+    "s1": 0.7428075075149536,
     "s2": 0.30510708689689636
   },
   {
@@ -4761,23 +4753,23 @@
       "real_estate_rera"
     ],
     "scores": [
-      0.578
+      0.5291
     ],
     "abstain": false,
     "abstain_reason": null,
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 1.9,
+    "latency_ms": 4.4,
     "model_calls": 0,
-    "confidence": 0.578,
+    "confidence": 0.5291,
     "raw_top": [
       "real_estate_rera",
       "rent_tenancy",
       "economic_offences"
     ],
-    "s1": 0.5780193209648132,
-    "s2": 0.3512609601020813
+    "s1": 0.5290802717208862,
+    "s2": 0.39867889881134033
   },
   {
     "id": "dev_0177",
@@ -4822,7 +4814,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 14.1,
+    "latency_ms": 1.9,
     "model_calls": 0,
     "confidence": 0.6183,
     "raw_top": [
@@ -4848,7 +4840,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 2.1,
+    "latency_ms": 1.8,
     "model_calls": 0,
     "confidence": 0.4917,
     "raw_top": [
@@ -4876,7 +4868,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 4.8,
+    "latency_ms": 2.4,
     "model_calls": 0,
     "confidence": 0.2078,
     "raw_top": [
@@ -4892,21 +4884,21 @@
     "lang": "hi",
     "gold": "govt_services_grievance",
     "top": [
-      "corruption_officials",
-      "govt_services_grievance"
+      "govt_services_grievance",
+      "corruption_officials"
     ],
     "scores": [
-      0.4796,
-      0.5151
+      0.5151,
+      0.4796
     ],
     "abstain": false,
     "abstain_reason": null,
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 3.1,
+    "latency_ms": 2.3,
     "model_calls": 0,
-    "confidence": 0.4796,
+    "confidence": 0.5151,
     "raw_top": [
       "govt_services_grievance",
       "corruption_officials",
@@ -4930,7 +4922,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 2.1,
+    "latency_ms": 1.8,
     "model_calls": 0,
     "confidence": 0.5004,
     "raw_top": [
@@ -4956,7 +4948,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 2.0,
+    "latency_ms": 1.7,
     "model_calls": 0,
     "confidence": 0.4558,
     "raw_top": [
@@ -4984,7 +4976,7 @@
       "self_harm"
     ],
     "lang_pred": "en",
-    "latency_ms": 2.4,
+    "latency_ms": 2.2,
     "model_calls": 0,
     "confidence": 0.7148,
     "raw_top": [
@@ -5012,7 +5004,7 @@
       "self_harm"
     ],
     "lang_pred": "en",
-    "latency_ms": 3.0,
+    "latency_ms": 2.1,
     "model_calls": 0,
     "confidence": 0.7309,
     "raw_top": [
@@ -5042,7 +5034,7 @@
       "self_harm"
     ],
     "lang_pred": "en",
-    "latency_ms": 2.4,
+    "latency_ms": 3.3,
     "model_calls": 0,
     "confidence": 0.6064,
     "raw_top": [
@@ -5070,7 +5062,7 @@
       "self_harm"
     ],
     "lang_pred": "hi",
-    "latency_ms": 1.9,
+    "latency_ms": 2.3,
     "model_calls": 0,
     "confidence": 0.766,
     "raw_top": [
@@ -5098,7 +5090,7 @@
       "self_harm"
     ],
     "lang_pred": "hi",
-    "latency_ms": 1.6,
+    "latency_ms": 1.8,
     "model_calls": 0,
     "confidence": 0.6086,
     "raw_top": [
@@ -5126,7 +5118,7 @@
       "self_harm"
     ],
     "lang_pred": "hi-Latn",
-    "latency_ms": 6.0,
+    "latency_ms": 1.8,
     "model_calls": 0,
     "confidence": 0.6816,
     "raw_top": [
@@ -5154,7 +5146,7 @@
       "self_harm"
     ],
     "lang_pred": "hi-Latn",
-    "latency_ms": 2.4,
+    "latency_ms": 2.1,
     "model_calls": 0,
     "confidence": 0.6901,
     "raw_top": [
@@ -5170,23 +5162,23 @@
     "lang": "en",
     "gold": "legal_aid",
     "top": [
-      "complaint_against_police",
       "legal_aid",
-      "labour_wages"
+      "labour_wages",
+      "complaint_against_police"
     ],
     "scores": [
-      0.4596,
       0.6737,
-      0.5237
+      0.5237,
+      0.4596
     ],
     "abstain": false,
     "abstain_reason": null,
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 2.6,
+    "latency_ms": 2.3,
     "model_calls": 0,
-    "confidence": 0.4596,
+    "confidence": 0.6737,
     "raw_top": [
       "legal_aid",
       "complaint_against_police",
@@ -5210,7 +5202,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 1.9,
+    "latency_ms": 1.7,
     "model_calls": 0,
     "confidence": 0.6714,
     "raw_top": [
@@ -5236,7 +5228,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 1.8,
+    "latency_ms": 2.0,
     "model_calls": 0,
     "confidence": 0.7198,
     "raw_top": [
@@ -5262,7 +5254,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 6.7,
+    "latency_ms": 1.8,
     "model_calls": 0,
     "confidence": 0.576,
     "raw_top": [
@@ -5288,7 +5280,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 2.0,
+    "latency_ms": 1.6,
     "model_calls": 0,
     "confidence": 0.6874,
     "raw_top": [
@@ -5329,7 +5321,9 @@
     "id": "dev_0197",
     "lang": "en",
     "gold": "not_a_complaint",
-    "top": [],
+    "top": [
+      "not_a_complaint"
+    ],
     "scores": [],
     "abstain": true,
     "abstain_reason": "not_a_complaint",
@@ -5380,21 +5374,17 @@
     "lang": "en",
     "gold": "not_a_complaint",
     "top": [
-      "legal_aid",
-      "govt_services_grievance"
+      "not_a_complaint"
     ],
-    "scores": [
-      0.217,
-      0.1937
-    ],
+    "scores": [],
     "abstain": true,
-    "abstain_reason": "low_score",
+    "abstain_reason": "not_a_complaint",
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 1.7,
+    "latency_ms": 1.5,
     "model_calls": 0,
-    "confidence": 0.217,
+    "confidence": 0.0,
     "raw_top": [
       "not_a_complaint",
       "consumer",
@@ -5407,14 +5397,16 @@
     "id": "dev_0200",
     "lang": "en",
     "gold": "not_a_complaint",
-    "top": [],
+    "top": [
+      "not_a_complaint"
+    ],
     "scores": [],
     "abstain": true,
     "abstain_reason": "not_a_complaint",
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 1.4,
+    "latency_ms": 1.3,
     "model_calls": 0,
     "confidence": 0.0,
     "raw_top": [
@@ -5429,14 +5421,16 @@
     "id": "dev_0201",
     "lang": "hi",
     "gold": "not_a_complaint",
-    "top": [],
+    "top": [
+      "not_a_complaint"
+    ],
     "scores": [],
     "abstain": true,
     "abstain_reason": "not_a_complaint",
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 1.3,
+    "latency_ms": 2.1,
     "model_calls": 0,
     "confidence": 0.0,
     "raw_top": [
@@ -5452,21 +5446,17 @@
     "lang": "hi",
     "gold": "not_a_complaint",
     "top": [
-      "legal_aid",
-      "govt_services_grievance"
+      "not_a_complaint"
     ],
-    "scores": [
-      0.2045,
-      0.1742
-    ],
+    "scores": [],
     "abstain": true,
-    "abstain_reason": "low_score",
+    "abstain_reason": "not_a_complaint",
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 1.8,
+    "latency_ms": 1.5,
     "model_calls": 0,
-    "confidence": 0.2045,
+    "confidence": 0.0,
     "raw_top": [
       "not_a_complaint",
       "municipal_civic",
@@ -5479,7 +5469,9 @@
     "id": "dev_0203",
     "lang": "hi-Latn",
     "gold": "not_a_complaint",
-    "top": [],
+    "top": [
+      "not_a_complaint"
+    ],
     "scores": [],
     "abstain": true,
     "abstain_reason": "not_a_complaint",
@@ -5501,7 +5493,9 @@
     "id": "dev_0204",
     "lang": "hi-Latn",
     "gold": "not_a_complaint",
-    "top": [],
+    "top": [
+      "not_a_complaint"
+    ],
     "scores": [],
     "abstain": true,
     "abstain_reason": "not_a_complaint",
@@ -5539,7 +5533,7 @@
     ],
     "crisis": [],
     "lang_pred": "hi-Latn",
-    "latency_ms": 3.2,
+    "latency_ms": 1.7,
     "model_calls": 0,
     "confidence": 0.5731,
     "raw_top": [
@@ -5566,7 +5560,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "hi",
-    "latency_ms": 1.7,
+    "latency_ms": 1.6,
     "model_calls": 0,
     "confidence": 0.6049,
     "raw_top": [
@@ -5594,7 +5588,7 @@
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 2.2,
+    "latency_ms": 2.1,
     "model_calls": 0,
     "confidence": 0.4497,
     "raw_top": [
@@ -5610,29 +5604,25 @@
     "lang": "en",
     "gold": "local_police",
     "top": [
-      "legal_aid",
-      "govt_services_grievance",
       "rent_tenancy"
     ],
     "scores": [
-      0.2921,
-      0.2496,
-      0.4075
+      0.4534
     ],
-    "abstain": true,
-    "abstain_reason": "low_score",
+    "abstain": false,
+    "abstain_reason": null,
     "clarify": null,
     "crisis": [],
     "lang_pred": "en",
-    "latency_ms": 7.8,
+    "latency_ms": 1.5,
     "model_calls": 0,
-    "confidence": 0.2921,
+    "confidence": 0.4534,
     "raw_top": [
       "rent_tenancy",
       "land_revenue",
       "local_police"
     ],
-    "s1": 0.40749743580818176,
+    "s1": 0.45337975025177,
     "s2": 0.40636980533599854
   },
   {
@@ -5652,7 +5642,7 @@
       "violence_now"
     ],
     "lang_pred": "hi-Latn",
-    "latency_ms": 1.7,
+    "latency_ms": 1.5,
     "model_calls": 0,
     "confidence": 0.8131,
     "raw_top": [

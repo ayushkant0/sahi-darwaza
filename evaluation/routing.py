@@ -33,6 +33,8 @@ def predict(eng, items: list[dict], *, use_hint: bool = False, simulate_clarify:
         res, vec = eng.analyze_with_vector(AnalyzeRequest(text=it["text"][:5000], lang_hint=_lang_hint(it, use_hint)))
         lat = (time.perf_counter() - t0) * 1000
         doors = [d.door_id for d in res.doors]
+        if res.abstain and res.abstain_reason == "not_a_complaint" and not doors:
+            doors = ["not_a_complaint"]   # the product says "this is not a complaint"
         p = {
             "top": doors, "scores": [round(float(d.score), 4) for d in res.doors],
             "abstain": bool(res.abstain), "abstain_reason": res.abstain_reason,
