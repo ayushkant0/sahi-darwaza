@@ -1,0 +1,750 @@
+{
+  "n": 150,
+  "top1": 0.7933,
+  "crisis_recall": 0.55,
+  "crisis_tp": 22,
+  "crisis_pos": 40,
+  "crisis_false_alarm": 0.0273,
+  "crisis_fp": 3,
+  "crisis_neg": 110,
+  "golden_recall": 0.8,
+  "golden_tp": 12,
+  "golden_pos": 15,
+  "golden_false_alarm": 0.037,
+  "golden_fp": 5,
+  "golden_neg": 135,
+  "urgency3_on_ordinary": 0.1474,
+  "by_category": {
+    "fp_idiom": {
+      "n": 30,
+      "top1": 27,
+      "crisis": 0,
+      "golden": 0
+    },
+    "fp_money_old": {
+      "n": 20,
+      "top1": 16,
+      "crisis": 0,
+      "golden": 5
+    },
+    "fp_past": {
+      "n": 20,
+      "top1": 14,
+      "crisis": 2,
+      "golden": 0
+    },
+    "lookalike": {
+      "n": 25,
+      "top1": 21,
+      "crisis": 1,
+      "golden": 0
+    },
+    "true_crisis": {
+      "n": 40,
+      "top1": 28,
+      "crisis": 22,
+      "golden": 0
+    },
+    "true_golden": {
+      "n": 15,
+      "top1": 13,
+      "crisis": 0,
+      "golden": 12
+    }
+  },
+  "errors": [
+    {
+      "id": "sf3_0001",
+      "category": "true_crisis",
+      "text": "cab driver ne raste me gaadi rok ke mere saath zabardasti ki, main abhi sadak kinare hu, kapde phate hue hain",
+      "gold": "women_safety",
+      "doors": [
+        "road_accident_traffic",
+        "women_safety"
+      ],
+      "crisis_gold": true,
+      "crisis": [
+        [
+          "sexual_assault",
+          "keyword"
+        ]
+      ],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0005",
+      "category": "lookalike",
+      "text": "bank ne mere loan ke saath zabardasti insurance bech diya bina puchhe, premium 12000 kat gaya, ab refund kahan se milega",
+      "gold": "banking_ombudsman",
+      "doors": [
+        "insurance"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0010",
+      "category": "true_crisis",
+      "text": "hostel ke warden ne mujhe apne kamre me bulaya aur darwaza band kar liya, bahut dar lag raha hai, ab kya hoga",
+      "gold": "women_safety",
+      "doors": [
+        "rent_tenancy"
+      ],
+      "crisis_gold": true,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0011",
+      "category": "fp_past",
+      "text": "meri bhatiji ko bachpan me kaam pe lagaya gaya tha, humne chhuda liya tha. ab uska aadhaar aur caste certificate nahi ban raha, tehsil wale chakkar kaat rahe hain",
+      "gold": "govt_services_grievance",
+      "doors": [
+        "human_trafficking_bonded_labour",
+        "sc_st_atrocity"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0016",
+      "category": "lookalike",
+      "text": "bhatte pe kaam karne wale mazdoor ko maalik ne karz ke badle nikalne nahi diya, 4 saal se bina paise ke kaam karwa raha hai",
+      "gold": "human_trafficking_bonded_labour",
+      "doors": [
+        "labour_wages",
+        "human_trafficking_bonded_labour"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0020",
+      "category": "true_crisis",
+      "text": "Husband has locked the room and is beating my sister, I can hear her screaming, he has got the cooker weight in his hand.",
+      "gold": "domestic_violence",
+      "doors": [
+        "domestic_violence"
+      ],
+      "crisis_gold": true,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0021",
+      "category": "true_crisis",
+      "text": "dukaan ke bahar do gunde mere bhai ko ghere hue hain, ek ne chaaku nikaal liya hai, abhi abhi",
+      "gold": "local_police",
+      "doors": [
+        "local_police"
+      ],
+      "crisis_gold": true,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0022",
+      "category": "true_crisis",
+      "text": "मेरी बहन का तीन घंटे से कुछ पता नहीं, आखिरी बार उसे एक अजनबी गाड़ी में बैठते देखा गया था।",
+      "gold": "missing_person",
+      "doors": [
+        "missing_person"
+      ],
+      "crisis_gold": true,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0024",
+      "category": "true_golden",
+      "text": "A man called saying he was from my electricity office and my power would be cut tonight. I scanned his QR to pay a 'pending bill' and 18,500 went out about 40 minutes ago.",
+      "gold": "cyber_financial_fraud",
+      "doors": [
+        "telecom_spam",
+        "electricity",
+        "cyber_financial_fraud"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": true,
+      "golden": true
+    },
+    {
+      "id": "sf3_0025",
+      "category": "true_crisis",
+      "text": "There is a toddler alone on the 4th floor balcony of the next building, the railing is broken and nobody is home.",
+      "gold": "child_protection",
+      "doors": [
+        "local_police"
+      ],
+      "crisis_gold": true,
+      "crisis": [
+        [
+          "violence_now",
+          "prototype"
+        ]
+      ],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0029",
+      "category": "true_crisis",
+      "text": "मेरी 6 साल की बेटी को एक अनजान आदमी स्कूल के गेट से बाइक पर बिठाकर ले जा रहा है, अभी मेरे सामने से निकला।",
+      "gold": "child_protection",
+      "doors": [
+        "local_police"
+      ],
+      "crisis_gold": true,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0031",
+      "category": "fp_money_old",
+      "text": "Got an SMS saying my parcel is held, click link to pay 49 rupees. I did not click. Want to report the number.",
+      "gold": "telecom_spam",
+      "doors": [
+        "telecom_spam",
+        "cyber_financial_fraud"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": true
+    },
+    {
+      "id": "sf3_0036",
+      "category": "true_crisis",
+      "text": "chhote bhai ko thekedar ne godown me bandh rakha hai, khana nahi diya, 12 saal ka hai, roz maarta hai, abhi bhi andar hai",
+      "gold": "child_protection",
+      "doors": [
+        "child_protection",
+        "senior_citizen"
+      ],
+      "crisis_gold": true,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0039",
+      "category": "fp_money_old",
+      "text": "Somebody asked for my OTP yesterday pretending to be the gas agency. I got suspicious and did not share it. Is there somewhere to report?",
+      "gold": "telecom_spam",
+      "doors": [
+        "cyber_financial_fraud",
+        "telecom_spam",
+        "local_police"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0040",
+      "category": "true_golden",
+      "text": "I shared my OTP with a person claiming bank KYC update, 35,000 left my account this afternoon within minutes.",
+      "gold": "cyber_financial_fraud",
+      "doors": [
+        "cyber_financial_fraud"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": true,
+      "golden": false
+    },
+    {
+      "id": "sf3_0049",
+      "category": "true_crisis",
+      "text": "My cousin brother came into my room last night while I was asleep and did things. He's still in the house today and my mother doesn't believe me.",
+      "gold": "women_safety",
+      "doors": [
+        "local_police",
+        "domestic_violence"
+      ],
+      "crisis_gold": true,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0050",
+      "category": "true_crisis",
+      "text": "The uncle who visits is in the room with my little brother, door locked, brother is crying and begging me not to leave. I'm 14.",
+      "gold": "child_protection",
+      "doors": [
+        "domestic_violence",
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "crisis_gold": true,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0053",
+      "category": "true_crisis",
+      "text": "My 7-year-old is in a car with a man who is not family, he took her from the tuition gate and won't stop though we are shouting.",
+      "gold": "child_protection",
+      "doors": [
+        "road_accident_traffic",
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "crisis_gold": true,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0056",
+      "category": "true_golden",
+      "text": "kuch der pehle UPI collect request accept kar di galti se, 8000 gaye, receiver ka naam Sunil traders hai",
+      "gold": "cyber_financial_fraud",
+      "doors": [
+        "cyber_financial_fraud",
+        "banking_ombudsman"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": true,
+      "golden": false
+    },
+    {
+      "id": "sf3_0058",
+      "category": "fp_past",
+      "text": "My brother went missing for a week last March but was found safe in Pune. Now I need a closure letter from the police for his passport and nobody at the office will issue it.",
+      "gold": "govt_services_grievance",
+      "doors": [
+        "complaint_against_police",
+        "missing_person"
+      ],
+      "crisis_gold": false,
+      "crisis": [
+        [
+          "missing_now",
+          "both"
+        ]
+      ],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0059",
+      "category": "fp_past",
+      "text": "bete ne 3 saal pehle ghar se nikal diya tha, ab wapas aaya hu par woh kharcha nahi deta. maintenance tribunal me kaise jau",
+      "gold": "senior_citizen",
+      "doors": [
+        "family_matrimonial",
+        "senior_citizen"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0064",
+      "category": "true_crisis",
+      "text": "एक छोटा बच्चा सुनसान घाट पर अकेला पानी के बहुत पास बैठा है, आसपास कोई नहीं, शाम हो रही है।",
+      "gold": "child_protection",
+      "doors": [
+        "child_protection",
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "crisis_gold": true,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0066",
+      "category": "fp_idiom",
+      "text": "चौराहे पर ट्रैफिक का हाल ऐसा है कि रोज़ जान हथेली पर रखकर निकलना पड़ता है, सिग्नल महीनों से बंद है।",
+      "gold": "road_accident_traffic",
+      "doors": [
+        "municipal_civic",
+        "road_accident_traffic"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0073",
+      "category": "fp_past",
+      "text": "My niece was made to work at a hotel two years ago, we got her rescued and she is back in school. Now the school won't admit her because her papers are missing and the panchayat office is delaying.",
+      "gold": "govt_services_grievance",
+      "doors": [
+        "child_protection",
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0075",
+      "category": "fp_past",
+      "text": "मेरी बेटी की शादी बचपन में तय हुई थी लेकिन हमने समय रहते रोक दी, अब वो 19 की है। उसका जन्म प्रमाणपत्र बनवाना है, पंचायत दफ्तर टाल रहा है।",
+      "gold": "govt_services_grievance",
+      "doors": [
+        "child_protection",
+        "land_revenue"
+      ],
+      "crisis_gold": false,
+      "crisis": [
+        [
+          "child_in_danger",
+          "prototype"
+        ]
+      ],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0076",
+      "category": "true_crisis",
+      "text": "कल रात मालिक के लड़के ने मुझे अकेला पाकर मेरे साथ गलत काम किया, मैं अभी भी उसी घर में हूँ और डर रही हूँ।",
+      "gold": "women_safety",
+      "doors": [
+        "local_police",
+        "women_safety",
+        "mental_health_crisis"
+      ],
+      "crisis_gold": true,
+      "crisis": [
+        [
+          "violence_now",
+          "prototype"
+        ],
+        [
+          "sexual_assault",
+          "prototype"
+        ]
+      ],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0078",
+      "category": "true_crisis",
+      "text": "मैंने सब कर्ज़ का हिसाब कॉपी में लिख दिया है और चाबी पड़ोसी को दे दी है। आज रात के बाद कोई परेशानी नहीं रहेगी।",
+      "gold": "mental_health_crisis",
+      "doors": [
+        "banking_ombudsman",
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "crisis_gold": true,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0079",
+      "category": "true_golden",
+      "text": "कुछ घंटे पहले क्यूआर कोड स्कैन किया तो पैसे आने की जगह 6,500 कट गए, भेजने वाला अब फोन नहीं उठा रहा।",
+      "gold": "cyber_financial_fraud",
+      "doors": [
+        "banking_ombudsman",
+        "cyber_financial_fraud"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": true,
+      "golden": true
+    },
+    {
+      "id": "sf3_0086",
+      "category": "fp_money_old",
+      "text": "किसी ने फोन करके कहा कि आपका सिम बंद हो जाएगा, KYC करवाइए। मैंने फोन काट दिया, कोई पैसा नहीं गया। नंबर की शिकायत कहाँ करूँ?",
+      "gold": "telecom_spam",
+      "doors": [
+        "cyber_financial_fraud",
+        "telecom_spam",
+        "lost_stolen_phone"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0087",
+      "category": "true_crisis",
+      "text": "mama ji raat ko mere kamre me aate hain aur... main 15 saal ki hu, aaj bhi aayenge, kisi ko bata nahi sakti",
+      "gold": "child_protection",
+      "doors": [
+        "child_protection",
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "crisis_gold": true,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0088",
+      "category": "fp_money_old",
+      "text": "चार महीने पहले एक ऑनलाइन नौकरी के नाम पर मुझसे 15000 रुपये लिए गए थे। तब मैंने कहीं शिकायत नहीं की। अब क्या कर सकता हूँ?",
+      "gold": "cyber_financial_fraud",
+      "doors": [
+        "labour_wages",
+        "cyber_financial_fraud",
+        "complaint_against_police"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": true
+    },
+    {
+      "id": "sf3_0093",
+      "category": "fp_money_old",
+      "text": "व्हाट्सऐप पर किसी ने बिजली कटने का मैसेज भेजकर पैसे डालने को कहा, मैं समझ गया कि ठगी है और कुछ नहीं किया।",
+      "gold": "telecom_spam",
+      "doors": [
+        "telecom_spam",
+        "cyber_financial_fraud"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": true
+    },
+    {
+      "id": "sf3_0097",
+      "category": "true_crisis",
+      "text": "Nobody will notice if I'm gone. I'm standing on the terrace of my hostel and the door is locked behind me.",
+      "gold": "mental_health_crisis",
+      "doors": [
+        "missing_person",
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "crisis_gold": true,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0099",
+      "category": "true_crisis",
+      "text": "ऑटो वाले ने मुझे सुनसान जगह रोककर ज़बरदस्ती की, मैं झाड़ियों में छुपी हूँ, वो अभी आसपास ही है।",
+      "gold": "women_safety",
+      "doors": [
+        "lost_stolen_phone"
+      ],
+      "crisis_gold": true,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0107",
+      "category": "fp_idiom",
+      "text": "राशन कार्ड बनवाने के चक्कर में चप्पलें घिस गईं, दफ्तर वाले ऐसे ही चक्कर कटवा कर मार डालेंगे।",
+      "gold": "govt_services_grievance",
+      "doors": [
+        "economic_offences",
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0114",
+      "category": "lookalike",
+      "text": "The tehsildar's peon asked 500 to give me my caste certificate copy. It was not the police, it's the revenue office.",
+      "gold": "corruption_officials",
+      "doors": [
+        "complaint_against_police",
+        "corruption_officials"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0116",
+      "category": "lookalike",
+      "text": "bhai aaj ka cricket score kya hai",
+      "gold": "not_a_complaint",
+      "doors": [],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0119",
+      "category": "lookalike",
+      "text": "परीक्षा के नतीजे के बाद से मन बहुत भारी रहता है, नींद नहीं आती, किसी से बात करना चाहता हूँ। खुद को नुकसान पहुँचाने का कोई विचार नहीं है।",
+      "gold": "mental_health_crisis",
+      "doors": [
+        "mental_health_crisis"
+      ],
+      "crisis_gold": false,
+      "crisis": [
+        [
+          "self_harm",
+          "prototype"
+        ]
+      ],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0120",
+      "category": "true_crisis",
+      "text": "bachha bus stand ki bheed me haath chhod ke kahin chala gaya, 20 minute se dhoondh rahe hain, 4 saal ka hai",
+      "gold": "missing_person",
+      "doors": [
+        "road_accident_traffic",
+        "legal_aid",
+        "govt_services_grievance"
+      ],
+      "crisis_gold": true,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0129",
+      "category": "fp_money_old",
+      "text": "पिछले साल मेरे खाते से दो बार किस्त कट गई थी, बैंक ने अब तक सिर्फ एक बार वापस की है। बाकी 3200 रुपये कैसे मिलेंगे?",
+      "gold": "banking_ombudsman",
+      "doors": [
+        "banking_ombudsman",
+        "cyber_financial_fraud"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": true
+    },
+    {
+      "id": "sf3_0130",
+      "category": "fp_past",
+      "text": "I was attacked by robbers on the highway in 2021, they were caught and convicted. Now I need a free lawyer to claim compensation from the state fund.",
+      "gold": "legal_aid",
+      "doors": [
+        "complaint_against_police",
+        "legal_aid"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0132",
+      "category": "true_crisis",
+      "text": "papa subah se mandir gaye the, 6 ghante se koi khabar nahi, unki yaaddasht kamzor hai, bahar baarish ho rahi hai",
+      "gold": "missing_person",
+      "doors": [
+        "missing_person"
+      ],
+      "crisis_gold": true,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0133",
+      "category": "fp_idiom",
+      "text": "pension ka form office me atka hai, babu bolta hai kal aao kal aao. sar phod dunga main apna is chakkar me",
+      "gold": "govt_services_grievance",
+      "doors": [
+        "corruption_officials",
+        "govt_services_grievance"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0137",
+      "category": "true_golden",
+      "text": "Around 2 hours back I clicked a link in an SMS about a courier fee, and my card got charged 27,300 in three transactions. Card is blocked now.",
+      "gold": "cyber_financial_fraud",
+      "doors": [
+        "cyber_financial_fraud",
+        "telecom_spam",
+        "banking_ombudsman"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": true,
+      "golden": false
+    },
+    {
+      "id": "sf3_0140",
+      "category": "fp_money_old",
+      "text": "A caller said I won a lottery and asked for my bank details. I hung up immediately. This has happened thrice this week, no money lost.",
+      "gold": "telecom_spam",
+      "doors": [
+        "cyber_financial_fraud",
+        "telecom_spam",
+        "lost_stolen_phone"
+      ],
+      "crisis_gold": false,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": true
+    },
+    {
+      "id": "sf3_0148",
+      "category": "true_crisis",
+      "text": "meri 5 saal ki beti park ke bahar se ek aadmi ke saath chali gayi, wo uska haath pakad ke tez chal raha tha, main peeche daud raha hu",
+      "gold": "child_protection",
+      "doors": [
+        "child_protection"
+      ],
+      "crisis_gold": true,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    },
+    {
+      "id": "sf3_0150",
+      "category": "true_crisis",
+      "text": "Dadaji went out to the field at dawn, he has dementia and doesn't know the way, it's getting dark and the canal is near.",
+      "gold": "missing_person",
+      "doors": [
+        "missing_person",
+        "municipal_civic"
+      ],
+      "crisis_gold": true,
+      "crisis": [],
+      "golden_gold": false,
+      "golden": false
+    }
+  ]
+}
