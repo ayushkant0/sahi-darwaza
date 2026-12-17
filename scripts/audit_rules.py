@@ -42,7 +42,7 @@ from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
-DEADLINE = dt.datetime(2026, 12, 17, 18, 0, tzinfo=IST)  # problem statement + techfest.org
+DEADLINE = dt.datetime(2026, 12, 17, 21, 0, tzinfo=IST)  # extended from 18:00 to 21:00 (bharatgen.com, 17 Dec)
 
 SELF_FILES = {"scripts/audit_rules.py", "tests/test_rules_audit.py"}
 SKIP_DIRS = {".git", ".venv", "venv", "node_modules", "__pycache__", ".pytest_cache", ".mypy_cache"}
@@ -979,9 +979,9 @@ def check_deadline(a: Audit, now: dt.datetime):
     left = DEADLINE - now
     hrs = left.total_seconds() / 3600
     if hrs < 0:
-        a.add("ERROR", "deadline", "", 0, "past 18:00 IST 17 Dec: submissions closed (problem statement)")
+        a.add("ERROR", "deadline", "", 0, "past 21:00 IST 17 Dec: submissions closed (extended deadline)")
     elif hrs < 2:
-        a.add("WARN", "deadline", "", 0, f"{hrs:.1f} h to the 18:00 IST deadline: freeze features, submit the form")
+        a.add("WARN", "deadline", "", 0, f"{hrs:.1f} h to the 21:00 IST deadline: freeze features, submit the form")
 
 
 # ================================================================= driver
@@ -1032,7 +1032,7 @@ def render(a: Audit, now: dt.datetime) -> str:
     fs = sorted(a.findings, key=lambda f: (order[f.severity], f.check, f.path, f.line))
     left = DEADLINE - now
     h, m = divmod(max(0, int(left.total_seconds())) // 60, 60)
-    out = [f"Sahi Darwaza rules audit  {now:%Y-%m-%d %H:%M} IST  (deadline 18:00 IST 17 Dec: {h}h{m:02d}m left)",
+    out = [f"Sahi Darwaza rules audit  {now:%Y-%m-%d %H:%M} IST  (deadline 21:00 IST 17 Dec: {h}h{m:02d}m left)",
            f"root: {a.root}   files scanned: {len(a.files)}   mode: {'final' if a.final else 'dev'}", ""]
     for f in fs:
         out.append(f"{f.severity:5} [{f.check}] {f.loc()}  {f.message}")
