@@ -1,0 +1,24 @@
+levels:
+  3:
+    prototypes:
+      en: ["life in danger right now emergency"]
+  2:
+    prototypes:
+      en: ["money lost today need help fast"]
+  1:
+    prototypes:
+      en: ["problem for many months please look into it"]
+signals:
+  weapons:
+    en: ["knife", "gun"]
+    hi: ["चाकू", "बंदूक"]
+    hi-Latn: ["chaku", "bandook"]
+  minors:
+    en: ["child", "minor"]
+    hi: ["बच्चा", "नाबालिग"]
+  ongoing:
+    en: ["right now", "still happening"]
+    hi-Latn: ["abhi"]
+  money_lost:
+    en: ["lost money", "debited"]
+    hi-Latn: ["paise kat", "paisa kat"]

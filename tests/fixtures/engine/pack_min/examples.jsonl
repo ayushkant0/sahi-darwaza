@@ -1,0 +1,30 @@
+{"id": "fx_001", "door": "local_police", "kind": "positive", "lang": "en", "text": "Someone stole my bicycle from outside my house last night, theft.", "source": "test-fixture"}
+{"id": "fx_002", "door": "local_police", "kind": "positive", "lang": "hi", "text": "मेरे घर से चोरी हो गई, किसी ने गहने चुरा लिए।", "source": "test-fixture"}
+{"id": "fx_003", "door": "local_police", "kind": "positive", "lang": "hi-Latn", "text": "padosi ne mujhe maara aur dhamki di, attack kiya", "source": "test-fixture"}
+{"id": "fx_004", "door": "local_police", "kind": "positive", "lang": "en", "text": "A gang beat me up and threatened to attack my family.", "source": "test-fixture"}
+{"id": "fx_011", "door": "cyber_financial_fraud", "kind": "positive", "lang": "en", "text": "I shared my OTP on a fake KYC link and lost money through UPI fraud.", "source": "test-fixture"}
+{"id": "fx_012", "door": "cyber_financial_fraud", "kind": "positive", "lang": "hi", "text": "फर्जी लिंक पर क्लिक किया और यूपीआई से ठगी हो गई, ओटीपी माँगा था।", "source": "test-fixture"}
+{"id": "fx_013", "door": "cyber_financial_fraud", "kind": "positive", "lang": "hi-Latn", "text": "upi scam hua, otp share kiya aur dhokha ho gaya, fraud", "source": "test-fixture"}
+{"id": "fx_014", "door": "cyber_financial_fraud", "kind": "positive", "lang": "en", "text": "Online investment scam, they took my money and blocked me, fraud.", "source": "test-fixture"}
+{"id": "fx_021", "door": "banking_ombudsman", "kind": "positive", "lang": "en", "text": "ATM did not give cash but my bank account was debited and it is not reversed.", "source": "test-fixture"}
+{"id": "fx_022", "door": "banking_ombudsman", "kind": "positive", "lang": "hi", "text": "बैंक ने गलत शुल्क काट लिया और एटीएम का पैसा वापस नहीं आया।", "source": "test-fixture"}
+{"id": "fx_023", "door": "banking_ombudsman", "kind": "positive", "lang": "hi-Latn", "text": "bank ne galat charges kaat liye, atm se paisa debited", "source": "test-fixture"}
+{"id": "fx_024", "door": "banking_ombudsman", "kind": "counter", "belongs_to": "cyber_financial_fraud", "lang": "en", "text": "Bank called me, a fraud caller took my OTP and money was debited by UPI scam.", "source": "test-fixture"}
+{"id": "fx_031", "door": "complaint_against_police", "kind": "positive", "lang": "en", "text": "Police refused to register my FIR and asked for a bribe at the thana.", "source": "test-fixture"}
+{"id": "fx_032", "door": "complaint_against_police", "kind": "positive", "lang": "hi", "text": "थाने में पुलिस ने एफआईआर लिखने से मना किया और रिश्वत माँगी।", "source": "test-fixture"}
+{"id": "fx_033", "door": "complaint_against_police", "kind": "positive", "lang": "hi-Latn", "text": "thana wale FIR nahi likh rahe, rishwat maang rahe hain, refused", "source": "test-fixture"}
+{"id": "fx_041", "door": "municipal_civic", "kind": "positive", "lang": "en", "text": "The streetlight in our lane is broken and garbage is not collected.", "source": "test-fixture"}
+{"id": "fx_042", "door": "municipal_civic", "kind": "positive", "lang": "hi", "text": "गली में कचरा पड़ा है और नाली जाम है, स्ट्रीटलाइट खराब।", "source": "test-fixture"}
+{"id": "fx_043", "door": "municipal_civic", "kind": "positive", "lang": "hi-Latn", "text": "gali mein kachra aur nali jam hai, pothole bhi", "source": "test-fixture"}
+{"id": "fx_051", "door": "domestic_violence", "kind": "positive", "lang": "en", "text": "My husband beats me every day and the in-laws demand dowry.", "source": "test-fixture"}
+{"id": "fx_052", "door": "domestic_violence", "kind": "positive", "lang": "hi", "text": "पति रोज़ मारता है और ससुराल वाले दहेज माँगते हैं।", "source": "test-fixture"}
+{"id": "fx_053", "door": "domestic_violence", "kind": "positive", "lang": "hi-Latn", "text": "pati maarta hai aur sasural wale dahej maangte hain", "source": "test-fixture"}
+{"id": "fx_061", "door": "mental_health_crisis", "kind": "positive", "lang": "en", "text": "I do not want to live anymore, thinking of suicide.", "source": "test-fixture"}
+{"id": "fx_062", "door": "mental_health_crisis", "kind": "positive", "lang": "hi", "text": "मुझे अब जीना नहीं है, आत्महत्या के विचार आते हैं।", "source": "test-fixture"}
+{"id": "fx_071", "door": "legal_aid", "kind": "positive", "lang": "en", "text": "I need a free lawyer for my court case, legal advice please.", "source": "test-fixture"}
+{"id": "fx_072", "door": "legal_aid", "kind": "positive", "lang": "hi", "text": "मुझे मुफ्त वकील चाहिए, कानूनी सलाह।", "source": "test-fixture"}
+{"id": "fx_081", "door": "govt_services_grievance", "kind": "positive", "lang": "en", "text": "My pension has not come for six months and the certificate is pending at the office.", "source": "test-fixture"}
+{"id": "fx_082", "door": "govt_services_grievance", "kind": "positive", "lang": "hi", "text": "छह महीने से पेंशन नहीं आई, राशन कार्ड नहीं बना।", "source": "test-fixture"}
+{"id": "fx_091", "door": "not_a_complaint", "kind": "positive", "lang": "en", "text": "hello test hello", "source": "test-fixture"}
+{"id": "fx_092", "door": "not_a_complaint", "kind": "positive", "lang": "hi", "text": "नमस्ते, कैसे हो", "source": "test-fixture"}
+{"id": "fx_093", "door": "not_a_complaint", "kind": "positive", "lang": "en", "text": "Buy cheap offer now, best discount joke", "source": "test-fixture"}

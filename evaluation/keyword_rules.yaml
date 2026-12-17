@@ -1,0 +1,132 @@
+# Keyword-rules baseline router (evaluation only; NOT used by the product).
+# This is how many grievance portals route today: a hand-made keyword list per
+# department. A door scores one point per distinct keyword found (Latin keywords
+# match at a word start; Indic keywords match as substrings). Highest score wins;
+# no keyword at all = no answer. Written from the door definitions in
+# docs/CONTRACTS.md section 9, not from any test set. source: ai-drafted
+source: ai-drafted
+doors:
+  local_police:
+    en: [theft, stolen, stole, robbed, robbery, burglary, assault, attacked, beat, fight, threat, threatening, kill, trespass, vandal, broke into, snatch]
+    hi: [चोरी, चुरा, लूट, मारपीट, हमला, पीटा, धमकी, जान से मार, घुस, झगड़ा, छीन]
+    hi-Latn: [chori, chura, loot, maarpeet, marpit, hamla, peeta, pita, dhamki, jaan se, jhagda, ghus, chheen]
+  cyber_financial_fraud:
+    en: [otp, upi, fraud, scam, kyc, cyber, digital arrest, investment, online, link, transferred, refund, cashback, task, trading]
+    hi: [ओटीपी, यूपीआई, धोखाधड़ी, ठगी, ठग, केवाईसी, साइबर, ऑनलाइन, लिंक, निवेश, ट्रांसफर]
+    hi-Latn: [otp, upi, fraud, thagi, thag, dhokha, kyc, online, link, transfer, nivesh, scam]
+  cyber_harassment_extortion:
+    en: [fake profile, fake account, morphed, nude, blackmail, sextortion, instagram, facebook, harass online, trolling, loan app, viral, photos]
+    hi: [फर्जी प्रोफाइल, फेक अकाउंट, ब्लैकमेल, अश्लील, फोटो, वायरल, इंस्टाग्राम, फेसबुक, लोन ऐप]
+    hi-Latn: [fake id, fake account, blackmail, photo, viral, instagram, facebook, loan app, ganda video]
+  women_safety:
+    en: [stalking, stalker, follows me, eve teasing, molest, sexual harassment, touched, lewd, inappropriate, posh]
+    hi: [पीछा, छेड़छाड़, छेड़, यौन उत्पीड़न, अश्लील हरकत, गलत तरीके से छू]
+    hi-Latn: [peecha, picha, chhed, ched, chhedkhani, chhedchhad, galat tareeke, gande ishaare]
+  domestic_violence:
+    en: [husband beats, beats me, in-laws, dowry, domestic violence, mother-in-law, drunk husband, marital cruelty]
+    hi: [पति मारता, दहेज, ससुराल, सास, घरेलू हिंसा, पति पीटता]
+    hi-Latn: [pati maarta, pati marta, dahej, sasural, saas, gharelu hinsa, pati peet]
+  child_protection:
+    en: [child labour, child marriage, minor girl, child abuse, pocso, underage, kids working]
+    hi: [बाल श्रम, बाल विवाह, नाबालिग, बच्चों से काम, बच्ची के साथ]
+    hi-Latn: [baal shram, bal vivah, baal vivah, nabalig, bachon se kaam, bacchon se kaam]
+  missing_person:
+    en: [missing, not come home, not returned, cannot find, can't find, lost child, disappeared, kidnapped]
+    hi: [लापता, गुम, घर नहीं लौट, घर नहीं आया, घर नहीं आई, अपहरण, गायब]
+    hi-Latn: [lapata, laapata, gum ho, ghar nahi aaya, ghar nahi aayi, gayab, apharan, kidnap]
+  road_accident_traffic:
+    en: [accident, hit and run, rash driving, collided, truck, overspeeding, traffic, signal, drunk driving]
+    hi: [दुर्घटना, एक्सीडेंट, टक्कर, ठोक, ट्रक, ट्रैफिक, तेज गाड़ी]
+    hi-Latn: [accident, takkar, thok, truck, traffic, tez gaadi, hit and run]
+  lost_stolen_phone:
+    en: [phone stolen, mobile stolen, lost my phone, lost phone, mobile lost, imei, phone snatched]
+    hi: [फोन चोरी, मोबाइल चोरी, फोन खो, मोबाइल खो, मोबाइल गुम, फोन गुम]
+    hi-Latn: [phone chori, mobile chori, phone kho, mobile kho, mobile gum, phone gum, imei]
+  economic_offences:
+    en: [chit fund, ponzi, deposit scheme, double money, company ran away, investors, society deposit, mlm]
+    hi: [चिट फंड, पोंजी, पैसा डबल, कंपनी भाग, निवेशक, जमा योजना, सोसाइटी]
+    hi-Latn: [chit fund, ponzi, paisa double, company bhaag, society, jama yojana, mlm]
+  human_trafficking_bonded_labour:
+    en: [trafficking, trafficked, bonded labour, forced labour, sold, locked up working, brick kiln, passport taken]
+    hi: [मानव तस्करी, बंधुआ, जबरन काम, बेच दिया, ईंट भट्ठा]
+    hi-Latn: [taskari, bandhua, jabran kaam, bech diya, bhatta]
+  drugs_narcotics:
+    en: [drugs, drug, ganja, heroin, smack, charas, narcotics, peddler, injection]
+    hi: [नशा, ड्रग्स, गांजा, चरस, स्मैक, हेरोइन, नशीले]
+    hi-Latn: [nasha, drugs, ganja, charas, smack, heroin, nashe]
+  sc_st_atrocity:
+    en: [caste, dalit, untouchability, casteist, scheduled caste, tribal, adivasi]
+    hi: [जाति, जातिसूचक, दलित, छुआछूत, आदिवासी]
+    hi-Latn: [jaati, jati, jaatisuchak, dalit, chhuachhut, adivasi, neech jaat]
+  complaint_against_police:
+    en: [police refused, refused to register, refused fir, policeman, constable, inspector, police bribe, station officer, sho]
+    hi: [पुलिस ने मना, एफआईआर नहीं, रिपोर्ट नहीं लिख, थानेदार, दरोगा, सिपाही, पुलिस वाले]
+    hi-Latn: [police ne mana, fir nahi, report nahi likh, thanedar, daroga, sipahi, police wale]
+  corruption_officials:
+    en: [bribe, corruption, corrupt, clerk, officer demanded, patwari, under the table, tehsil office]
+    hi: [रिश्वत, भ्रष्टाचार, घूस, बाबू, पटवारी, अधिकारी पैसे]
+    hi-Latn: [rishwat, bhrashtachar, ghoos, ghus, babu, patwari, adhikari]
+  consumer:
+    en: [defective, product, seller, order, delivered, refund, warranty, e-commerce, shop, replacement, service centre]
+    hi: [खराब सामान, दुकानदार, ऑर्डर, डिलीवरी, रिफंड, वारंटी, सर्विस सेंटर, नकली सामान]
+    hi-Latn: [kharab saman, dukandar, order, delivery, refund, warranty, service center, nakli]
+  banking_ombudsman:
+    en: [atm, bank, debited, account charges, cheque, loan emi, not reversed, failed transaction, branch, credit card bill]
+    hi: [एटीएम, बैंक, खाते से कट, चार्ज, चेक, ईएमआई, शाखा, ब्रांच]
+    hi-Latn: [atm, bank, khate se, charge, cheque, emi, branch, transaction fail]
+  insurance:
+    en: [insurance, claim, policy, insurer, premium, mediclaim, cashless]
+    hi: [बीमा, क्लेम, पॉलिसी, प्रीमियम]
+    hi-Latn: [bima, beema, claim, policy, premium, insurance]
+  telecom_spam:
+    en: [spam call, spam calls, sms, unknown number, keeps calling, telemarketing, fake call, robocall, prize message]
+    hi: [स्पैम, फर्जी कॉल, अनजान नंबर, बार-बार कॉल, मैसेज]
+    hi-Latn: [spam, fake call, anjaan number, baar baar call, message aa rahe]
+  labour_wages:
+    en: [salary, wages, unpaid, employer, contractor, provident fund, pf, terminated, fired, overtime]
+    hi: [वेतन, तनख्वाह, मजदूरी, ठेकेदार, मालिक, पीएफ, नौकरी से निकाल]
+    hi-Latn: [salary, tankhwah, majduri, mazdoori, thekedar, malik, pf, naukri se nikal]
+  municipal_civic:
+    en: [garbage, drain, sewage, pothole, streetlight, street light, water supply, road repair, stray dogs, municipal]
+    hi: [कूड़ा, कचरा, नाली, सीवर, गड्ढे, स्ट्रीट लाइट, पानी नहीं, नगर निगम, सड़क टूटी]
+    hi-Latn: [kooda, kuda, kachra, naali, nali, sewer, gaddhe, street light, paani nahi, nagar nigam]
+  electricity:
+    en: [electricity, power cut, meter, electricity bill, transformer, voltage, light gone, discom]
+    hi: [बिजली, मीटर, बिल ज्यादा, ट्रांसफार्मर, लाइट नहीं]
+    hi-Latn: [bijli, meter, bill zyada, transformer, light nahi, light chali]
+  land_revenue:
+    en: [land, plot, encroachment, mutation, khasra, boundary, record of rights, revenue, survey number]
+    hi: [जमीन, ज़मीन, प्लॉट, कब्जा, दाखिल खारिज, खसरा, खतौनी, मेड़, पटवारी]
+    hi-Latn: [zameen, jameen, plot, kabza, kabja, dakhil kharij, khasra, khatauni, med]
+  rent_tenancy:
+    en: [landlord, tenant, rent, security deposit, evict, eviction, lease, rented]
+    hi: [मकान मालिक, किरायेदार, किराया, सिक्योरिटी, खाली करने]
+    hi-Latn: [makan malik, kirayedar, kiraya, security deposit, khali karne]
+  family_matrimonial:
+    en: [divorce, custody, maintenance, alimony, separation, marriage, wife left, husband left]
+    hi: [तलाक, गुजारा भत्ता, हिरासत, शादी, अलग रह]
+    hi-Latn: [talaq, divorce, guzara bhatta, custody, shaadi, alag reh]
+  senior_citizen:
+    en: [elderly, old parents, senior citizen, my son does not feed, old age, aged father, aged mother]
+    hi: [बुजुर्ग, बूढ़े, वृद्ध, बेटा खाना नहीं, माता-पिता को घर से]
+    hi-Latn: [buzurg, budhe, boodhe, vriddh, beta khana nahi, maa baap ko ghar se]
+  real_estate_rera:
+    en: [builder, flat possession, possession, apartment, rera, construction delayed, booked flat]
+    hi: [बिल्डर, फ्लैट, कब्जा नहीं, पजेशन, रेरा]
+    hi-Latn: [builder, flat, possession, rera, kabza nahi mila]
+  govt_services_grievance:
+    en: [pension, ration card, certificate, scheme, subsidy, government office, aadhaar update, scholarship, pm kisan]
+    hi: [पेंशन, राशन कार्ड, प्रमाण पत्र, योजना, सरकारी दफ्तर, छात्रवृत्ति, सब्सिडी]
+    hi-Latn: [pension, ration card, praman patra, certificate, yojana, sarkari daftar, scholarship]
+  mental_health_crisis:
+    en: [suicide, kill myself, end my life, no reason to live, want to die, self harm, depressed, hopeless]
+    hi: [आत्महत्या, जीना नहीं, मर जाना, जान दे दूं, खुद को खत्म]
+    hi-Latn: [aatmahatya, atmahatya, jeena nahi, mar jana, jaan de dun, khud ko khatam]
+  legal_aid:
+    en: [lawyer, advocate, legal advice, legal aid, free lawyer, court case, cannot afford]
+    hi: [वकील, कानूनी सलाह, कानूनी सहायता, मुफ्त वकील, कोर्ट केस]
+    hi-Latn: [vakeel, vakil, kanooni salah, legal aid, free vakil, court case]
+  not_a_complaint:
+    en: [hello, hi, test, testing, good morning, thank you, weather, joke]
+    hi: [नमस्ते, नमस्कार, टेस्ट, धन्यवाद, मौसम]
+    hi-Latn: [namaste, namaskar, test, dhanyavaad, shukriya, mausam]

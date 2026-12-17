@@ -1,0 +1,32 @@
+{{> head}}
+<script src="/static/js/ivr.js?v={{v}}" defer></script>
+</head>
+<body class="p-ivr">
+{{> top}}
+<main id="main" class="wrap">
+  <h1>{{t:ivr.h1}}</h1>
+  <p class="lead">{{t:ivr.lead}}</p>
+  <div class="ivr">
+    <div class="phone" role="group" aria-label="{{t:ivr.phone_label}}">
+      <div class="phone-screen" id="screen" aria-live="polite">
+        <p class="small muted">{{t:ivr.loading}}</p>
+      </div>
+      <div class="keypad" id="keypad">
+        <button type="button" data-k="1">1</button><button type="button" data-k="2">2</button><button type="button" data-k="3">3</button>
+        <button type="button" data-k="4">4</button><button type="button" data-k="5">5</button><button type="button" data-k="6">6</button>
+        <button type="button" data-k="7">7</button><button type="button" data-k="8">8</button><button type="button" data-k="9">9</button>
+        <button type="button" data-k="*" aria-label="{{t:ivr.key_star}}">*</button><button type="button" data-k="0">0</button><button type="button" data-k="#" aria-label="{{t:ivr.key_hash}}">#</button>
+      </div>
+      <p class="small muted center">{{t:ivr.keys_help}}</p>
+    </div>
+    <div class="ivr-side">
+      <h2>{{t:ivr.path.h}}</h2>
+      <ol id="path" class="path"></ol>
+      <div id="ivr-door"></div>
+      <p class="small muted">{{t:ivr.note}}</p>
+    </div>
+  </div>
+</main>
+{{> foot}}
+</body>
+</html>

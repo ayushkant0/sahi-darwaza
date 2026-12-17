@@ -1,0 +1,9 @@
+pairs:
+  - doors: [cyber_financial_fraud, banking_ombudsman]
+    question:
+      en: "Did someone trick you into paying or sharing an OTP, or did the bank deduct the money by mistake?"
+      hi: "क्या किसी ने धोखे से पैसे या ओटीपी लिया, या बैंक ने गलती से पैसा काटा?"
+    options:
+      - {label: {en: "Someone tricked me", hi: "किसी ने धोखा दिया"}, door: cyber_financial_fraud}
+      - {label: {en: "The bank deducted it", hi: "बैंक ने काटा"}, door: banking_ombudsman}
+      - {label: {en: "Not sure", hi: "पता नहीं"}, door: null}

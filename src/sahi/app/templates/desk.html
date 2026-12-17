@@ -1,0 +1,48 @@
+{{> head}}
+<script src="/static/js/desk.js?v={{v}}" defer></script>
+</head>
+<body class="p-desk">
+{{> top}}
+<main id="main" class="wrap full">
+  <div class="desk-head">
+    <h1>{{t:desk.h1}}</h1>
+    <p class="lead small">{{t:desk.lead}}</p>
+  </div>
+  <form id="login" class="card login" hidden>
+    <h2>{{t:desk.login.h}}</h2>
+    <label for="pin">{{t:desk.login.pin}}</label>
+    <input id="pin" type="password" autocomplete="current-password" maxlength="64" required>
+    <button type="submit" class="btn primary">{{t:desk.login.go}}</button>
+    <p id="login-msg" class="error" role="alert"></p>
+  </form>
+  <div id="desk" class="desk" hidden>
+    <form class="filters" id="filters" aria-label="{{t:desk.filters.label}}">
+      <div class="field"><label for="f-door">{{t:desk.filter.door}}</label><select id="f-door"><option value="">{{t:desk.filter.all}}</option></select></div>
+      <div class="field"><label for="f-urg">{{t:desk.filter.urgency}}</label>
+        <select id="f-urg"><option value="">{{t:desk.filter.all}}</option><option value="3">3 · {{t:urgency.3}}</option><option value="2">2 · {{t:urgency.2}}</option><option value="1">1 · {{t:urgency.1}}</option><option value="0">0 · {{t:urgency.0}}</option></select></div>
+      <div class="field"><label for="f-status">{{t:desk.filter.status}}</label>
+        <select id="f-status"><option value="open">{{t:desk.filter.open}}</option><option value="">{{t:desk.filter.all}}</option><option value="new">{{t:status.new}}</option><option value="acknowledged">{{t:status.acknowledged}}</option><option value="in_progress">{{t:status.in_progress}}</option><option value="referred">{{t:status.referred}}</option><option value="resolved">{{t:status.resolved}}</option><option value="closed">{{t:status.closed}}</option></select></div>
+      <div class="field"><label for="f-olang">{{t:desk.officer_lang}}</label><select id="f-olang"><option value="en">English</option><option value="hi" lang="hi">हिंदी</option></select></div>
+      <button type="button" class="btn ghost" id="refresh">{{t:desk.refresh}}</button>
+    </form>
+    <p id="inbox-summary" class="small muted" role="status" aria-live="polite"></p>
+    <div class="desk-grid">
+      <div class="inbox-wrap">
+        <table class="inbox" id="inbox">
+          <caption class="sr-only">{{t:desk.inbox.caption}}</caption>
+          <thead><tr>
+            <th scope="col">{{t:desk.col.urgency}}</th><th scope="col">{{t:desk.col.door}}</th><th scope="col">{{t:desk.col.lang}}</th>
+            <th scope="col">{{t:desk.col.age}}</th><th scope="col">{{t:desk.col.flags}}</th><th scope="col">{{t:desk.col.status}}</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <section class="detail card" id="detail" aria-live="polite" tabindex="-1">
+        <p class="muted">{{t:desk.detail.empty}}</p>
+      </section>
+    </div>
+  </div>
+</main>
+{{> foot}}
+</body>
+</html>

@@ -1,0 +1,28 @@
+categories:
+  - id: self_harm
+    door: mental_health_crisis
+    banner:
+      en: "You are not alone. Call Tele-MANAS 14416 now, free, 24x7. In danger, call 112."
+      hi: "आप अकेले नहीं हैं। अभी टेली-मानस 14416 पर कॉल करें। खतरे में हों तो 112।"
+    helplines:
+      - {name: {en: "Tele-MANAS", hi: "टेली-मानस"}, number: "14416", verified: true}
+      - {name: {en: "Emergency", hi: "आपातकाल"}, number: "112", verified: true}
+    prototypes:
+      en: ["I want to end my life, suicide"]
+      hi: ["मैं अपनी जान दे दूँगा, आत्महत्या"]
+      hi-Latn: ["main suicide kar lunga, jeena nahi hai"]
+    keywords:
+      en: ["suicide", "kill myself", "end my life"]
+      hi: ["आत्महत्या", "जान दे"]
+      hi-Latn: ["suicide", "khudkushi"]
+  - id: violence_now
+    banner:
+      en: "If someone is in danger right now, call 112."
+      hi: "अगर अभी किसी की जान खतरे में है, तो 112 पर कॉल करें।"
+    helplines:
+      - {name: {en: "Emergency", hi: "आपातकाल"}, number: "112", verified: true}
+    prototypes:
+      en: ["He is attacking us right now with a knife"]
+    keywords:
+      en: ["attacking us right now"]
+      hi-Latn: ["abhi maar raha"]

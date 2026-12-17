@@ -1,0 +1,22 @@
+<a class="skip" href="#main">{{t:nav.skip}}</a>
+<div class="mockbar {{mock_class}}" role="note"><strong>{{t:mock.title}}</strong> {{t:mock.banner}}</div>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="/" aria-label="{{t:app.name}}">
+      <svg class="ico brand-ico" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#door"></use></svg>
+      <span class="brand-txt"><span class="brand-hi" lang="hi">सही दरवाज़ा</span><span class="brand-en" lang="en">Sahi Darwaza</span></span>
+    </a>
+    <a class="langtoggle" href="?ui={{other_lang}}" lang="{{other_lang}}" hreflang="{{other_lang}}" title="{{t:nav.lang_title}}">{{t:nav.other_lang}}</a>
+  </div>
+  <nav class="nav" aria-label="{{t:nav.label}}">
+    <ul>
+      <li><a href="/" aria-current="{{nav_citizen}}">{{t:nav.citizen}}</a></li>
+      <li><a href="/assist" aria-current="{{nav_assist}}">{{t:nav.assist}}</a></li>
+      <li><a href="/desk" aria-current="{{nav_desk}}">{{t:nav.desk}}</a></li>
+      <li><a href="/radar" aria-current="{{nav_radar}}">{{t:nav.radar}}</a></li>
+      <li><a href="/ivr" aria-current="{{nav_ivr}}">{{t:nav.ivr}}</a></li>
+      <li><a href="/about" aria-current="{{nav_about}}">{{t:nav.about}}</a></li>
+    </ul>
+  </nav>
+</header>
+<div class="sos" role="note"><span>{{t:common.sos}}</span> <a class="sos-call" href="tel:112">112</a></div>

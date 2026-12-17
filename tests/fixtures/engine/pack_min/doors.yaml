@@ -1,0 +1,124 @@
+# Minimal fixture pack for engine unit tests (NOT product content). source: test-fixture
+version: 1
+doors:
+  - id: local_police
+    group: police
+    police_side: true
+    name: {en: "Local police station", hi: "स्थानीय पुलिस थाना"}
+    mandate:
+      en: "Theft of things other than phones, assault, beating, threats, trespass and other crimes. Go to the police station or call 112."
+      hi: "फोन के अलावा चोरी, मारपीट, धमकी और अन्य अपराध। थाने जाएँ या 112 पर कॉल करें।"
+    helplines:
+      - {name: {en: "Emergency", hi: "आपातकाल"}, number: "112", source_url: "https://112.gov.in", verified: true}
+    portals: []
+    base_severity: 2
+    sensitive: false
+    crisis: false
+    escalate_above_station: false
+    icon: shield
+    source: test-fixture
+  - id: cyber_financial_fraud
+    group: cyber
+    police_side: true
+    name: {en: "Cyber financial fraud", hi: "साइबर वित्तीय धोखाधड़ी"}
+    mandate:
+      en: "Money lost online through UPI fraud, OTP fraud, fake KYC links, card fraud or investment scams. Call 1930 at once."
+      hi: "यूपीआई, ओटीपी, फर्जी केवाईसी लिंक या निवेश घोटाले से ऑनलाइन पैसे की ठगी। तुरंत 1930 पर कॉल करें।"
+    helplines:
+      - {name: {en: "Cyber fraud helpline", hi: "साइबर धोखाधड़ी हेल्पलाइन"}, number: "1930", source_url: "https://cybercrime.gov.in", verified: true}
+    portals:
+      - {name: {en: "National Cyber Crime Reporting Portal", hi: "राष्ट्रीय साइबर अपराध पोर्टल"}, url: "https://cybercrime.gov.in", source_url: "https://cybercrime.gov.in", verified: true}
+    base_severity: 2
+    icon: money
+    source: test-fixture
+  - id: banking_ombudsman
+    group: civil
+    police_side: false
+    name: {en: "Bank grievance / RBI Ombudsman", hi: "बैंक शिकायत / आरबीआई लोकपाल"}
+    mandate:
+      en: "Bank errors: failed ATM or UPI debit not reversed, wrong charges, loan servicing problems. Complain to the bank first, then RBI CMS."
+      hi: "बैंक की गलती: एटीएम या यूपीआई से कटा पैसा वापस नहीं आया, गलत शुल्क। पहले बैंक, फिर आरबीआई।"
+    base_severity: 1
+    icon: bank
+    source: test-fixture
+  - id: complaint_against_police
+    group: legal
+    police_side: false
+    name: {en: "Complaint against police", hi: "पुलिस के विरुद्ध शिकायत"}
+    mandate:
+      en: "Police refused to register an FIR, asked for a bribe or misbehaved. Complain to the SP or the Police Complaints Authority."
+      hi: "पुलिस ने एफआईआर दर्ज करने से मना किया, रिश्वत माँगी या दुर्व्यवहार किया। एसपी या पुलिस शिकायत प्राधिकरण से शिकायत करें।"
+    base_severity: 2
+    escalate_above_station: true
+    icon: scale
+    source: test-fixture
+  - id: municipal_civic
+    group: civic
+    police_side: false
+    name: {en: "Municipal / civic services", hi: "नगर निगम सेवाएँ"}
+    mandate:
+      en: "Garbage not collected, broken streetlight, potholes, blocked drains, water supply. Complain to the municipal body."
+      hi: "कचरा, खराब स्ट्रीटलाइट, गड्ढे, नाली जाम, पानी की आपूर्ति। नगर निगम में शिकायत करें।"
+    base_severity: 0
+    icon: building
+    source: test-fixture
+  - id: domestic_violence
+    group: police
+    police_side: true
+    name: {en: "Domestic violence", hi: "घरेलू हिंसा"}
+    mandate:
+      en: "Husband or in-laws beating, dowry harassment, abuse at home. Protection Officer, 181 and police."
+      hi: "पति या ससुराल वालों द्वारा मारपीट, दहेज उत्पीड़न। संरक्षण अधिकारी, 181 और पुलिस।"
+    helplines:
+      - {name: {en: "Women helpline", hi: "महिला हेल्पलाइन"}, number: "181", verified: true}
+    base_severity: 2
+    sensitive: true
+    icon: home
+    source: test-fixture
+  - id: mental_health_crisis
+    group: crisis
+    police_side: false
+    name: {en: "Mental health support", hi: "मानसिक स्वास्थ्य सहायता"}
+    mandate:
+      en: "Thoughts of suicide, self-harm or acute distress. Call Tele-MANAS 14416 or 112."
+      hi: "आत्महत्या के विचार, खुद को नुकसान, गहरी परेशानी। टेली-मानस 14416 या 112।"
+    helplines:
+      - {name: {en: "Tele-MANAS", hi: "टेली-मानस"}, number: "14416", verified: true}
+    base_severity: 3
+    crisis: true
+    icon: heart
+    source: test-fixture
+  - id: legal_aid
+    group: legal
+    police_side: false
+    name: {en: "Free legal aid", hi: "मुफ्त कानूनी सहायता"}
+    mandate:
+      en: "Needs a free lawyer or legal advice. NALSA 15100, Tele-Law, District Legal Services Authority."
+      hi: "मुफ्त वकील या कानूनी सलाह चाहिए। नालसा 15100, टेली-लॉ।"
+    helplines:
+      - {name: {en: "NALSA", hi: "नालसा"}, number: "15100", verified: true}
+    base_severity: 0
+    icon: scale
+    source: test-fixture
+  - id: govt_services_grievance
+    group: civic
+    police_side: false
+    name: {en: "Government services grievance", hi: "सरकारी सेवा शिकायत"}
+    mandate:
+      en: "Pension delayed, scheme benefit not received, certificate not issued, government office delay. CPGRAMS."
+      hi: "पेंशन में देरी, योजना का लाभ नहीं मिला, प्रमाण पत्र नहीं बना। सीपीग्राम्स।"
+    portals:
+      - {name: {en: "CPGRAMS", hi: "सीपीग्राम्स"}, url: "https://pgportal.gov.in", verified: true}
+    base_severity: 0
+    icon: file
+    source: test-fixture
+  - id: not_a_complaint
+    group: meta
+    police_side: false
+    name: {en: "Not a complaint", hi: "शिकायत नहीं"}
+    mandate:
+      en: "Greetings, tests, advertisements, jokes and questions that are not grievances."
+      hi: "नमस्ते, टेस्ट, विज्ञापन, मज़ाक और ऐसे सवाल जो शिकायत नहीं हैं।"
+    base_severity: 0
+    icon: chat
+    source: test-fixture

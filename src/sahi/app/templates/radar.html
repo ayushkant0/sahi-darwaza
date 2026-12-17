@@ -1,0 +1,18 @@
+{{> head}}
+<script src="/static/js/radar.js?v={{v}}" defer></script>
+</head>
+<body class="p-radar">
+{{> top}}
+<main id="main" class="wrap wide">
+  <h1>{{t:radar.h1}}</h1>
+  <p class="lead">{{t:radar.lead}}</p>
+  <p id="radar-status" class="status" role="status" aria-live="polite"></p>
+  <section class="card" aria-labelledby="h-rising"><h2 id="h-rising">{{t:radar.rising.h}}</h2><div id="rising"></div></section>
+  <section class="card" aria-labelledby="h-weekly"><h2 id="h-weekly">{{t:radar.weekly.h}}</h2><p class="small muted">{{t:radar.weekly.note}}</p><div id="weekly" class="spark-grid"></div></section>
+  <section class="card" aria-labelledby="h-camp"><h2 id="h-camp">{{t:radar.campaigns.h}}</h2><p class="small muted">{{t:radar.campaigns.note}}</p><div id="campaigns" class="table-wrap"></div></section>
+  <section class="card" aria-labelledby="h-rep"><h2 id="h-rep">{{t:radar.repeats.h}}</h2><p class="small muted">{{t:radar.repeats.note}}</p><div id="repeats" class="table-wrap"></div></section>
+  <section class="card" aria-labelledby="h-unm"><h2 id="h-unm">{{t:radar.unmatched.h}}</h2><p class="small muted">{{t:radar.unmatched.note}}</p><div id="unmatched"></div></section>
+</main>
+{{> foot}}
+</body>
+</html>

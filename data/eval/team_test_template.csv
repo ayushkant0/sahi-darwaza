@@ -1,0 +1,3 @@
+id,text,lang,door,scenario,pair_id,notes,crisis,accept
+#example-1,"# Lines whose id or text starts with # are ignored. Delete these two example rows.",en,not_a_complaint,,,,,
+#example-2,"# mere bhai ka phone kal raat station pe kisi ne nikaal liya",hi-Latn,lost_stolen_phone,phone theft,,written by team member A,no,

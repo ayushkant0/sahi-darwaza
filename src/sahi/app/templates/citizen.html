@@ -1,0 +1,74 @@
+{{> head}}
+<script src="/static/js/doors.js?v={{v}}" defer></script>
+<script src="/static/js/citizen.js?v={{v}}" defer></script>
+</head>
+<body class="p-citizen">
+{{> top}}
+<main id="main" class="wrap">
+  <section class="hero no-print">
+    <h1>{{t:citizen.h1}}</h1>
+    <p class="lead">{{t:citizen.lead}}</p>
+  </section>
+
+  <form id="ask" class="card ask no-print" novalidate>
+    <fieldset class="icons">
+      <legend>{{t:citizen.icons.legend}}</legend>
+      <div class="icon-grid" id="icon-grid">
+        <button type="button" class="icon-btn" data-cat="money" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#money"></use></svg><span>{{t:cat.money}}</span></button>
+        <button type="button" class="icon-btn" data-cat="threat" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#threat"></use></svg><span>{{t:cat.threat}}</span></button>
+        <button type="button" class="icon-btn" data-cat="online" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#online"></use></svg><span>{{t:cat.online}}</span></button>
+        <button type="button" class="icon-btn" data-cat="missing" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#missing"></use></svg><span>{{t:cat.missing}}</span></button>
+        <button type="button" class="icon-btn" data-cat="home" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#home"></use></svg><span>{{t:cat.home}}</span></button>
+        <button type="button" class="icon-btn" data-cat="work" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#work"></use></svg><span>{{t:cat.work}}</span></button>
+        <button type="button" class="icon-btn" data-cat="shop" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#shop"></use></svg><span>{{t:cat.shop}}</span></button>
+        <button type="button" class="icon-btn" data-cat="govt" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#govt"></use></svg><span>{{t:cat.govt}}</span></button>
+        <button type="button" class="icon-btn" data-cat="civic" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#civic"></use></svg><span>{{t:cat.civic}}</span></button>
+        <button type="button" class="icon-btn" data-cat="family" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="/static/img/icons.svg#family"></use></svg><span>{{t:cat.family}}</span></button>
+      </div>
+      <div id="cat-hint" class="cat-hint" aria-live="polite" hidden></div>
+    </fieldset>
+
+    <div class="field">
+      <label for="text" class="big-label">{{t:citizen.text.label}}</label>
+      <p class="hint" id="text-hint">{{t:citizen.text.hint}}</p>
+      <textarea id="text" name="text" rows="5" maxlength="5000" dir="auto" required aria-describedby="text-hint text-count" placeholder="{{t:citizen.text.placeholder}}"></textarea>
+      <p class="counter small" id="text-count" aria-live="off"><span id="count">0</span> / 5000</p>
+    </div>
+
+    <details class="examples">
+      <summary>{{t:citizen.examples.label}}</summary>
+      <div class="chips" id="examples">
+        <button type="button" class="chip" data-ex="1">{{t:ex.1.label}}</button>
+        <button type="button" class="chip" data-ex="2">{{t:ex.2.label}}</button>
+        <button type="button" class="chip" data-ex="3">{{t:ex.3.label}}</button>
+        <button type="button" class="chip" data-ex="4">{{t:ex.4.label}}</button>
+        <button type="button" class="chip" data-ex="5">{{t:ex.5.label}}</button>
+        <button type="button" class="chip" data-ex="6">{{t:ex.6.label}}</button>
+        <button type="button" class="chip" data-ex="7">{{t:ex.7.label}}</button>
+        <button type="button" class="chip" data-ex="8">{{t:ex.8.label}}</button>
+        <button type="button" class="chip" data-ex="9">{{t:ex.9.label}}</button>
+        <button type="button" class="chip" data-ex="10">{{t:ex.10.label}}</button>
+      </div>
+    </details>
+
+    <div class="field row-field">
+      <label for="lang">{{t:citizen.lang.label}}</label>
+      <select id="lang" name="lang"></select>
+    </div>
+
+    <div class="actions">
+      <button type="submit" class="btn primary big" id="go">{{t:citizen.submit}}</button>
+    </div>
+    <p class="privacy small">{{t:citizen.privacy}}</p>
+  </form>
+
+  <div id="status" class="status no-print" role="status" aria-live="polite"></div>
+  <section id="results" class="results" tabindex="-1" aria-labelledby="results-h" hidden>
+    <h2 id="results-h" class="sr-only">{{t:results.heading}}</h2>
+    <div id="results-body"></div>
+  </section>
+  <section id="slip" class="slip" aria-hidden="true"></section>
+</main>
+{{> foot}}
+</body>
+</html>

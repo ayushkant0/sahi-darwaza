@@ -1,0 +1,92 @@
+{{> head}}
+<script src="/static/js/about.js?v={{v}}" defer></script>
+</head>
+<body class="p-about">
+{{> top}}
+<main id="main" class="wrap">
+  <h1>{{t:about.h1}}</h1>
+  <p class="lead">{{t:about.lead}}</p>
+
+  <section class="card" aria-labelledby="h-how">
+    <h2 id="h-how">{{t:about.how.h}}</h2>
+    <ol class="flow">
+      <li class="flow-step rule"><span class="flow-tag">{{t:about.tag.rules}}</span><strong>{{t:about.flow.1.h}}</strong><span>{{t:about.flow.1.p}}</span></li>
+      <li class="flow-step rule"><span class="flow-tag">{{t:about.tag.rules}}</span><strong>{{t:about.flow.2.h}}</strong><span>{{t:about.flow.2.p}}</span></li>
+      <li class="flow-step model"><span class="flow-tag">{{t:about.tag.model}}</span><strong>{{t:about.flow.3.h}}</strong><span>{{t:about.flow.3.p}}</span></li>
+      <li class="flow-step rule"><span class="flow-tag">{{t:about.tag.math}}</span><strong>{{t:about.flow.4.h}}</strong><span>{{t:about.flow.4.p}}</span></li>
+      <li class="flow-step rule"><span class="flow-tag">{{t:about.tag.curated}}</span><strong>{{t:about.flow.5.h}}</strong><span>{{t:about.flow.5.p}}</span></li>
+    </ol>
+    <h3>{{t:about.desk.h}}</h3>
+    <ol class="flow">
+      <li class="flow-step rule"><span class="flow-tag">{{t:about.tag.math}}</span><strong>{{t:about.flow.6.h}}</strong><span>{{t:about.flow.6.p}}</span></li>
+      <li class="flow-step rule"><span class="flow-tag">{{t:about.tag.math}}</span><strong>{{t:about.flow.7.h}}</strong><span>{{t:about.flow.7.p}}</span></li>
+      <li class="flow-step rule"><span class="flow-tag">{{t:about.tag.rules}}</span><strong>{{t:about.flow.8.h}}</strong><span>{{t:about.flow.8.p}}</span></li>
+    </ol>
+  </section>
+
+  <section class="card" id="model-calls" aria-labelledby="h-calls">
+    <h2 id="h-calls">{{t:about.calls.h}}</h2>
+    <p>{{t:about.calls.p}}</p>
+    <div class="table-wrap">
+      <table class="plain">
+        <caption class="sr-only">{{t:about.calls.h}}</caption>
+        <thead><tr><th scope="col">{{t:about.calls.col.when}}</th><th scope="col">{{t:about.calls.col.call}}</th><th scope="col">{{t:about.calls.col.inputs}}</th></tr></thead>
+        <tbody>
+          <tr><td>{{t:about.calls.r1.when}}</td><td><code>POST /v1/embeddings</code> · param2-embedding</td><td>{{t:about.calls.r1.inputs}}</td></tr>
+          <tr><td>{{t:about.calls.r2.when}}</td><td><code>POST /v1/embeddings</code> · param2-embedding</td><td>{{t:about.calls.r2.inputs}}</td></tr>
+          <tr><td>{{t:about.calls.r3.when}}</td><td><code>POST /v1/embeddings</code> · param2-embedding</td><td>{{t:about.calls.r3.inputs}}</td></tr>
+          <tr><td>{{t:about.calls.r4.when}}</td><td>{{t:about.calls.r4.call}}</td><td>—</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>{{t:about.calls.never}}</strong></p>
+    <h3>{{t:about.calls.live.h}}</h3>
+    <div id="calls-live" class="table-wrap"><p class="muted small">{{t:common.loading}}</p></div>
+  </section>
+
+  <section class="card" aria-labelledby="h-langs">
+    <h2 id="h-langs">{{t:about.langs.h}}</h2>
+    <p>{{t:about.langs.p}}</p>
+    <ul id="langs" class="lang-list"></ul>
+  </section>
+
+  <section class="card" aria-labelledby="h-limits">
+    <h2 id="h-limits">{{t:about.limits.h}}</h2>
+    <ul>
+      <li>{{t:about.limits.1}}</li>
+      <li>{{t:about.limits.2}}</li>
+      <li>{{t:about.limits.3}}</li>
+      <li>{{t:about.limits.4}}</li>
+      <li>{{t:about.limits.5}}</li>
+      <li>{{t:about.limits.6}}</li>
+    </ul>
+  </section>
+
+  <section class="card" aria-labelledby="h-privacy">
+    <h2 id="h-privacy">{{t:about.privacy.h}}</h2>
+    <ul>
+      <li>{{t:about.privacy.1}}</li>
+      <li>{{t:about.privacy.2}}</li>
+      <li>{{t:about.privacy.3}}</li>
+      <li>{{t:about.privacy.4}}</li>
+    </ul>
+  </section>
+
+  <section class="card" aria-labelledby="h-credits">
+    <h2 id="h-credits">{{t:about.credits.h}}</h2>
+    <p>{{t:about.credits.p}}</p>
+    <ul>
+      <li>Param 2 Embedding (BharatGen, Apache-2.0): <a href="https://huggingface.co/bharatgenai/Param2-Embedding-1.4B" rel="noopener noreferrer">huggingface.co/bharatgenai/Param2-Embedding-1.4B</a></li>
+      <li>FastAPI, Starlette, Uvicorn, Pydantic (MIT/BSD), PyYAML (MIT), indic-transliteration (MIT), NumPy, scikit-learn, rank-bm25</li>
+      <li>{{t:about.credits.content}}</li>
+    </ul>
+  </section>
+
+  <section class="card notice" aria-labelledby="h-legal">
+    <h2 id="h-legal">{{t:common.not_legal_advice_title}}</h2>
+    <p>{{t:common.not_legal_advice}}</p>
+  </section>
+</main>
+{{> foot}}
+</body>
+</html>

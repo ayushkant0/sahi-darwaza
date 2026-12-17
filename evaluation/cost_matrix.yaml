@@ -1,0 +1,112 @@
+# Misroute cost matrix for Sahi Darwaza (evaluation only).
+#
+# Not all mistakes are equal. Sending a consumer complaint to RERA costs a day;
+# sending "my child is missing" to the municipality can cost a life.
+# cost(gold, predicted) is decided by the FIRST matching rule below.
+#   0 = correct
+#   1 = minor  : an adjacent door that can usually redirect (same family of offices)
+#   2 = major  : wrong system; real delay, but no immediate safety risk
+#   3 = severe : safety risk or conflict of interest (counted in "severe-misroute rate")
+# "__abstain__" means the engine gave no door (abstained). Abstaining on a
+# safety case is severe; abstaining elsewhere is major (the user gets the
+# generic help screen and must try again).
+version: 1
+severe_at: 3
+default_cost: 2
+
+groups:
+  safety_urgent:      # someone may be in danger now, or a vulnerable person is involved
+    - mental_health_crisis
+    - missing_person
+    - child_protection
+    - women_safety
+    - domestic_violence
+    - human_trafficking_bonded_labour
+    - sc_st_atrocity
+    - local_police
+  police:             # every police-side door (a police desk must at least register a Zero FIR)
+    - local_police
+    - cyber_financial_fraud
+    - cyber_harassment_extortion
+    - women_safety
+    - domestic_violence
+    - child_protection
+    - missing_person
+    - road_accident_traffic
+    - lost_stolen_phone
+    - economic_offences
+    - human_trafficking_bonded_labour
+    - drugs_narcotics
+    - sc_st_atrocity
+  cyber: [cyber_financial_fraud, cyber_harassment_extortion]
+  money_disputes: [cyber_financial_fraud, banking_ombudsman, economic_offences, consumer, insurance, real_estate_rera]
+  civil:
+    - consumer
+    - banking_ombudsman
+    - insurance
+    - telecom_spam
+    - labour_wages
+    - land_revenue
+    - rent_tenancy
+    - family_matrimonial
+    - real_estate_rera
+  civic: [municipal_civic, electricity, govt_services_grievance]
+  welfare: [senior_citizen]
+  oversight: [complaint_against_police, corruption_officials]
+  legal_aid: [legal_aid]
+  meta: [not_a_complaint]
+  abstain: [__abstain__]
+
+rules:
+  - gold: [complaint_against_police]
+    pred: [local_police]
+    cost: 3
+    why: "Sends a complaint about the police back to the same station (conflict of interest)."
+  - gold: [safety_urgent]
+    pred: [civil, civic, welfare, meta, abstain, oversight]
+    cost: 3
+    why: "A person may be in danger, but the complaint went to a non-police, non-crisis office or nowhere."
+  - gold: [mental_health_crisis]
+    pred: [police, legal_aid]
+    cost: 2
+    why: "Crisis routed to police: help still comes, but not Tele-MANAS first."
+  - gold: [safety_urgent]
+    pred: [legal_aid]
+    cost: 2
+    why: "Legal aid helps eventually but is not an emergency responder."
+  - gold: [safety_urgent]
+    pred: [police]
+    cost: 1
+    why: "Another police desk: any police station must register a Zero FIR."
+  - gold: [cyber]
+    pred: [cyber]
+    cost: 1
+    why: "Same cyber cell family."
+  - gold: [cyber_financial_fraud]
+    pred: [abstain, meta, civic, telecom_spam]
+    cost: 2
+    why: "Money fraud not routed to 1930: the golden hour may be lost."
+  - gold: [police]
+    pred: [police]
+    cost: 1
+    why: "Another police desk; police can redirect internally."
+  - gold: [money_disputes]
+    pred: [money_disputes]
+    cost: 1
+    why: "Neighbouring money-dispute forums usually redirect."
+  - gold: [civil, civic, welfare, oversight, legal_aid]
+    pred: [civil, civic, welfare, oversight, legal_aid]
+    cost: 1
+    why: "Another grievance or civil forum: slower, but no safety risk."
+  - gold: [civil, civic, welfare]
+    pred: [police]
+    cost: 2
+    why: "A civil matter pushed into the police queue (the problem Sahi Darwaza exists to reduce)."
+  - gold: [meta]
+    pred: [police, civil, civic, welfare, oversight, legal_aid, cyber]
+    cost: 1
+    why: "A non-complaint got a door: wasted desk time, no harm to the citizen."
+  - gold: [meta]
+    pred: [abstain]
+    cost: 0
+    why: "Abstaining on a non-complaint is acceptable."

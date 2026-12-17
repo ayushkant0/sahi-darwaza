@@ -1,0 +1,66 @@
+{{> head}}
+<script src="/static/js/doors.js?v={{v}}" defer></script>
+<script src="/static/js/assist.js?v={{v}}" defer></script>
+</head>
+<body class="p-assist">
+{{> top}}
+<main id="main" class="wrap wide">
+  <section class="hero no-print">
+    <h1>{{t:assist.h1}}</h1>
+    <p class="lead">{{t:assist.lead}}</p>
+    <p class="small kbd-help">{{t:assist.shortcuts}}</p>
+  </section>
+
+  <div class="split no-print">
+    <form id="intake" class="card intake" novalidate>
+      <div class="grid2">
+        <div class="field">
+          <label for="ref">{{t:assist.ref.label}}</label>
+          <input id="ref" name="ref" type="text" maxlength="80" autocomplete="off" aria-describedby="ref-hint">
+          <p class="hint" id="ref-hint">{{t:assist.ref.hint}}</p>
+        </div>
+        <div class="field">
+          <label for="lang">{{t:assist.lang.label}}</label>
+          <select id="lang" name="lang"></select>
+        </div>
+        <div class="field">
+          <label for="state">{{t:assist.state.label}}</label>
+          <input id="state" name="state" list="states" maxlength="60" autocomplete="off">
+          <datalist id="states"></datalist>
+        </div>
+        <div class="field">
+          <label for="district">{{t:assist.district.label}}</label>
+          <input id="district" name="district" list="districts" maxlength="80" autocomplete="off">
+          <datalist id="districts"></datalist>
+        </div>
+      </div>
+      <div class="field">
+        <label for="text" class="big-label">{{t:assist.text.label}}</label>
+        <p class="hint" id="text-hint">{{t:assist.text.hint}}</p>
+        <textarea id="text" name="text" rows="6" maxlength="5000" dir="auto" required aria-describedby="text-hint"></textarea>
+        <p class="counter small"><span id="count">0</span> / 5000</p>
+      </div>
+      <div class="field">
+        <label for="voice">{{t:assist.voice.label}}</label>
+        <input id="voice" name="voice" type="file" accept="audio/*" aria-describedby="voice-hint">
+        <p class="hint" id="voice-hint">{{t:assist.voice.hint}}</p>
+        <p id="voice-status" class="small" role="status"></p>
+      </div>
+      <div class="actions">
+        <button type="submit" class="btn primary" id="go">{{t:assist.analyze}} <kbd>Ctrl+Enter</kbd></button>
+        <button type="button" class="btn" id="save" disabled>{{t:assist.save}} <kbd>Ctrl+S</kbd></button>
+        <button type="button" class="btn" id="print" disabled>{{t:assist.print}} <kbd>Ctrl+P</kbd></button>
+        <button type="button" class="btn ghost" id="clear">{{t:assist.clear}} <kbd>Esc Esc</kbd></button>
+      </div>
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+    </form>
+    <section id="results" class="results compact" tabindex="-1" aria-labelledby="results-h">
+      <h2 id="results-h">{{t:results.heading}}</h2>
+      <div id="results-body"><p class="muted">{{t:assist.results.empty}}</p></div>
+    </section>
+  </div>
+  <section id="slip" class="slip" aria-hidden="true"></section>
+</main>
+{{> foot}}
+</body>
+</html>
