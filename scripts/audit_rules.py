@@ -799,7 +799,7 @@ def form_story_hits(text: str) -> list[str]:
 
 
 def check_data(a: Audit):
-    kb_files = [f for f in a.files if f.startswith("data/packs/") and a.read(f) is not None]
+    kb_files = [f for f in a.files if f.startswith("data/packs/") and not f.endswith(".py") and a.read(f) is not None]
     eval_files = [f for f in a.files if f.startswith("data/eval/") and f.endswith(".jsonl")]
     demo_files = [f for f in a.files if f.startswith("data/demo/")]
     dev_like = [f for f in eval_files if re.search(r"/dev[^/]*\.jsonl$", f)]

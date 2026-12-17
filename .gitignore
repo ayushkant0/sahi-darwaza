@@ -9,3 +9,6 @@ data/runtime/
 data/cache/*.sqlite*
 *.log
 .DS_Store
+*.sw?
+.*.sw?
+*~

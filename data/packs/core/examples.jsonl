@@ -81,7 +81,7 @@
 {"id": "ex_0081", "door": "domestic_violence", "kind": "positive", "lang": "hi-Latn", "text": "meri didi ko jija roz peette hai aur dhamki dete ki ghar se nikal denge", "source": "ai-drafted"}
 {"id": "ex_0082", "door": "domestic_violence", "kind": "positive", "lang": "hi-Latn", "text": "husband gaali dete hai aur haath uthate hai sasu bhi saath deti hai help chahiye", "source": "ai-drafted"}
 {"id": "ex_0083", "door": "domestic_violence", "kind": "counter", "lang": "hi", "text": "मेरे और पत्नी के बीच बहुत मनमुटाव है, हम तलाक लेना चाहते हैं और बच्चे की कस्टडी पर बात करनी है।", "source": "ai-drafted", "belongs_to": "family_matrimonial"}
-{"id": "ex_0084", "door": "domestic_violence", "kind": "counter", "lang": "en", "text": "A neighbour threatened to kill my brother and attacked him in the street.", "source": "ai-drafted", "belongs_to": "local_police"}
+{"id": "ex_0084", "door": "domestic_violence", "kind": "counter", "lang": "en", "text": "A man from the next street slapped my father over a water tanker dispute and keeps threatening him.", "source": "ai-drafted", "belongs_to": "local_police"}
 {"id": "ex_0085", "door": "domestic_violence", "kind": "counter", "lang": "hi-Latn", "text": "mere bete aur bahu mujhe khana nahi dete aur ghar se nikalne ko kehte hai", "source": "ai-drafted", "belongs_to": "senior_citizen"}
 {"id": "ex_0086", "door": "child_protection", "kind": "positive", "lang": "hi", "text": "हमारे मोहल्ले में एक 12 साल के बच्चे से ढाबे पर पूरा दिन काम करवाया जाता है और मारते भी हैं।", "source": "ai-drafted"}
 {"id": "ex_0087", "door": "child_protection", "kind": "positive", "lang": "hi", "text": "मेरी भतीजी की उम्र 15 साल है और घरवाले उसकी शादी अगले हफ्ते करवा रहे हैं।", "source": "ai-drafted"}
@@ -166,7 +166,7 @@
 {"id": "ex_0166", "door": "economic_offences", "kind": "positive", "lang": "hi-Latn", "text": "plot bechne ke naam pe kai logo se paisa liya ab milta nahi phone band", "source": "ai-drafted"}
 {"id": "ex_0167", "door": "economic_offences", "kind": "positive", "lang": "hi-Latn", "text": "society ne fd ka paisa nahi lautaya aur manager gayab hai", "source": "ai-drafted"}
 {"id": "ex_0168", "door": "economic_offences", "kind": "counter", "lang": "en", "text": "I sent money to a stranger from a Telegram stock tip group and now they block me.", "source": "ai-drafted", "belongs_to": "cyber_financial_fraud"}
-{"id": "ex_0169", "door": "economic_offences", "kind": "counter", "lang": "hi", "text": "मेरे बिल्डर ने फ्लैट का कब्ज़ा चार साल से नहीं दिया।", "source": "ai-drafted", "belongs_to": "real_estate_rera"}
+{"id": "ex_0169", "door": "economic_offences", "kind": "counter", "lang": "hi", "text": "बिल्डर ने बुकिंग के पैसे लेकर प्रोजेक्ट शुरू ही नहीं किया, साइट पर कोई काम नहीं हो रहा।", "source": "ai-drafted", "belongs_to": "real_estate_rera"}
 {"id": "ex_0170", "door": "economic_offences", "kind": "counter", "lang": "hi-Latn", "text": "bank ne meri fd ka paisa galat tarike se kaat liya", "source": "ai-drafted", "belongs_to": "banking_ombudsman"}
 {"id": "ex_0171", "door": "human_trafficking_bonded_labour", "kind": "positive", "lang": "hi", "text": "हमारे गाँव की दो लड़कियों को काम दिलाने के बहाने शहर ले गए और अब उनका कोई पता नहीं।", "source": "ai-drafted"}
 {"id": "ex_0172", "door": "human_trafficking_bonded_labour", "kind": "positive", "lang": "hi", "text": "भट्टे का मालिक हमें कर्ज़ के बदले दिन-रात काम कराता है, बाहर जाने नहीं देता और मज़दूरी भी नहीं देता।", "source": "ai-drafted"}
@@ -269,7 +269,7 @@
 {"id": "ex_0269", "door": "consumer", "kind": "positive", "lang": "hi-Latn", "text": "company ka product kharab nikla service center chakkar katwata hai", "source": "ai-drafted"}
 {"id": "ex_0270", "door": "consumer", "kind": "counter", "lang": "en", "text": "Someone sold me a fake investment scheme through WhatsApp and I lost money online.", "source": "ai-drafted", "belongs_to": "cyber_financial_fraud"}
 {"id": "ex_0271", "door": "consumer", "kind": "counter", "lang": "hi", "text": "बिजली का बिल बहुत ज़्यादा आया है और मीटर तेज़ चल रहा है।", "source": "ai-drafted", "belongs_to": "electricity"}
-{"id": "ex_0272", "door": "consumer", "kind": "counter", "lang": "hi-Latn", "text": "builder ne flat ka possession abhi tak nahi diya 5 saal ho gaye", "source": "ai-drafted", "belongs_to": "real_estate_rera"}
+{"id": "ex_0272", "door": "consumer", "kind": "counter", "lang": "hi-Latn", "text": "builder ne handover ke baad bhi flat me seepage aur deewar ki daraarein theek nahi ki", "source": "ai-drafted", "belongs_to": "real_estate_rera"}
 {"id": "ex_0273", "door": "banking_ombudsman", "kind": "positive", "lang": "hi", "text": "एटीएम से पैसे निकालते समय मशीन ने नोट नहीं दिए पर खाते से 5000 कट गए, दो हफ्ते से बैंक सिर्फ टालमटोल कर रहा है।", "source": "ai-drafted"}
 {"id": "ex_0274", "door": "banking_ombudsman", "kind": "positive", "lang": "hi", "text": "मेरे बचत खाते से बिना किसी वजह के 590 रुपये हर महीने मेंटेनेंस के नाम पर कट रहे हैं।", "source": "ai-drafted"}
 {"id": "ex_0275", "door": "banking_ombudsman", "kind": "positive", "lang": "hi", "text": "यूपीआई से पैसे भेजते समय पेमेंट फेल दिखा पर पैसे कट गए और सामने वाले को नहीं मिले।", "source": "ai-drafted"}
@@ -331,7 +331,7 @@
 {"id": "ex_0331", "door": "labour_wages", "kind": "positive", "lang": "en", "text": "I was terminated without notice after I asked for the minimum wage.", "source": "ai-drafted"}
 {"id": "ex_0332", "door": "labour_wages", "kind": "positive", "lang": "en", "text": "Our company deducted PF from my pay but the EPFO shows no contribution for a year.", "source": "ai-drafted"}
 {"id": "ex_0333", "door": "labour_wages", "kind": "positive", "lang": "en", "text": "The building owner owes 8 of us a week's pay each and says the main contractor has not paid him.", "source": "ai-drafted"}
-{"id": "ex_0334", "door": "labour_wages", "kind": "positive", "lang": "hi-Latn", "text": "malik 2 mahine se salary nahi de raha bolta hai agle hafte", "source": "ai-drafted"}
+{"id": "ex_0334", "door": "labour_wages", "kind": "positive", "lang": "hi-Latn", "text": "factory wale ne teen hafte ka overtime ka paisa kaat liya aur PF bhi jama nahi kiya", "source": "ai-drafted"}
 {"id": "ex_0335", "door": "labour_wages", "kind": "positive", "lang": "hi-Latn", "text": "company ne bina notice nikal diya full and final bhi nahi diya", "source": "ai-drafted"}
 {"id": "ex_0336", "door": "labour_wages", "kind": "positive", "lang": "hi-Latn", "text": "pf kat raha hai par epfo me dikh nahi raha", "source": "ai-drafted"}
 {"id": "ex_0337", "door": "labour_wages", "kind": "positive", "lang": "hi-Latn", "text": "thekedar ne dihadi ke paise nahi diye humare 10 mazdoor bhookhe baithe hai", "source": "ai-drafted"}
@@ -440,7 +440,7 @@
 {"id": "ex_0440", "door": "senior_citizen", "kind": "counter", "lang": "hi", "text": "बुज़ुर्ग को रोज़ मारा-पीटा जा रहा है और वे जान का खतरा बता रहे हैं।", "source": "ai-drafted", "belongs_to": "local_police"}
 {"id": "ex_0441", "door": "senior_citizen", "kind": "counter", "lang": "en", "text": "My wife and I want to divorce and share our property fairly.", "source": "ai-drafted", "belongs_to": "family_matrimonial"}
 {"id": "ex_0442", "door": "senior_citizen", "kind": "counter", "lang": "hi-Latn", "text": "meri pension ki file 6 mahine se atki hai ofc me", "source": "ai-drafted", "belongs_to": "govt_services_grievance"}
-{"id": "ex_0443", "door": "real_estate_rera", "kind": "positive", "lang": "hi", "text": "बिल्डर ने फ्लैट का कब्ज़ा 2 साल पहले देने का वादा किया था, अब तक निर्माण अधूरा है।", "source": "ai-drafted"}
+{"id": "ex_0443", "door": "real_estate_rera", "kind": "positive", "lang": "hi", "text": "बिल्डर ने पार्किंग और क्लब हाउस का वादा किया था, अब कह रहा है वो नहीं मिलेगा।", "source": "ai-drafted"}
 {"id": "ex_0444", "door": "real_estate_rera", "kind": "positive", "lang": "hi", "text": "फ्लैट मिला तो बालकनी और पार्किंग वैसी नहीं जैसी ब्रोशर में दिखाई गई थी।", "source": "ai-drafted"}
 {"id": "ex_0445", "door": "real_estate_rera", "kind": "positive", "lang": "hi", "text": "प्रोजेक्ट रेरा में रजिस्टर्ड नहीं है फिर भी बुकिंग ले रहे हैं और सारा पैसा ले लिया।", "source": "ai-drafted"}
 {"id": "ex_0446", "door": "real_estate_rera", "kind": "positive", "lang": "hi", "text": "बिल्डर ने बिना बताए कारपेट एरिया घटा दिया और पूरी कीमत वही रखी।", "source": "ai-drafted"}
@@ -450,7 +450,7 @@
 {"id": "ex_0450", "door": "real_estate_rera", "kind": "positive", "lang": "en", "text": "After taking possession we found leakage and cracks in the walls but the builder refuses to repair.", "source": "ai-drafted"}
 {"id": "ex_0451", "door": "real_estate_rera", "kind": "positive", "lang": "en", "text": "The builder is charging for amenities like a clubhouse that were never built.", "source": "ai-drafted"}
 {"id": "ex_0452", "door": "real_estate_rera", "kind": "positive", "lang": "en", "text": "I want to cancel my booking in a delayed project and get my money back with interest.", "source": "ai-drafted"}
-{"id": "ex_0453", "door": "real_estate_rera", "kind": "positive", "lang": "hi-Latn", "text": "builder ne possession ka date 3 baar badal diya flat abhi tak adhoora hai", "source": "ai-drafted"}
+{"id": "ex_0453", "door": "real_estate_rera", "kind": "positive", "lang": "hi-Latn", "text": "builder ne brochure se 80 sq ft kam carpet area diya aur extra charges maang raha hai", "source": "ai-drafted"}
 {"id": "ex_0454", "door": "real_estate_rera", "kind": "positive", "lang": "hi-Latn", "text": "flat me seepage hai aur builder repair nahi karta brochure me kuch aur tha", "source": "ai-drafted"}
 {"id": "ex_0455", "door": "real_estate_rera", "kind": "positive", "lang": "hi-Latn", "text": "project rera me registered hi nahi hai aur paise le liye", "source": "ai-drafted"}
 {"id": "ex_0456", "door": "real_estate_rera", "kind": "positive", "lang": "hi-Latn", "text": "emi chalu hai par construction ruka hua hai kya karu", "source": "ai-drafted"}
