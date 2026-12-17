@@ -158,7 +158,7 @@ def test_form_story_detector():
 
 def test_deadline_check():
     a = audit.Audit(root=ROOT)
-    audit.check_deadline(a, dt.datetime(2026, 12, 17, 18, 30, tzinfo=audit.IST))
+    audit.check_deadline(a, dt.datetime(2026, 12, 17, 21, 30, tzinfo=audit.IST))
     assert a.findings and a.findings[0].severity == "ERROR"
 
 
